@@ -1,0 +1,523 @@
+{
+ "id": "pancasila5",
+ "nama": "Pendidikan Pancasila Kelas 5 (PAS Sem. 1)",
+ "mapel": "Pendidikan Pancasila",
+ "ikon": "🦅",
+ "kelas": 5,
+ "waktu": 60,
+ "materi": {
+  "S": "Sejarah kelahiran Pancasila",
+  "P": "Perilaku Pancasila",
+  "N": "Norma",
+  "H": "Hak, kewajiban, musyawarah"
+ },
+ "q": [
+  {
+   "t": "pg",
+   "m": "P",
+   "lv": "C3",
+   "q": "Rina melihat teman sekelasnya jatuh saat bermain di halaman sekolah dan lututnya berdarah. Sikap Rina yang sesuai dengan nilai Pancasila adalah ....",
+   "o": [
+    "Membiarkannya karena bukan urusannya",
+    "Menolongnya dengan ikhlas",
+    "Menertawakannya",
+    "Menyuruh teman lain saja"
+   ],
+   "a": 1,
+   "e": "Menolong teman mencerminkan kemanusiaan dan kepedulian."
+  },
+  {
+   "t": "pg",
+   "m": "P",
+   "lv": "C3",
+   "q": "Contoh perilaku yang sesuai dengan sila kedua Pancasila adalah ....",
+   "o": [
+    "Memaksakan pendapat kepada teman",
+    "Menghormati dan menyayangi sesama manusia",
+    "Tidak mau berteman dengan orang lain",
+    "Mengutamakan kepentingan sendiri"
+   ],
+   "a": 1,
+   "e": "Sila kedua: Kemanusiaan yang adil dan beradab."
+  },
+  {
+   "t": "pg",
+   "m": "P",
+   "lv": "C3",
+   "q": "Dalam kerja kelompok, Dimas membantu temannya yang belum paham dan mau mendengar pendapat anggota lain. Sikap Dimas menunjukkan perilaku ....",
+   "o": [
+    "Mementingkan diri sendiri",
+    "Bekerja sama dan menghargai pendapat",
+    "Menyerahkan semua tugas kepada ketua",
+    "Memaksakan kehendak"
+   ],
+   "a": 1,
+   "e": "Kerja sama dan menghargai pendapat sesuai nilai Pancasila."
+  },
+  {
+   "t": "pg",
+   "m": "P",
+   "lv": "C2",
+   "q": "Cara membiasakan perilaku sesuai nilai Pancasila di sekolah adalah ....",
+   "o": [
+    "Datang terlambat",
+    "Menghormati guru dan menyayangi teman",
+    "Mengejek teman yang berbeda",
+    "Tidak mengikuti kegiatan sekolah"
+   ],
+   "a": 1,
+   "e": "Menghormati guru dan menyayangi teman adalah perilaku terpuji."
+  },
+  {
+   "t": "pg",
+   "m": "P",
+   "lv": "C2",
+   "q": "Pancasila sebagai ideologi bangsa berarti Pancasila menjadi ....",
+   "o": [
+    "Pedoman dan cita-cita kehidupan bangsa",
+    "Aturan untuk satu kelompok saja",
+    "Lambang milik pemerintah",
+    "Dasar untuk mencari keuntungan"
+   ],
+   "a": 0,
+   "e": "Ideologi adalah pedoman dan arah kehidupan bangsa."
+  },
+  {
+   "t": "pg",
+   "m": "P",
+   "lv": "C2",
+   "q": "Salah satu peranan Pancasila bagi bangsa Indonesia adalah sebagai ....",
+   "o": [
+    "Dasar negara",
+    "Peraturan sekolah",
+    "Lagu kebangsaan",
+    "Bahasa daerah"
+   ],
+   "a": 0,
+   "e": "Pancasila berperan sebagai dasar negara."
+  },
+  {
+   "t": "pg",
+   "m": "S",
+   "lv": "C2",
+   "q": "Lima dasar negara yang disampaikan Ir. Soekarno dalam pidato 1 Juni 1945 adalah ....",
+   "o": [
+    "Kebangsaan Indonesia; Internasionalisme atau Perikemanusiaan; Mufakat atau Demokrasi; Kesejahteraan Sosial; Ketuhanan yang Berkebudayaan",
+    "Ketuhanan; Kemanusiaan; Persatuan; Kerakyatan; Keadilan Sosial",
+    "Gotong Royong; Kebangsaan; Mufakat; Kesejahteraan Sosial; Ketuhanan",
+    "Kebangsaan; Kemerdekaan; Mufakat; Keadilan; Ketuhanan"
+   ],
+   "a": 0,
+   "e": "Pidato 1 Juni 1945 menyebut lima dasar itu. Pilihan B adalah bunyi Pancasila yang disahkan 18 Agustus 1945."
+  },
+  {
+   "t": "pg",
+   "m": "S",
+   "lv": "C2",
+   "q": "Pancasila disahkan sebagai dasar negara dalam sidang PPKI pada tanggal ....",
+   "o": [
+    "1 Juni 1945",
+    "22 Juni 1945",
+    "17 Agustus 1945",
+    "18 Agustus 1945"
+   ],
+   "a": 3,
+   "e": "PPKI mengesahkan UUD 1945 (memuat Pancasila) pada 18 Agustus 1945."
+  },
+  {
+   "t": "pg",
+   "m": "P",
+   "lv": "C3",
+   "q": "Di kelasmu ada teman dari suku, agama, dan budaya yang berbeda-beda. Sikap yang tepat adalah ....",
+   "o": [
+    "Hanya berteman dengan yang sesuku",
+    "Menghindari teman yang berbeda",
+    "Bergaul dan saling menghargai tanpa membeda-bedakan",
+    "Mengejek budaya yang tidak sama"
+   ],
+   "a": 2,
+   "e": "Keberagaman dihargai agar persatuan terjaga (Bhinneka Tunggal Ika)."
+  },
+  {
+   "t": "pg",
+   "m": "P",
+   "lv": "C4",
+   "q": "Warga membersihkan selokan bersama-sama setiap hari Minggu tanpa meminta bayaran. Kegiatan ini menunjukkan makna gotong royong, yaitu ....",
+   "o": [
+    "Bekerja sendiri demi keuntungan pribadi",
+    "Bekerja bersama-sama untuk kepentingan bersama",
+    "Menunggu orang lain bekerja",
+    "Bekerja jika dibayar"
+   ],
+   "a": 1,
+   "e": "Gotong royong: kerja bersama untuk kepentingan bersama."
+  },
+  {
+   "t": "pg",
+   "m": "P",
+   "lv": "C4",
+   "q": "Perilaku yang mencerminkan nilai Pancasila ditunjukkan nomor .... (1) Menghargai pendapat teman (2) Membantu korban bencana (3) Mengejek teman yang berbeda agama (4) Bermusyawarah mengambil keputusan",
+   "o": [
+    "1, 2, dan 4",
+    "1, 3, dan 4",
+    "2 dan 3",
+    "3 dan 4"
+   ],
+   "a": 0,
+   "e": "Nomor 3 bertentangan dengan sila pertama dan ketiga."
+  },
+  {
+   "t": "pg",
+   "m": "S",
+   "lv": "C4",
+   "q": "Urutan proses kelahiran Pancasila yang tepat adalah ....",
+   "o": [
+    "Pengesahan Pancasila, Piagam Jakarta, pidato Soekarno",
+    "Pidato Soekarno, Piagam Jakarta, pengesahan Pancasila",
+    "Piagam Jakarta, pengesahan Pancasila, pidato Soekarno",
+    "Pengesahan Pancasila, pidato Soekarno, Piagam Jakarta"
+   ],
+   "a": 1,
+   "e": "1 Juni 1945 pidato, 22 Juni 1945 Piagam Jakarta, 18 Agustus 1945 pengesahan."
+  },
+  {
+   "t": "pg",
+   "m": "N",
+   "lv": "C2",
+   "q": "Contoh perilaku yang sesuai dengan norma di masyarakat adalah ....",
+   "o": [
+    "Membuang sampah ke sungai",
+    "Mengganggu tetangga",
+    "Menjaga kebersihan lingkungan",
+    "Memutar musik keras malam hari"
+   ],
+   "a": 2,
+   "e": "Menjaga kebersihan menciptakan ketertiban dan kenyamanan."
+  },
+  {
+   "t": "pg",
+   "m": "P",
+   "lv": "C4",
+   "q": "Contoh sikap beriman dan bertakwa kepada Tuhan Yang Maha Esa adalah ....",
+   "o": [
+    "Mengganggu teman yang beribadah",
+    "Beribadah sesuai agama masing-masing",
+    "Memaksakan agama kepada orang lain",
+    "Merendahkan keyakinan orang lain"
+   ],
+   "a": 1,
+   "e": "Beribadah sesuai agama dan menghormati pemeluk agama lain."
+  },
+  {
+   "t": "pg",
+   "m": "N",
+   "lv": "C2",
+   "q": "Pak Hasan, tamu ayah, datang ke rumahmu. Sikap yang sesuai norma kesopanan adalah ....",
+   "o": [
+    "Berbicara kasar",
+    "Berpura-pura tidak melihat",
+    "Menyapa dengan sopan",
+    "Membentaknya"
+   ],
+   "a": 2,
+   "e": "Menyapa dengan sopan adalah norma kesopanan."
+  },
+  {
+   "t": "pg",
+   "m": "N",
+   "lv": "C4",
+   "q": "Orang yang melanggar norma kesusilaan dapat memperoleh sanksi berupa ....",
+   "o": [
+    "Rasa bersalah dan penyesalan",
+    "Hadiah dari masyarakat",
+    "Pujian dari teman",
+    "Penghargaan pemerintah"
+   ],
+   "a": 0,
+   "e": "Norma kesusilaan bersumber dari hati nurani; sanksinya rasa bersalah/dikucilkan."
+  },
+  {
+   "t": "pg",
+   "m": "N",
+   "lv": "C2",
+   "q": "Pengertian norma kesusilaan adalah ....",
+   "o": [
+    "Aturan yang dibuat pemerintah dan berisi hukuman penjara",
+    "Aturan hidup yang bersumber dari hati nurani tentang baik dan buruk",
+    "Aturan tentang tata cara berpakaian",
+    "Aturan yang hanya berlaku di sekolah"
+   ],
+   "a": 1,
+   "e": "Norma kesusilaan berasal dari hati nurani manusia."
+  },
+  {
+   "t": "pg",
+   "m": "N",
+   "lv": "C3",
+   "q": "Contoh norma kesopanan adalah ....",
+   "o": [
+    "Berbicara kasar kepada orang tua",
+    "Menyerobot antrean",
+    "Mengucapkan permisi ketika melewati orang lain",
+    "Mengganggu orang yang berbicara"
+   ],
+   "a": 2,
+   "e": "Permisi menunjukkan tata krama pergaulan."
+  },
+  {
+   "t": "pg",
+   "m": "N",
+   "lv": "C2",
+   "q": "Sikap yang menunjukkan norma kesopanan di sekolah adalah ....",
+   "o": [
+    "Menghormati orang yang lebih tua",
+    "Membayar pajak tepat waktu",
+    "Tidak mencuri barang orang lain",
+    "Berdoa sebelum belajar"
+   ],
+   "a": 0,
+   "e": "Pilihan lain termasuk norma hukum, kesusilaan, dan agama."
+  },
+  {
+   "t": "pg",
+   "m": "N",
+   "lv": "C2",
+   "q": "Akibat yang dapat terjadi jika masyarakat tidak menaati norma adalah ....",
+   "o": [
+    "Kehidupan menjadi tertib",
+    "Masyarakat hidup rukun",
+    "Terjadi kekacauan dan perselisihan",
+    "Lingkungan semakin aman"
+   ],
+   "a": 2,
+   "e": "Norma mengatur ketertiban; bila dilanggar terjadi kekacauan."
+  },
+  {
+   "t": "pg",
+   "m": "N",
+   "lv": "C2",
+   "q": "Norma hukum bersumber dari ....",
+   "o": [
+    "Hati nurani",
+    "Pemerintah atau lembaga berwenang",
+    "Setiap individu",
+    "Kelompok pertemanan"
+   ],
+   "a": 1,
+   "e": "Norma hukum dibuat lembaga yang berwenang."
+  },
+  {
+   "t": "pg",
+   "m": "N",
+   "lv": "C4",
+   "q": "Perhatikan gambar! Doni (berbaju merah) masuk ke depan antrean teman-temannya. Perilaku Doni melanggar norma ....",
+   "o": [
+    "Kesopanan",
+    "Agama",
+    "Hukum",
+    "Kesusilaan"
+   ],
+   "a": 0,
+   "e": "Menyerobot antrean adalah pelanggaran tata krama (kesopanan).",
+   "svg": "<svg viewBox=\"0 0 300 140\" role=\"img\" style=\"width:100%;max-width:420px;background:#f6f9fc;border-radius:10px;margin-bottom:12px\"><text x=\"150\" y=\"16\" font-size=\"11\" fill=\"#334\" text-anchor=\"middle\">Antrean di kantin sekolah</text><rect x=\"238\" y=\"44\" width=\"54\" height=\"80\" fill=\"#e9c46a\"/><text x=\"265\" y=\"38\" font-size=\"11\" fill=\"#334\" text-anchor=\"middle\">KANTIN</text><circle cx=\"40\" cy=\"62\" r=\"9\" fill=\"#667\"/><path d=\"M40 71v30M27 82h26M40 101l-9 22M40 101l9 22\" stroke=\"#667\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"80\" cy=\"62\" r=\"9\" fill=\"#667\"/><path d=\"M80 71v30M67 82h26M80 101l-9 22M80 101l9 22\" stroke=\"#667\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"120\" cy=\"62\" r=\"9\" fill=\"#667\"/><path d=\"M120 71v30M107 82h26M120 101l-9 22M120 101l9 22\" stroke=\"#667\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"196\" cy=\"62\" r=\"9\" fill=\"#c43d3d\"/><path d=\"M196 71v30M183 82h26M196 101l-9 22M196 101l9 22\" stroke=\"#c43d3d\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"196\" y=\"48\" font-size=\"11\" fill=\"#c43d3d\" text-anchor=\"middle\">Doni</text><path d=\"M150 30q30-8 40 18\" stroke=\"#c43d3d\" stroke-width=\"2\" fill=\"none\" stroke-dasharray=\"4\"/><path d=\"M0 124H300\" stroke=\"#9aa\"/></svg>"
+  },
+  {
+   "t": "pg",
+   "m": "N",
+   "lv": "C3",
+   "q": "Norma kesopanan memiliki sifat ....",
+   "o": [
+    "Berasal dari kebiasaan dan tata pergaulan masyarakat",
+    "Berasal dari peraturan pemerintah saja",
+    "Berasal dari kitab suci saja",
+    "Tidak berhubungan dengan masyarakat"
+   ],
+   "a": 0,
+   "e": "Norma kesopanan tumbuh dari kebiasaan masyarakat; sanksinya celaan atau dikucilkan."
+  },
+  {
+   "t": "pg",
+   "m": "N",
+   "lv": "C2",
+   "q": "Perbuatan yang melanggar norma adalah ....",
+   "o": [
+    "Mengantre dengan tertib",
+    "Menghormati tetangga",
+    "Mengambil barang milik orang lain tanpa izin",
+    "Membantu orang yang kesulitan"
+   ],
+   "a": 2,
+   "e": "Mengambil barang tanpa izin melanggar norma kesusilaan, agama, dan hukum."
+  },
+  {
+   "t": "pg",
+   "m": "N",
+   "lv": "C4",
+   "q": "Perhatikan gambar! Perilaku Beni bertentangan dengan norma di sekolah karena ....",
+   "o": [
+    "Beni membuang sampah sembarangan padahal tempat sampah tersedia",
+    "Beni berdiri di halaman sekolah",
+    "Beni tidak ikut kerja bakti",
+    "Beni berbicara dengan temannya"
+   ],
+   "a": 0,
+   "e": "Membuang sampah bukan pada tempatnya melanggar norma ketertiban dan kebersihan.",
+   "svg": "<svg viewBox=\"0 0 300 140\" role=\"img\" style=\"width:100%;max-width:420px;background:#f6f9fc;border-radius:10px;margin-bottom:12px\"><text x=\"150\" y=\"16\" font-size=\"11\" fill=\"#334\" text-anchor=\"middle\">Halaman sekolah</text><rect x=\"244\" y=\"92\" width=\"24\" height=\"32\" fill=\"#8899aa\"/><text x=\"256\" y=\"86\" font-size=\"11\" fill=\"#334\" text-anchor=\"middle\">Tempat sampah</text><circle cx=\"70\" cy=\"62\" r=\"9\" fill=\"#667\"/><path d=\"M70 71v30M57 82h26M70 101l-9 22M70 101l9 22\" stroke=\"#667\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"140\" cy=\"62\" r=\"9\" fill=\"#c43d3d\"/><path d=\"M140 71v30M127 82h26M140 101l-9 22M140 101l9 22\" stroke=\"#c43d3d\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"140\" y=\"48\" font-size=\"11\" fill=\"#c43d3d\" text-anchor=\"middle\">Beni</text><circle cx=\"168\" cy=\"119\" r=\"4\" fill=\"#aaa\"/><circle cx=\"182\" cy=\"120\" r=\"4\" fill=\"#aaa\"/><circle cx=\"196\" cy=\"119\" r=\"4\" fill=\"#aaa\"/><path d=\"M0 124H300\" stroke=\"#9aa\"/></svg>"
+  },
+  {
+   "t": "fill",
+   "m": "S",
+   "lv": "C2",
+   "q": "Piagam Jakarta disusun pada tanggal ....",
+   "a": [
+    "22 juni 1945",
+    "22 juni",
+    "22-6-1945"
+   ],
+   "e": "Piagam Jakarta dirumuskan 22 Juni 1945."
+  },
+  {
+   "t": "fill",
+   "m": "S",
+   "lv": "C2",
+   "q": "Fase lahirnya Pancasila diawali dengan sidang badan yang bernama ....(singkatan)",
+   "a": [
+    "bpupki",
+    "bpupk",
+    "badan penyelidik usaha usaha persiapan kemerdekaan indonesia"
+   ],
+   "e": "Fase pertama: sidang BPUPKI (pidato 1 Juni 1945), lalu Piagam Jakarta, lalu pengesahan PPKI."
+  },
+  {
+   "t": "fill",
+   "m": "P",
+   "lv": "C2",
+   "q": "Pancasila menjadi pegangan dalam bersikap dan bertingkah laku sehari-hari. Artinya Pancasila adalah ... hidup bangsa Indonesia.",
+   "a": [
+    "pedoman",
+    "pandangan",
+    "pegangan"
+   ],
+   "e": "Pancasila sebagai pedoman/pandangan hidup bangsa."
+  },
+  {
+   "t": "fill",
+   "m": "P",
+   "lv": "C2",
+   "q": "Menghargai teman yang berbeda agama adalah penerapan nilai Pancasila sila ke-....",
+   "a": [
+    "1",
+    "satu",
+    "pertama",
+    "ke 1",
+    "ke-1"
+   ],
+   "e": "Sila pertama: Ketuhanan Yang Maha Esa."
+  },
+  {
+   "t": "fill",
+   "m": "P",
+   "lv": "C2",
+   "q": "Menyapu halaman sekolah bersama-sama setiap Jumat pagi adalah contoh kegiatan ....",
+   "a": [
+    "gotong royong",
+    "kerja bakti",
+    "gotong-royong"
+   ],
+   "e": "Kerja bakti adalah wujud gotong royong."
+  },
+  {
+   "t": "fill",
+   "m": "N",
+   "lv": "C2",
+   "q": "Orang yang melanggar norma agama akan mendapat sanksi berupa ....",
+   "a": [
+    "dosa",
+    "berdosa",
+    "mendapat dosa"
+   ],
+   "e": "Pelanggar norma agama mendapat dosa menurut ajaran agama."
+  },
+  {
+   "t": "fill",
+   "m": "N",
+   "lv": "C2",
+   "q": "Sebutkan empat macam norma dalam kehidupan! (pisahkan dengan koma)",
+   "a": [],
+   "e": "Norma agama, kesusilaan, kesopanan, hukum.",
+   "all": [
+    "agama",
+    "kesusilaan",
+    "kesopanan",
+    "hukum"
+   ]
+  },
+  {
+   "t": "fill",
+   "m": "H",
+   "lv": "C2",
+   "q": "Sesuatu yang seharusnya kita terima atau dapatkan disebut ....",
+   "a": [
+    "hak"
+   ],
+   "e": "Hak adalah sesuatu yang patut diterima."
+  },
+  {
+   "t": "fill",
+   "m": "N",
+   "lv": "C2",
+   "q": "Norma yang dikeluarkan oleh pemerintah dan memiliki sanksi tegas adalah norma ....",
+   "a": [
+    "hukum",
+    "norma hukum"
+   ],
+   "e": "Norma hukum dibuat pemerintah/lembaga berwenang."
+  },
+  {
+   "t": "fill",
+   "m": "H",
+   "lv": "C2",
+   "q": "Sesuatu yang harus dilaksanakan dengan penuh tanggung jawab disebut ....",
+   "a": [
+    "kewajiban"
+   ],
+   "e": "Kewajiban adalah sesuatu yang harus dilaksanakan."
+  },
+  {
+   "t": "essay",
+   "m": "P",
+   "lv": "C3",
+   "q": "Mengapa kita perlu membiasakan perilaku sesuai nilai Pancasila setiap hari? Tuliskan dua alasan!",
+   "g": "Contoh: hidup tertib dan rukun; saling menghormati; persatuan terjaga; menjadi anak berakhlak baik. Kalimat siswa boleh berbeda."
+  },
+  {
+   "t": "essay",
+   "m": "P",
+   "lv": "C2",
+   "q": "Sebutkan lima sikap teladan berdasarkan nilai Pancasila yang dapat kamu lakukan di rumah dan sekolah!",
+   "g": "Contoh: beribadah tepat waktu; hormat pada orang tua dan guru; menolong teman; bermusyawarah; gotong royong. Jawaban lain yang sesuai diterima."
+  },
+  {
+   "t": "essay",
+   "m": "H",
+   "lv": "C2",
+   "q": "Sebutkan tiga contoh hak sebagai peserta didik di sekolah!",
+   "g": "Contoh: memperoleh pelajaran dan bimbingan guru; mendapat perlindungan dan rasa aman; menggunakan fasilitas sekolah; bertanya dan menyampaikan pendapat."
+  },
+  {
+   "t": "essay",
+   "m": "N",
+   "lv": "C2",
+   "q": "Pilih dua macam norma. Jelaskan pengertiannya dan beri satu contoh masing-masing!",
+   "g": "Agama: dari ajaran Tuhan, contoh beribadah. Kesusilaan: dari hati nurani, contoh jujur. Kesopanan: dari kebiasaan masyarakat, contoh bicara santun. Hukum: dibuat pemerintah dan bersanksi tegas, contoh menaati lampu lalu lintas."
+  },
+  {
+   "t": "essay",
+   "m": "H",
+   "lv": "C4",
+   "q": "Perhatikan gambar! Siswa kelas V berbeda pendapat tentang hiasan kelas. Jelaskan mengapa musyawarah penting dan tuliskan satu cara menyelesaikan perbedaan itu!",
+   "g": "Penting agar semua pendapat didengar, keputusan adil dan disepakati bersama, tidak terjadi pertengkaran. Cara: berdiskusi, mendengar bergantian, memilih kesepakatan terbaik atau menggabungkan kedua usul.",
+   "svg": "<svg viewBox=\"0 0 300 140\" role=\"img\" style=\"width:100%;max-width:420px;background:#f6f9fc;border-radius:10px;margin-bottom:12px\"><rect x=\"90\" y=\"4\" width=\"120\" height=\"22\" fill=\"#2f6f55\"/><text x=\"150\" y=\"19\" font-size=\"11\" fill=\"#fff\" text-anchor=\"middle\">Hiasan Kelas</text><rect x=\"10\" y=\"30\" width=\"76\" height=\"20\" rx=\"8\" fill=\"#fff\" stroke=\"#9aa\"/><text x=\"48\" y=\"44\" font-size=\"10\" text-anchor=\"middle\" fill=\"#334\">Pakai kertas!</text><rect x=\"214\" y=\"30\" width=\"76\" height=\"20\" rx=\"8\" fill=\"#fff\" stroke=\"#9aa\"/><text x=\"252\" y=\"44\" font-size=\"10\" text-anchor=\"middle\" fill=\"#334\">Bahan bekas!</text><rect x=\"74\" y=\"30\" width=\"76\" height=\"20\" rx=\"8\" fill=\"#fff\" stroke=\"#9aa\"/><text x=\"112\" y=\"44\" font-size=\"10\" text-anchor=\"middle\" fill=\"#334\">Aku setuju!</text><rect x=\"150\" y=\"30\" width=\"76\" height=\"20\" rx=\"8\" fill=\"#fff\" stroke=\"#9aa\"/><text x=\"188\" y=\"44\" font-size=\"10\" text-anchor=\"middle\" fill=\"#334\">Aku tidak!</text><circle cx=\"48\" cy=\"62\" r=\"9\" fill=\"#2463a6\"/><path d=\"M48 71v30M35 82h26M48 101l-9 22M48 101l9 22\" stroke=\"#2463a6\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"112\" cy=\"62\" r=\"9\" fill=\"#16834a\"/><path d=\"M112 71v30M99 82h26M112 101l-9 22M112 101l9 22\" stroke=\"#16834a\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"188\" cy=\"62\" r=\"9\" fill=\"#e08a1e\"/><path d=\"M188 71v30M175 82h26M188 101l-9 22M188 101l9 22\" stroke=\"#e08a1e\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"252\" cy=\"62\" r=\"9\" fill=\"#7b4fa3\"/><path d=\"M252 71v30M239 82h26M252 101l-9 22M252 101l9 22\" stroke=\"#7b4fa3\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M0 124H300\" stroke=\"#9aa\"/></svg>"
+  }
+ ]
+}

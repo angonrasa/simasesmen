@@ -1,0 +1,20 @@
+{
+ "id": "mapel-kelas-semester",
+ "nama": "Nama Mapel Kelas 5 (PAS Sem. 1)",
+ "mapel": "Nama Mapel",
+ "ikon": "📘",
+ "kelas": 5,
+ "waktu": 60,
+ "materi": { "A": "Nama materi pokok A", "B": "Nama materi pokok B" },
+ "q": [
+  { "t": "pg", "m": "A", "lv": "C2", "q": "Contoh soal pilihan ganda ....",
+    "o": ["Pilihan A", "Pilihan B", "Pilihan C", "Pilihan D"], "a": 1,
+    "e": "Penjelasan singkat. Kunci a = urutan pilihan, mulai dari 0 (0=A, 1=B, 2=C, 3=D)." },
+  { "t": "fill", "m": "A", "lv": "C2", "q": "Contoh isian singkat ....",
+    "a": ["jawaban utama", "jawaban lain yang diterima"], "e": "Penjelasan singkat." },
+  { "t": "fill", "m": "B", "lv": "C2", "q": "Sebutkan tiga hal! (pisahkan dengan koma)",
+    "all": ["satu", "dua", "tiga"], "e": "Dianggap benar jika semua kata kunci ada." },
+  { "t": "essay", "m": "B", "lv": "C4", "q": "Contoh soal uraian ....",
+    "g": "Pedoman jawaban untuk dinilai sendiri." }
+ ]
+}
