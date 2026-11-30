@@ -12,218 +12,499 @@
  },
  "q": [
   {
-   "t": "pg", "m": "A", "lv": "C1",
+   "t": "pg",
+   "m": "A",
+   "lv": "C1",
    "q": "Bacalah teks berikut!\n\nRaka dan Rafi adalah saudara kembar. Wajah mereka sangat mirip, tetapi sifatnya berbeda. Raka mudah bergaul dan suka bercerita. Rafi pendiam dan lebih suka membaca buku di sudut kelas.\n\nKeunikan sifat Raka dan Rafi yang berbeda adalah ....",
-   "o": ["Wajah Raka dan Rafi tidak sama", "Raka mudah bergaul, sedangkan Rafi pendiam", "Raka dan Rafi sama-sama pendiam", "Raka suka membaca, sedangkan Rafi suka bercerita"],
+   "o": [
+    "Wajah Raka dan Rafi tidak sama",
+    "Raka mudah bergaul, sedangkan Rafi pendiam",
+    "Raka dan Rafi sama-sama pendiam",
+    "Raka suka membaca, sedangkan Rafi suka bercerita"
+   ],
    "a": 1,
    "e": "Teks menyebut Raka mudah bergaul dan suka bercerita, sedangkan Rafi pendiam."
   },
   {
-   "t": "pg", "m": "A", "lv": "C1",
+   "t": "pg",
+   "m": "A",
+   "lv": "C1",
    "q": "Bacalah kalimat berikut!\n\nRafi anak yang rajin. Setiap pagi ia membantu ibu menyapu halaman.\n\nSinonim kata “rajin” adalah ....",
-   "o": ["malas", "lamban", "giat", "pendiam"],
+   "o": [
+    "malas",
+    "lamban",
+    "giat",
+    "pendiam"
+   ],
    "a": 2,
    "e": "Sinonim = persamaan arti. Rajin sama artinya dengan giat."
   },
   {
-   "t": "pg", "m": "A", "lv": "C1",
+   "t": "pg",
+   "m": "A",
+   "lv": "C1",
    "q": "Bacalah kalimat berikut!\n\nSaat listrik padam, Raka berani menemani adiknya di kamar.\n\nAntonim kata “berani” adalah ....",
-   "o": ["penakut", "gagah", "kuat", "cerdik"],
+   "o": [
+    "penakut",
+    "gagah",
+    "kuat",
+    "cerdik"
+   ],
    "a": 0,
    "e": "Antonim = lawan kata. Lawan kata berani adalah penakut."
   },
   {
-   "t": "pg", "m": "A", "lv": "C2",
+   "t": "pg",
+   "m": "A",
+   "lv": "C2",
    "q": "Bacalah teks berikut!\n\nDina murah hati. Ia selalu meminjamkan alat tulis kepada temannya yang lupa membawa. Ia tidak pelit dan senang berbagi bekal.\n\nMakna kata “murah hati” pada teks tersebut adalah ....",
-   "o": ["suka marah kepada teman", "suka menyimpan barang sendiri", "suka bercerita tentang dirinya", "senang memberi dan membantu orang lain"],
+   "o": [
+    "suka marah kepada teman",
+    "suka menyimpan barang sendiri",
+    "suka bercerita tentang dirinya",
+    "senang memberi dan membantu orang lain"
+   ],
    "a": 3,
    "e": "Murah hati artinya senang memberi dan membantu, seperti sikap Dina."
   },
   {
-   "t": "pg", "m": "B", "lv": "C1",
+   "t": "pg",
+   "m": "B",
+   "lv": "C1",
    "q": "Bacalah teks berikut!\n\nKabupaten Brebes terletak di pantai utara Pulau Jawa, di bagian barat Provinsi Jawa Tengah. Wilayah ini berbatasan dengan Provinsi Jawa Barat. Hari jadi Kabupaten Brebes diperingati setiap tanggal 18 Januari. Brebes dikenal sebagai penghasil bawang merah dan telur asin.\n\nHari jadi Kabupaten Brebes diperingati setiap tanggal ....",
-   "o": ["17 Agustus", "18 Januari", "21 April", "1 Juni"],
+   "o": [
+    "17 Agustus",
+    "18 Januari",
+    "21 April",
+    "1 Juni"
+   ],
    "a": 1,
    "e": "Informasi tersurat: hari jadi Brebes diperingati setiap 18 Januari."
   },
   {
-   "t": "pg", "m": "B", "lv": "C6",
+   "t": "pg",
+   "m": "B",
+   "lv": "C6",
    "q": "Perhatikan baris-baris puisi yang tersusun acak berikut!\n\n(1) Ingin kubanggakan orang tuaku\n(2) Aku suka belajar dan membaca\n(3) Dengan rajin kuraih cita-cita\n\nAgar menjadi puisi akrostik dengan nama “ADI”, urutan baris yang tepat adalah ....",
-   "o": ["2 – 3 – 1", "1 – 2 – 3", "3 – 1 – 2", "2 – 1 – 3"],
+   "o": [
+    "2 – 3 – 1",
+    "1 – 2 – 3",
+    "3 – 1 – 2",
+    "2 – 1 – 3"
+   ],
    "a": 0,
    "e": "Huruf awal harus A-D-I: baris 2 (Aku), baris 3 (Dengan), baris 1 (Ingin)."
   },
   {
-   "t": "pg", "m": "B", "lv": "C1",
+   "t": "pg",
+   "m": "B",
+   "lv": "C1",
    "q": "Bacalah teks berikut!\n\nCara Membuat Telur Asin\nBahan: 10 butir telur bebek, 1 kg garam, 2 gelas bata merah yang dihaluskan, dan 1 gelas air.\nLangkah: Campur garam, bata merah halus, dan air hingga menjadi adonan kental. Balurkan adonan pada kulit telur. Simpan telur selama 10–14 hari. Setelah itu, rebus telur hingga matang.\n\nBahan yang digunakan untuk membuat telur asin menurut teks adalah ....",
-   "o": ["telur ayam, gula, dan tepung", "telur puyuh, garam, dan minyak", "telur bebek, gula, dan abu", "telur bebek, garam, dan bata merah halus"],
+   "o": [
+    "telur ayam, gula, dan tepung",
+    "telur puyuh, garam, dan minyak",
+    "telur bebek, gula, dan abu",
+    "telur bebek, garam, dan bata merah halus"
+   ],
    "a": 3,
    "e": "Bahan pada teks: telur bebek, garam, bata merah halus, dan air."
   },
   {
-   "t": "pg", "m": "B", "lv": "C1",
+   "t": "pg",
+   "m": "B",
+   "lv": "C1",
    "q": "Bacalah kalimat berikut!\n\nAyah membaca koran di teras rumah.\n\nKata berawalan me- pada kalimat tersebut adalah ....",
-   "o": ["Ayah", "koran", "membaca", "teras"],
+   "o": [
+    "Ayah",
+    "koran",
+    "membaca",
+    "teras"
+   ],
    "a": 2,
    "e": "Membaca berasal dari me- + baca (me- berubah menjadi mem- di depan huruf b)."
   },
   {
-   "t": "pg", "m": "E", "lv": "C4",
+   "t": "pg",
+   "m": "E",
+   "lv": "C4",
    "q": "Perhatikan denah berikut!\n\nTempat yang terletak di sebelah barat alun-alun dan berseberangan dengan pasar adalah ....",
-   "o": ["Pendopo Kabupaten", "Taman Bermain", "Masjid Agung", "Pasar"],
+   "o": [
+    "Pendopo Kabupaten",
+    "Taman Bermain",
+    "Masjid Agung",
+    "Pasar"
+   ],
    "a": 2,
    "e": "Barat ada di sisi kiri denah (lawan timur). Pasar di timur, jadi yang di barat dan berseberangan dengannya adalah Masjid Agung.",
    "svg": "<svg viewBox='0 0 300 200' role='img' style='width:100%;max-width:420px;background:#f6f9fc;border-radius:10px;margin-bottom:12px'><path d='M30 50V24' stroke='#334' stroke-width='2'/><path d='M25 30L30 22L35 30' fill='none' stroke='#334' stroke-width='2'/><path d='M16 38H44' stroke='#99a'/><text x='30' y='15' font-size='10' text-anchor='middle' fill='#334' font-weight='bold'>U</text><text x='30' y='62' font-size='10' text-anchor='middle' fill='#334' font-weight='bold'>S</text><text x='9' y='42' font-size='10' text-anchor='middle' fill='#334' font-weight='bold'>B</text><text x='52' y='42' font-size='10' text-anchor='middle' fill='#334' font-weight='bold'>T</text><text x='292' y='16' font-size='9' text-anchor='end' fill='#667'>Denah alun-alun</text><text x='292' y='27' font-size='9' text-anchor='end' fill='#667'>(ilustrasi)</text><rect x='100' y='70' width='100' height='60' fill='#bfe3b4' stroke='#6a9'/><text x='150' y='104' font-size='11' text-anchor='middle' fill='#234'>Alun-Alun</text><rect x='100' y='8' width='100' height='46' fill='#ffe29a' stroke='#c9a'/><text x='150' y='35' font-size='11' text-anchor='middle' fill='#234'>Taman Bermain</text><rect x='100' y='146' width='100' height='46' fill='#f4b6b6' stroke='#c99'/><text x='150' y='173' font-size='11' text-anchor='middle' fill='#234'>Pendopo</text><rect x='8' y='74' width='80' height='56' fill='#b6d4f4' stroke='#79a'/><text x='48' y='98' font-size='11' text-anchor='middle' fill='#234'>Masjid</text><text x='48' y='112' font-size='11' text-anchor='middle' fill='#234'>Agung</text><rect x='212' y='74' width='80' height='56' fill='#d9c2f0' stroke='#97b'/><text x='252' y='106' font-size='11' text-anchor='middle' fill='#234'>Pasar</text></svg>"
   },
   {
-   "t": "pg", "m": "E", "lv": "C1",
+   "t": "pg",
+   "m": "E",
+   "lv": "C1",
    "q": "Bacalah teks berikut!\n\nSetiap Minggu pagi, Tio membawa joran, umpan, dan ember kecil ke kolam dekat rumahnya. Ia duduk dengan sabar menunggu ikan menyentuh kailnya.\n\nHobi Tio yang dijelaskan pada teks adalah ....",
-   "o": ["memancing", "berenang", "berkebun", "memasak"],
+   "o": [
+    "memancing",
+    "berenang",
+    "berkebun",
+    "memasak"
+   ],
    "a": 0,
    "e": "Joran, umpan, dan kail adalah alat memancing."
   },
   {
-   "t": "pg", "m": "A", "lv": "C2",
-   "q": "Bacalah teks berikut!\n\nAni dan Bela bersahabat. Ani periang dan suka bercerita, sedangkan Bela pendiam tetapi teliti. Ani sering lupa menaruh barang, sedangkan Bela selalu merapikan barangnya. Keduanya sama-sama suka menolong.\n\nPernyataan yang sesuai dengan teks adalah ....\n(1) Ani periang dan suka bercerita.\n(2) Bela pendiam tetapi teliti.\n(3) Ani selalu merapikan barangnya.\n(4) Ani dan Bela sama-sama suka menolong.",
-   "o": ["1, 2, dan 4", "1, 3, dan 4", "2, 3, dan 4", "1, 2, dan 3"],
-   "a": 0,
+   "t": "mcma",
+   "m": "A",
+   "lv": "C2",
+   "q": "Bacalah teks berikut!\n\nAni dan Bela bersahabat. Ani periang dan suka bercerita, sedangkan Bela pendiam tetapi teliti. Ani sering lupa menaruh barang, sedangkan Bela selalu merapikan barangnya. Keduanya sama-sama suka menolong.\n\nPernyataan yang sesuai dengan teks adalah ....",
+   "o": [
+    "Ani periang dan suka bercerita.",
+    "Bela pendiam tetapi teliti.",
+    "Ani selalu merapikan barangnya.",
+    "Ani dan Bela sama-sama suka menolong."
+   ],
+   "a": [
+    0,
+    1,
+    3
+   ],
    "e": "Pernyataan 3 salah: yang selalu merapikan barang adalah Bela, bukan Ani."
   },
   {
-   "t": "pg", "m": "A", "lv": "C2",
-   "q": "Bacalah teks berikut!\n\nPak Dimas dikenal sebagai guru yang jujur, rajin, sabar, dan ramah. Murid-muridnya senang belajar bersamanya.\n\nPasangan kata sifat dan antonimnya yang tepat adalah ....\n(1) jujur – curang\n(2) rajin – malas\n(3) sabar – tekun\n(4) ramah – ketus",
-   "o": ["1, 2, dan 3", "1, 3, dan 4", "1, 2, dan 4", "2, 3, dan 4"],
-   "a": 2,
+   "t": "mcma",
+   "m": "A",
+   "lv": "C2",
+   "q": "Bacalah teks berikut!\n\nPak Dimas dikenal sebagai guru yang jujur, rajin, sabar, dan ramah. Murid-muridnya senang belajar bersamanya.\n\nPasangan kata sifat dan antonimnya yang tepat adalah ....",
+   "o": [
+    "jujur – curang",
+    "rajin – malas",
+    "sabar – tekun",
+    "ramah – ketus"
+   ],
+   "a": [
+    0,
+    1,
+    3
+   ],
    "e": "Pasangan 3 salah: tekun bukan lawan kata sabar (lawannya pemarah atau tidak sabar)."
   },
   {
-   "t": "pg", "m": "A", "lv": "C2",
-   "q": "Bacalah teks berikut!\n\nBu Sari guru yang telaten. Murid-muridnya tekun belajar dan selalu tertib saat berbaris. Bu Sari juga ramah kepada semua orang.\n\nArti kata sifat yang benar adalah ....\n(1) telaten = sabar dan tekun dalam mengerjakan sesuatu\n(2) tekun = bersungguh-sungguh\n(3) tertib = ribut dan tidak teratur\n(4) ramah = baik hati dan manis tutur katanya",
-   "o": ["1, 2, dan 3", "1, 2, dan 4", "2, 3, dan 4", "1, 3, dan 4"],
-   "a": 1,
+   "t": "mcma",
+   "m": "A",
+   "lv": "C2",
+   "q": "Bacalah teks berikut!\n\nBu Sari guru yang telaten. Murid-muridnya tekun belajar dan selalu tertib saat berbaris. Bu Sari juga ramah kepada semua orang.\n\nArti kata sifat yang benar adalah ....",
+   "o": [
+    "telaten = sabar dan tekun dalam mengerjakan sesuatu",
+    "tekun = bersungguh-sungguh",
+    "tertib = ribut dan tidak teratur",
+    "ramah = baik hati dan manis tutur katanya"
+   ],
+   "a": [
+    0,
+    1,
+    3
+   ],
    "e": "Arti 3 salah: tertib artinya teratur dan rapi."
   },
   {
-   "t": "pg", "m": "B", "lv": "C2",
-   "q": "Bacalah teks berikut!\n\nKabupaten Brebes memiliki banyak potensi. Sebagian besar lahannya dimanfaatkan untuk pertanian, terutama bawang merah yang dikirim ke berbagai kota. Peternak bebek menghasilkan telur yang diolah menjadi telur asin, oleh-oleh khas Brebes. Di wilayah pesisir, warga menangkap ikan dan membuat tambak.\n\nInformasi penting yang sesuai dengan isi teks adalah ....\n(1) Bawang merah merupakan hasil pertanian yang menonjol di Brebes.\n(2) Telur asin menjadi oleh-oleh khas Brebes.\n(3) Brebes tidak memiliki wilayah pesisir.\n(4) Warga pesisir Brebes menangkap ikan dan membuat tambak.",
-   "o": ["1, 2, dan 3", "1, 3, dan 4", "2, 3, dan 4", "1, 2, dan 4"],
-   "a": 3,
+   "t": "mcma",
+   "m": "B",
+   "lv": "C2",
+   "q": "Bacalah teks berikut!\n\nKabupaten Brebes memiliki banyak potensi. Sebagian besar lahannya dimanfaatkan untuk pertanian, terutama bawang merah yang dikirim ke berbagai kota. Peternak bebek menghasilkan telur yang diolah menjadi telur asin, oleh-oleh khas Brebes. Di wilayah pesisir, warga menangkap ikan dan membuat tambak.\n\nInformasi penting yang sesuai dengan isi teks adalah ....",
+   "o": [
+    "Bawang merah merupakan hasil pertanian yang menonjol di Brebes.",
+    "Telur asin menjadi oleh-oleh khas Brebes.",
+    "Brebes tidak memiliki wilayah pesisir.",
+    "Warga pesisir Brebes menangkap ikan dan membuat tambak."
+   ],
+   "a": [
+    0,
+    1,
+    3
+   ],
    "e": "Pernyataan 3 salah: teks menyebut ada wilayah pesisir."
   },
   {
-   "t": "pg", "m": "A", "lv": "C4",
-   "q": "Perhatikan puisi akrostik berikut!\n\nKita bermain bersama setiap hari\nAku dan kamu saling berbagi\nWaktu terasa indah bersamamu\nAntara kita tak ada yang iri\nNamamu selalu kuingat di hati\n\nPernyataan yang benar tentang puisi tersebut adalah ....\n(1) Huruf awal tiap baris membentuk kata KAWAN.\n(2) Puisi terdiri atas lima baris.\n(3) Pesan puisi adalah pentingnya persahabatan.\n(4) Puisi bercerita tentang hewan peliharaan.",
-   "o": ["1, 2, dan 3", "1, 2, dan 4", "2, 3, dan 4", "1, 3, dan 4"],
-   "a": 0,
+   "t": "mcma",
+   "m": "A",
+   "lv": "C4",
+   "q": "Perhatikan puisi akrostik berikut!\n\nKita bermain bersama setiap hari\nAku dan kamu saling berbagi\nWaktu terasa indah bersamamu\nAntara kita tak ada yang iri\nNamamu selalu kuingat di hati\n\nPernyataan yang benar tentang puisi tersebut adalah ....",
+   "o": [
+    "Huruf awal tiap baris membentuk kata KAWAN.",
+    "Puisi terdiri atas lima baris.",
+    "Pesan puisi adalah pentingnya persahabatan.",
+    "Puisi bercerita tentang hewan peliharaan."
+   ],
+   "a": [
+    0,
+    1,
+    2
+   ],
    "e": "K-A-W-A-N, lima baris, isinya persahabatan. Pernyataan 4 salah."
   },
   {
-   "t": "pg", "m": "B", "lv": "C5",
-   "q": "Perhatikan langkah-langkah membuat telur asin yang tersusun acak!\n\na. Rebus telur hingga matang.\nb. Balurkan adonan pada seluruh kulit telur.\nc. Siapkan telur bebek yang bersih.\nd. Campur garam, bata merah halus, dan air menjadi adonan.\ne. Simpan telur selama 10–14 hari.\n\nPernyataan yang benar tentang urutan langkah tersebut adalah ....\n(1) Langkah c dilakukan paling awal.\n(2) Langkah d dilakukan sebelum langkah b.\n(3) Langkah a dilakukan sebelum langkah e.\n(4) Langkah a dilakukan paling akhir.",
-   "o": ["1, 2, dan 3", "2, 3, dan 4", "1, 2, dan 4", "1, 3, dan 4"],
-   "a": 2,
+   "t": "mcma",
+   "m": "B",
+   "lv": "C5",
+   "q": "Perhatikan langkah-langkah membuat telur asin yang tersusun acak!\n\na. Rebus telur hingga matang.\nb. Balurkan adonan pada seluruh kulit telur.\nc. Siapkan telur bebek yang bersih.\nd. Campur garam, bata merah halus, dan air menjadi adonan.\ne. Simpan telur selama 10–14 hari.\n\nPernyataan yang benar tentang urutan langkah tersebut adalah ....",
+   "o": [
+    "Langkah c dilakukan paling awal.",
+    "Langkah d dilakukan sebelum langkah b.",
+    "Langkah a dilakukan sebelum langkah e.",
+    "Langkah a dilakukan paling akhir."
+   ],
+   "a": [
+    0,
+    1,
+    3
+   ],
    "e": "Urutan benar: c, d, b, e, a. Telur direbus setelah disimpan, jadi pernyataan 3 salah."
   },
   {
-   "t": "pg", "m": "B", "lv": "C3",
-   "q": "Kalimat yang memuat kata berawalan me- adalah ....\n(1) Ibu menyiapkan telur dan garam.\n(2) Telur direndam selama dua minggu.\n(3) Adik membantu ibu di dapur.\n(4) Kami memasak telur hingga matang.",
-   "o": ["1, 2, dan 3", "1, 3, dan 4", "2, 3, dan 4", "1, 2, dan 4"],
-   "a": 1,
+   "t": "mcma",
+   "m": "B",
+   "lv": "C3",
+   "q": "Kalimat yang memuat kata berawalan me- adalah ....",
+   "o": [
+    "Ibu menyiapkan telur dan garam.",
+    "Telur direndam selama dua minggu.",
+    "Adik membantu ibu di dapur.",
+    "Kami memasak telur hingga matang."
+   ],
+   "a": [
+    0,
+    2,
+    3
+   ],
    "e": "Menyiapkan, membantu, dan memasak berawalan me-. Direndam berawalan di-."
   },
   {
-   "t": "pg", "m": "B", "lv": "C4",
-   "q": "Bacalah teks berikut!\n\nSinta gemar membaca. Baginya, buku adalah jendela dunia. Perpustakaan sekolah adalah lautan ilmu. Setelah bel pulang, ia berlari secepat kilat ke sana. Ayah adalah matahari bagi keluarganya karena selalu memberi semangat.\n\nKalimat yang mengandung majas metafora adalah ....\n(1) Buku adalah jendela dunia.\n(2) Perpustakaan sekolah adalah lautan ilmu.\n(3) Ia berlari secepat kilat.\n(4) Ayah adalah matahari bagi keluarganya.",
-   "o": ["1, 2, dan 3", "1, 3, dan 4", "2, 3, dan 4", "1, 2, dan 4"],
-   "a": 3,
+   "t": "mcma",
+   "m": "B",
+   "lv": "C4",
+   "q": "Bacalah teks berikut!\n\nSinta gemar membaca. Baginya, buku adalah jendela dunia. Perpustakaan sekolah adalah lautan ilmu. Setelah bel pulang, ia berlari secepat kilat ke sana. Ayah adalah matahari bagi keluarganya karena selalu memberi semangat.\n\nKalimat yang mengandung majas metafora adalah ....",
+   "o": [
+    "Buku adalah jendela dunia.",
+    "Perpustakaan sekolah adalah lautan ilmu.",
+    "Ia berlari secepat kilat.",
+    "Ayah adalah matahari bagi keluarganya."
+   ],
+   "a": [
+    0,
+    1,
+    3
+   ],
    "e": "Metafora membandingkan langsung tanpa kata seperti atau secepat. Kalimat 3 adalah perumpamaan (simile)."
   },
   {
-   "t": "pg", "m": "E", "lv": "C3",
-   "q": "Perhatikan infografik berikut!\n\nTindakan yang tepat untuk menjaga kebersihan sekolah ditunjukkan gambar nomor ....",
-   "o": ["1, 2, dan 3", "2, 4, dan 5", "1, 3, dan 4", "3, 4, dan 5"],
-   "a": 2,
+   "t": "mcma",
+   "m": "E",
+   "lv": "C3",
+   "q": "Perhatikan infografik berikut!\n\nPilih semua gambar yang menunjukkan tindakan tepat untuk menjaga kebersihan sekolah!",
+   "o": [
+    "Gambar 1",
+    "Gambar 2",
+    "Gambar 3",
+    "Gambar 4",
+    "Gambar 5"
+   ],
+   "a": [
+    0,
+    2,
+    3
+   ],
    "e": "Membuang sampah pada tempatnya (1), menyapu bersama (3), dan menyiram tanaman (4) menjaga kebersihan. Mencoret dinding (2) dan membiarkan sampah di kolong (5) salah.",
    "svg": "<svg viewBox='0 0 300 140' role='img' style='width:100%;max-width:420px;background:#f6f9fc;border-radius:10px;margin-bottom:12px'><text x='150' y='14' font-size='11' text-anchor='middle' fill='#334' font-weight='bold'>Langkah Menjaga Kebersihan Sekolah</text><g><rect x='6' y='22' width='54' height='110' rx='8' fill='#fff' stroke='#9aa'/><circle cx='33' cy='38' r='10' fill='#5b5bd6'/><text x='33' y='42' font-size='11' text-anchor='middle' fill='#fff' font-weight='bold'>1</text><text x='33' y='76' font-size='24' text-anchor='middle'>🗑️</text><text x='33' y='96' font-size='9' text-anchor='middle' fill='#334'>Membuang</text><text x='33' y='107' font-size='9' text-anchor='middle' fill='#334'>sampah di</text><text x='33' y='118' font-size='9' text-anchor='middle' fill='#334'>tempatnya</text></g><g><rect x='65' y='22' width='54' height='110' rx='8' fill='#fff' stroke='#9aa'/><circle cx='92' cy='38' r='10' fill='#5b5bd6'/><text x='92' y='42' font-size='11' text-anchor='middle' fill='#fff' font-weight='bold'>2</text><text x='92' y='76' font-size='24' text-anchor='middle'>✏️</text><text x='92' y='96' font-size='9' text-anchor='middle' fill='#334'>Mencoret</text><text x='92' y='107' font-size='9' text-anchor='middle' fill='#334'>dinding</text><text x='92' y='118' font-size='9' text-anchor='middle' fill='#334'>kelas</text></g><g><rect x='124' y='22' width='54' height='110' rx='8' fill='#fff' stroke='#9aa'/><circle cx='151' cy='38' r='10' fill='#5b5bd6'/><text x='151' y='42' font-size='11' text-anchor='middle' fill='#fff' font-weight='bold'>3</text><text x='151' y='76' font-size='24' text-anchor='middle'>🧹</text><text x='151' y='96' font-size='9' text-anchor='middle' fill='#334'>Menyapu</text><text x='151' y='107' font-size='9' text-anchor='middle' fill='#334'>kelas</text><text x='151' y='118' font-size='9' text-anchor='middle' fill='#334'>bersama</text></g><g><rect x='183' y='22' width='54' height='110' rx='8' fill='#fff' stroke='#9aa'/><circle cx='210' cy='38' r='10' fill='#5b5bd6'/><text x='210' y='42' font-size='11' text-anchor='middle' fill='#fff' font-weight='bold'>4</text><text x='210' y='76' font-size='24' text-anchor='middle'>🌱</text><text x='210' y='96' font-size='9' text-anchor='middle' fill='#334'>Menyiram</text><text x='210' y='107' font-size='9' text-anchor='middle' fill='#334'>tanaman</text><text x='210' y='118' font-size='9' text-anchor='middle' fill='#334'>kelas</text></g><g><rect x='242' y='22' width='54' height='110' rx='8' fill='#fff' stroke='#9aa'/><circle cx='269' cy='38' r='10' fill='#5b5bd6'/><text x='269' y='42' font-size='11' text-anchor='middle' fill='#fff' font-weight='bold'>5</text><text x='269' y='76' font-size='24' text-anchor='middle'>🍬</text><text x='269' y='96' font-size='9' text-anchor='middle' fill='#334'>Membiarkan</text><text x='269' y='107' font-size='9' text-anchor='middle' fill='#334'>sampah di</text><text x='269' y='118' font-size='9' text-anchor='middle' fill='#334'>kolong</text></g></svg>"
   },
   {
-   "t": "pg", "m": "E", "lv": "C2",
-   "q": "Perhatikan infografik berikut!\n\nTujuan atau harapan yang ingin dicapai dari infografik tersebut adalah ....\n(1) Siswa terbiasa menjaga kebersihan sekolah.\n(2) Lingkungan sekolah nyaman untuk belajar.\n(3) Siswa membuang sampah di mana saja.\n(4) Siswa bekerja sama merawat kelas.",
-   "o": ["1, 2, dan 4", "1, 2, dan 3", "2, 3, dan 4", "1, 3, dan 4"],
-   "a": 0,
+   "t": "mcma",
+   "m": "E",
+   "lv": "C2",
+   "q": "Perhatikan infografik berikut!\n\nTujuan atau harapan yang ingin dicapai dari infografik tersebut adalah ....",
+   "o": [
+    "Siswa terbiasa menjaga kebersihan sekolah.",
+    "Lingkungan sekolah nyaman untuk belajar.",
+    "Siswa membuang sampah di mana saja.",
+    "Siswa bekerja sama merawat kelas."
+   ],
+   "a": [
+    0,
+    1,
+    3
+   ],
    "e": "Pernyataan 3 bertentangan dengan pesan infografik.",
    "svg": "<svg viewBox='0 0 300 140' role='img' style='width:100%;max-width:420px;background:#f6f9fc;border-radius:10px;margin-bottom:12px'><text x='150' y='14' font-size='11' text-anchor='middle' fill='#334' font-weight='bold'>Langkah Menjaga Kebersihan Sekolah</text><g><rect x='6' y='22' width='54' height='110' rx='8' fill='#fff' stroke='#9aa'/><circle cx='33' cy='38' r='10' fill='#5b5bd6'/><text x='33' y='42' font-size='11' text-anchor='middle' fill='#fff' font-weight='bold'>1</text><text x='33' y='76' font-size='24' text-anchor='middle'>🗑️</text><text x='33' y='96' font-size='9' text-anchor='middle' fill='#334'>Membuang</text><text x='33' y='107' font-size='9' text-anchor='middle' fill='#334'>sampah di</text><text x='33' y='118' font-size='9' text-anchor='middle' fill='#334'>tempatnya</text></g><g><rect x='65' y='22' width='54' height='110' rx='8' fill='#fff' stroke='#9aa'/><circle cx='92' cy='38' r='10' fill='#5b5bd6'/><text x='92' y='42' font-size='11' text-anchor='middle' fill='#fff' font-weight='bold'>2</text><text x='92' y='76' font-size='24' text-anchor='middle'>✏️</text><text x='92' y='96' font-size='9' text-anchor='middle' fill='#334'>Mencoret</text><text x='92' y='107' font-size='9' text-anchor='middle' fill='#334'>dinding</text><text x='92' y='118' font-size='9' text-anchor='middle' fill='#334'>kelas</text></g><g><rect x='124' y='22' width='54' height='110' rx='8' fill='#fff' stroke='#9aa'/><circle cx='151' cy='38' r='10' fill='#5b5bd6'/><text x='151' y='42' font-size='11' text-anchor='middle' fill='#fff' font-weight='bold'>3</text><text x='151' y='76' font-size='24' text-anchor='middle'>🧹</text><text x='151' y='96' font-size='9' text-anchor='middle' fill='#334'>Menyapu</text><text x='151' y='107' font-size='9' text-anchor='middle' fill='#334'>kelas</text><text x='151' y='118' font-size='9' text-anchor='middle' fill='#334'>bersama</text></g><g><rect x='183' y='22' width='54' height='110' rx='8' fill='#fff' stroke='#9aa'/><circle cx='210' cy='38' r='10' fill='#5b5bd6'/><text x='210' y='42' font-size='11' text-anchor='middle' fill='#fff' font-weight='bold'>4</text><text x='210' y='76' font-size='24' text-anchor='middle'>🌱</text><text x='210' y='96' font-size='9' text-anchor='middle' fill='#334'>Menyiram</text><text x='210' y='107' font-size='9' text-anchor='middle' fill='#334'>tanaman</text><text x='210' y='118' font-size='9' text-anchor='middle' fill='#334'>kelas</text></g><g><rect x='242' y='22' width='54' height='110' rx='8' fill='#fff' stroke='#9aa'/><circle cx='269' cy='38' r='10' fill='#5b5bd6'/><text x='269' y='42' font-size='11' text-anchor='middle' fill='#fff' font-weight='bold'>5</text><text x='269' y='76' font-size='24' text-anchor='middle'>🍬</text><text x='269' y='96' font-size='9' text-anchor='middle' fill='#334'>Membiarkan</text><text x='269' y='107' font-size='9' text-anchor='middle' fill='#334'>sampah di</text><text x='269' y='118' font-size='9' text-anchor='middle' fill='#334'>kolong</text></g></svg>"
   },
   {
-   "t": "pg", "m": "A", "lv": "C5",
-   "q": "Bacalah teks berikut!\n\nSari dan Lina bersahabat sejak kecil. Sari penyabar dan suka mengalah. Lina cepat marah, tetapi cepat pula memaafkan. Saat Lina lupa membawa bekal, Sari membagi bekalnya. Lina berterima kasih dan berjanji membantu Sari mengerjakan PR matematika karena Lina pandai berhitung.\n\nTentukan benar (B) atau salah (S) setiap pernyataan, urut dari nomor 1 sampai 3!\n(1) Sari memiliki sifat penyabar.\n(2) Lina pendiam dan tidak pernah marah.\n(3) Sari dan Lina saling membantu sesuai kelebihan masing-masing.",
-   "o": ["S – B – S", "B – S – B", "B – B – S", "S – S – B"],
-   "a": 1,
-   "e": "(1) Benar. (2) Salah, Lina cepat marah. (3) Benar, Sari berbagi bekal dan Lina membantu PR."
+   "t": "bs",
+   "m": "A",
+   "lv": "C5",
+   "q": "Bacalah teks berikut!\n\nSari dan Lina bersahabat sejak kecil. Sari penyabar dan suka mengalah. Lina cepat marah, tetapi cepat pula memaafkan. Saat Lina lupa membawa bekal, Sari membagi bekalnya. Lina berterima kasih dan berjanji membantu Sari mengerjakan PR matematika karena Lina pandai berhitung.",
+   "a": [
+    true,
+    false,
+    true
+   ],
+   "e": "(1) Benar. (2) Salah, Lina cepat marah. (3) Benar, Sari berbagi bekal dan Lina membantu PR.",
+   "s": [
+    "Sari memiliki sifat penyabar.",
+    "Lina pendiam dan tidak pernah marah.",
+    "Sari dan Lina saling membantu sesuai kelebihan masing-masing."
+   ]
   },
   {
-   "t": "pg", "m": "A", "lv": "C5",
-   "q": "Bacalah teks berikut!\n\nPak Joko menemukan dompet berisi uang di jalan. Meskipun sedang butuh uang, ia mencari pemilik dompet itu dan mengembalikannya. Pemilik dompet berterima kasih dan menawarkan hadiah, tetapi Pak Joko menolaknya dengan sopan.\n\nTentukan benar (B) atau salah (S) setiap pernyataan, urut dari nomor 1 sampai 3!\n(1) Pak Joko adalah orang yang jujur.\n(2) Pak Joko mengambil sebagian uang di dompet itu.\n(3) Pak Joko menerima hadiah dari pemilik dompet.",
-   "o": ["B – B – B", "S – B – B", "B – S – B", "B – S – S"],
-   "a": 3,
-   "e": "(1) Benar. (2) Salah, ia mengembalikan dompet utuh. (3) Salah, ia menolak hadiah."
+   "t": "bs",
+   "m": "A",
+   "lv": "C5",
+   "q": "Bacalah teks berikut!\n\nPak Joko menemukan dompet berisi uang di jalan. Meskipun sedang butuh uang, ia mencari pemilik dompet itu dan mengembalikannya. Pemilik dompet berterima kasih dan menawarkan hadiah, tetapi Pak Joko menolaknya dengan sopan.",
+   "a": [
+    true,
+    false,
+    false
+   ],
+   "e": "(1) Benar. (2) Salah, ia mengembalikan dompet utuh. (3) Salah, ia menolak hadiah.",
+   "s": [
+    "Pak Joko adalah orang yang jujur.",
+    "Pak Joko mengambil sebagian uang di dompet itu.",
+    "Pak Joko menerima hadiah dari pemilik dompet."
+   ]
   },
   {
-   "t": "pg", "m": "A", "lv": "C5",
-   "q": "Bacalah teks berikut!\n\nKak Nia tahu adiknya, Ardi, sedang demam. Ia menemani Ardi, menyiapkan air minum, dan memberi tahu ibu. Kak Nia membatalkan rencana bermain agar bisa merawat adiknya.\n\nTentukan benar (B) atau salah (S) setiap pernyataan, urut dari nomor 1 sampai 3!\n(1) Kak Nia peduli kepada adiknya.\n(2) Kak Nia mengorbankan waktu bermainnya demi adik.\n(3) Kak Nia membiarkan Ardi mengurus dirinya sendiri.",
-   "o": ["B – B – S", "B – S – S", "S – B – B", "B – B – B"],
-   "a": 0,
-   "e": "(1) dan (2) benar sesuai teks. (3) Salah, Kak Nia menemani dan merawat Ardi."
+   "t": "bs",
+   "m": "A",
+   "lv": "C5",
+   "q": "Bacalah teks berikut!\n\nKak Nia tahu adiknya, Ardi, sedang demam. Ia menemani Ardi, menyiapkan air minum, dan memberi tahu ibu. Kak Nia membatalkan rencana bermain agar bisa merawat adiknya.",
+   "a": [
+    true,
+    true,
+    false
+   ],
+   "e": "(1) dan (2) benar sesuai teks. (3) Salah, Kak Nia menemani dan merawat Ardi.",
+   "s": [
+    "Kak Nia peduli kepada adiknya.",
+    "Kak Nia mengorbankan waktu bermainnya demi adik.",
+    "Kak Nia membiarkan Ardi mengurus dirinya sendiri."
+   ]
   },
   {
-   "t": "pg", "m": "A", "lv": "C4",
-   "q": "Bacalah teks berikut!\n\nKucing kecil itu melompat ke atas pagar. Bulunya lembut dan putih. Ia mengeong keras, lalu berlari ke dapur.\n\nTentukan benar (B) atau salah (S) setiap pernyataan, urut dari nomor 1 sampai 3!\n(1) “kecil” termasuk kata kerja.\n(2) “melompat” termasuk kata kerja.\n(3) “lembut” termasuk kata sifat.",
-   "o": ["B – B – S", "B – S – B", "S – B – B", "S – S – S"],
-   "a": 2,
-   "e": "(1) Salah, kecil = kata sifat. (2) Benar. (3) Benar."
+   "t": "bs",
+   "m": "A",
+   "lv": "C4",
+   "q": "Bacalah teks berikut!\n\nKucing kecil itu melompat ke atas pagar. Bulunya lembut dan putih. Ia mengeong keras, lalu berlari ke dapur.",
+   "a": [
+    false,
+    true,
+    true
+   ],
+   "e": "(1) Salah, kecil = kata sifat. (2) Benar. (3) Benar.",
+   "s": [
+    "“kecil” termasuk kata kerja.",
+    "“melompat” termasuk kata kerja.",
+    "“lembut” termasuk kata sifat."
+   ]
   },
   {
-   "t": "pg", "m": "A", "lv": "C3",
-   "q": "Bacalah teks berikut!\n\nTaman kota itu sangat indah. Bunga mawar mekar di sudut taman. Rumputnya hijau dan segar. Anak-anak bermain di bawah pohon yang rindang.\n\nTentukan benar (B) atau salah (S) setiap pernyataan, urut dari nomor 1 sampai 3!\n(1) “mekar” termasuk kata sifat.\n(2) “bermain” termasuk kata sifat.\n(3) “hijau” menggambarkan sifat rumput.",
-   "o": ["B – B – S", "S – S – B", "S – B – B", "B – S – S"],
-   "a": 1,
-   "e": "(1) Salah, mekar = kata kerja. (2) Salah, bermain = kata kerja. (3) Benar, hijau = kata sifat."
+   "t": "bs",
+   "m": "A",
+   "lv": "C3",
+   "q": "Bacalah teks berikut!\n\nTaman kota itu sangat indah. Bunga mawar mekar di sudut taman. Rumputnya hijau dan segar. Anak-anak bermain di bawah pohon yang rindang.",
+   "a": [
+    false,
+    false,
+    true
+   ],
+   "e": "(1) Salah, mekar = kata kerja. (2) Salah, bermain = kata kerja. (3) Benar, hijau = kata sifat.",
+   "s": [
+    "“mekar” termasuk kata sifat.",
+    "“bermain” termasuk kata sifat.",
+    "“hijau” menggambarkan sifat rumput."
+   ]
   },
   {
-   "t": "pg", "m": "A", "lv": "C4",
-   "q": "Perhatikan puisi berikut!\n\nBunga mekar di taman pagi\nUmpama senyum yang menyapa\nNyanyian kumbang menemaninya\nGemerlap embun menghias daun\nAroma harum menyegarkan hati\n\nTentukan benar (B) atau salah (S) setiap pernyataan, urut dari nomor 1 sampai 3!\n(1) Huruf awal tiap baris membentuk kata BUNGA.\n(2) Puisi terdiri atas enam baris.\n(3) Puisi menggambarkan keindahan bunga di taman.",
-   "o": ["S – B – B", "B – B – S", "S – S – B", "B – S – B"],
-   "a": 3,
-   "e": "(1) Benar. (2) Salah, puisi terdiri atas lima baris. (3) Benar."
+   "t": "bs",
+   "m": "A",
+   "lv": "C4",
+   "q": "Perhatikan puisi berikut!\n\nBunga mekar di taman pagi\nUmpama senyum yang menyapa\nNyanyian kumbang menemaninya\nGemerlap embun menghias daun\nAroma harum menyegarkan hati",
+   "a": [
+    true,
+    false,
+    true
+   ],
+   "e": "(1) Benar. (2) Salah, puisi terdiri atas lima baris. (3) Benar.",
+   "s": [
+    "Huruf awal tiap baris membentuk kata BUNGA.",
+    "Puisi terdiri atas enam baris.",
+    "Puisi menggambarkan keindahan bunga di taman."
+   ]
   },
   {
-   "t": "pg", "m": "B", "lv": "C5",
-   "q": "Bacalah teks berikut!\n\nRaden Ajeng Kartini lahir di Jepara pada 21 April 1879. Ia putri seorang bupati. Kartini gemar membaca dan menulis surat kepada sahabat penanya di Belanda. Ia ingin perempuan Indonesia mendapat pendidikan. Surat-suratnya kemudian dibukukan dengan judul Habis Gelap Terbitlah Terang. Kartini wafat pada 17 September 1904. Tanggal lahirnya diperingati sebagai Hari Kartini.\n\nTentukan benar (B) atau salah (S) setiap pernyataan, urut dari nomor 1 sampai 3!\n(1) Kartini lahir di Jepara.\n(2) Kartini berjuang agar perempuan mendapat pendidikan.\n(3) Kartini wafat pada 21 April 1879.",
-   "o": ["B – S – B", "S – B – B", "B – B – S", "S – S – S"],
-   "a": 2,
-   "e": "(1) dan (2) benar. (3) Salah, 21 April 1879 adalah tanggal lahir; wafat 17 September 1904."
+   "t": "bs",
+   "m": "B",
+   "lv": "C5",
+   "q": "Bacalah teks berikut!\n\nRaden Ajeng Kartini lahir di Jepara pada 21 April 1879. Ia putri seorang bupati. Kartini gemar membaca dan menulis surat kepada sahabat penanya di Belanda. Ia ingin perempuan Indonesia mendapat pendidikan. Surat-suratnya kemudian dibukukan dengan judul Habis Gelap Terbitlah Terang. Kartini wafat pada 17 September 1904. Tanggal lahirnya diperingati sebagai Hari Kartini.",
+   "a": [
+    true,
+    true,
+    false
+   ],
+   "e": "(1) dan (2) benar. (3) Salah, 21 April 1879 adalah tanggal lahir; wafat 17 September 1904.",
+   "s": [
+    "Kartini lahir di Jepara.",
+    "Kartini berjuang agar perempuan mendapat pendidikan.",
+    "Kartini wafat pada 21 April 1879."
+   ]
   },
   {
-   "t": "pg", "m": "B", "lv": "C5",
-   "q": "Bacalah teks berikut!\n\nSetiap Jumat pagi, siswa SDN Brebes 1 mengadakan Jumat Bersih. Siswa dibagi menjadi beberapa kelompok: ada yang menyapu halaman, mengelap jendela, dan memungut sampah. Kegiatan selesai sebelum jam pelajaran dimulai. Dengan Jumat Bersih, siswa belajar bertanggung jawab dan bekerja sama.\n\nTentukan benar (B) atau salah (S) setiap pernyataan, urut dari nomor 1 sampai 3!\n(1) Jumat Bersih diadakan setiap hari Senin.\n(2) Siswa dibagi menjadi beberapa kelompok kerja.\n(3) Kegiatan ini melatih kerja sama dan tanggung jawab.",
-   "o": ["S – B – B", "B – B – S", "B – S – B", "S – S – B"],
-   "a": 0,
-   "e": "(1) Salah, setiap Jumat pagi. (2) dan (3) benar sesuai teks."
+   "t": "bs",
+   "m": "B",
+   "lv": "C5",
+   "q": "Bacalah teks berikut!\n\nSetiap Jumat pagi, siswa SDN Brebes 1 mengadakan Jumat Bersih. Siswa dibagi menjadi beberapa kelompok: ada yang menyapu halaman, mengelap jendela, dan memungut sampah. Kegiatan selesai sebelum jam pelajaran dimulai. Dengan Jumat Bersih, siswa belajar bertanggung jawab dan bekerja sama.",
+   "a": [
+    false,
+    true,
+    true
+   ],
+   "e": "(1) Salah, setiap Jumat pagi. (2) dan (3) benar sesuai teks.",
+   "s": [
+    "Jumat Bersih diadakan setiap hari Senin.",
+    "Siswa dibagi menjadi beberapa kelompok kerja.",
+    "Kegiatan ini melatih kerja sama dan tanggung jawab."
+   ]
   },
   {
-   "t": "pg", "m": "B", "lv": "C4",
-   "q": "Perhatikan kalimat-kalimat berikut!\n\n(1) Ayah membaca koran di teras.\n(2) Kakak sedang belajar di kamar.\n(3) Ibu menjemur pakaian di halaman.\n(4) Adik bermain bola bersama teman.\n(5) Nenek menyapu lantai dapur.\n\nTentukan benar (B) atau salah (S) setiap pernyataan, urut dari nomor 1 sampai 3!\n(1) Kalimat nomor 1, 3, dan 5 memuat kata berawalan me-.\n(2) Kalimat nomor 2 memuat kata berawalan me-.\n(3) Kalimat nomor 4 memuat kata berawalan ber-.",
-   "o": ["S – B – B", "B – S – B", "B – B – S", "S – S – B"],
-   "a": 1,
-   "e": "(1) Benar: membaca, menjemur, menyapu. (2) Salah, belajar berawalan ber-. (3) Benar, bermain berawalan ber-."
+   "t": "bs",
+   "m": "B",
+   "lv": "C4",
+   "q": "Perhatikan kalimat-kalimat berikut!\n\n(1) Ayah membaca koran di teras.\n(2) Kakak sedang belajar di kamar.\n(3) Ibu menjemur pakaian di halaman.\n(4) Adik bermain bola bersama teman.\n(5) Nenek menyapu lantai dapur.",
+   "a": [
+    true,
+    false,
+    true
+   ],
+   "e": "(1) Benar: membaca, menjemur, menyapu. (2) Salah, belajar berawalan ber-. (3) Benar, bermain berawalan ber-.",
+   "s": [
+    "Kalimat nomor 1, 3, dan 5 memuat kata berawalan me-.",
+    "Kalimat nomor 2 memuat kata berawalan me-.",
+    "Kalimat nomor 4 memuat kata berawalan ber-."
+   ]
   },
   {
-   "t": "pg", "m": "E", "lv": "C5",
-   "q": "Perhatikan infografik berikut!\n\nTentukan benar (B) atau salah (S) setiap pernyataan, urut dari nomor 1 sampai 3!\n(1) Tiket anak lebih murah Rp5.000 daripada tiket dewasa.\n(2) Taman wisata tutup pukul 16.00.\n(3) Taman bermain berada di sebelah barat taman hijau.",
-   "o": ["B – B – S", "S – B – B", "B – B – B", "B – S – S"],
-   "a": 3,
+   "t": "bs",
+   "m": "E",
+   "lv": "C5",
+   "q": "Perhatikan infografik berikut!",
+   "a": [
+    true,
+    false,
+    false
+   ],
    "e": "(1) Benar: Rp15.000 − Rp10.000 = Rp5.000. (2) Salah, tutup pukul 17.00. (3) Salah, taman bermain di sebelah timur taman hijau.",
-   "svg": "<svg viewBox='0 0 300 170' role='img' style='width:100%;max-width:420px;background:#f6f9fc;border-radius:10px;margin-bottom:12px'><text x='150' y='13' font-size='11' text-anchor='middle' fill='#334' font-weight='bold'>Taman Wisata Wana Asri (ilustrasi)</text><path d='M28 52V30' stroke='#334' stroke-width='2'/><path d='M23 36L28 28L33 36' fill='none' stroke='#334' stroke-width='2'/><text x='28' y='24' font-size='10' text-anchor='middle' fill='#334' font-weight='bold'>U</text><rect x='50' y='24' width='80' height='34' fill='#b6d4f4' stroke='#79a'/><text x='90' y='45' font-size='10' text-anchor='middle' fill='#234'>Kolam Ikan</text><rect x='8' y='66' width='52' height='44' fill='#ffe29a' stroke='#c9a'/><text x='34' y='91' font-size='10' text-anchor='middle' fill='#234'>Gazebo</text><rect x='64' y='66' width='52' height='44' fill='#bfe3b4' stroke='#6a9'/><text x='90' y='85' font-size='10' text-anchor='middle' fill='#234'>Taman</text><text x='90' y='97' font-size='10' text-anchor='middle' fill='#234'>Hijau</text><rect x='120' y='66' width='52' height='44' fill='#f4b6b6' stroke='#c99'/><text x='146' y='85' font-size='10' text-anchor='middle' fill='#234'>Taman</text><text x='146' y='97' font-size='10' text-anchor='middle' fill='#234'>Bermain</text><rect x='50' y='122' width='80' height='34' fill='#d9c2f0' stroke='#97b'/><text x='90' y='143' font-size='10' text-anchor='middle' fill='#234'>Loket Masuk</text><rect x='182' y='24' width='110' height='132' rx='8' fill='#fff' stroke='#9aa'/><text x='237' y='44' font-size='11' text-anchor='middle' fill='#5b5bd6' font-weight='bold'>TIKET MASUK</text><text x='237' y='64' font-size='10' text-anchor='middle' fill='#334'>Dewasa Rp15.000</text><text x='237' y='80' font-size='10' text-anchor='middle' fill='#334'>Anak Rp10.000</text><text x='237' y='108' font-size='11' text-anchor='middle' fill='#5b5bd6' font-weight='bold'>JAM BUKA</text><text x='237' y='126' font-size='10' text-anchor='middle' fill='#334'>08.00 – 17.00</text><text x='237' y='142' font-size='9' text-anchor='middle' fill='#667'>Setiap hari</text></svg>"
+   "svg": "<svg viewBox='0 0 300 170' role='img' style='width:100%;max-width:420px;background:#f6f9fc;border-radius:10px;margin-bottom:12px'><text x='150' y='13' font-size='11' text-anchor='middle' fill='#334' font-weight='bold'>Taman Wisata Wana Asri (ilustrasi)</text><path d='M28 52V30' stroke='#334' stroke-width='2'/><path d='M23 36L28 28L33 36' fill='none' stroke='#334' stroke-width='2'/><text x='28' y='24' font-size='10' text-anchor='middle' fill='#334' font-weight='bold'>U</text><rect x='50' y='24' width='80' height='34' fill='#b6d4f4' stroke='#79a'/><text x='90' y='45' font-size='10' text-anchor='middle' fill='#234'>Kolam Ikan</text><rect x='8' y='66' width='52' height='44' fill='#ffe29a' stroke='#c9a'/><text x='34' y='91' font-size='10' text-anchor='middle' fill='#234'>Gazebo</text><rect x='64' y='66' width='52' height='44' fill='#bfe3b4' stroke='#6a9'/><text x='90' y='85' font-size='10' text-anchor='middle' fill='#234'>Taman</text><text x='90' y='97' font-size='10' text-anchor='middle' fill='#234'>Hijau</text><rect x='120' y='66' width='52' height='44' fill='#f4b6b6' stroke='#c99'/><text x='146' y='85' font-size='10' text-anchor='middle' fill='#234'>Taman</text><text x='146' y='97' font-size='10' text-anchor='middle' fill='#234'>Bermain</text><rect x='50' y='122' width='80' height='34' fill='#d9c2f0' stroke='#97b'/><text x='90' y='143' font-size='10' text-anchor='middle' fill='#234'>Loket Masuk</text><rect x='182' y='24' width='110' height='132' rx='8' fill='#fff' stroke='#9aa'/><text x='237' y='44' font-size='11' text-anchor='middle' fill='#5b5bd6' font-weight='bold'>TIKET MASUK</text><text x='237' y='64' font-size='10' text-anchor='middle' fill='#334'>Dewasa Rp15.000</text><text x='237' y='80' font-size='10' text-anchor='middle' fill='#334'>Anak Rp10.000</text><text x='237' y='108' font-size='11' text-anchor='middle' fill='#5b5bd6' font-weight='bold'>JAM BUKA</text><text x='237' y='126' font-size='10' text-anchor='middle' fill='#334'>08.00 – 17.00</text><text x='237' y='142' font-size='9' text-anchor='middle' fill='#667'>Setiap hari</text></svg>",
+   "s": [
+    "Tiket anak lebih murah Rp5.000 daripada tiket dewasa.",
+    "Taman wisata tutup pukul 16.00.",
+    "Taman bermain berada di sebelah barat taman hijau."
+   ]
   }
-]
+ ]
 }

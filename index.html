@@ -24,7 +24,7 @@ details summary{font-weight:700;cursor:pointer}
 .pbw{flex:1;min-width:50px}.bar{height:12px;background:#d9e3f5;border-radius:9px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--green),var(--yel));border-radius:9px;transition:width .3s}
 .pill{background:#fff;border-radius:20px;padding:5px 9px;font-weight:800;font-size:14px;box-shadow:0 3px 8px #3b4a8018;white-space:nowrap}
 .tags{display:flex;gap:6px;margin-bottom:8px}.tag{background:var(--pri);color:#fff;border-radius:12px;padding:3px 11px;font-weight:800;font-size:13px}.t2{background:var(--or)}
-.qt{font-size:19px;font-weight:800;margin:6px 0 14px}
+.qt{font-size:19px;font-weight:800;margin:6px 0 14px;white-space:pre-line}
 .opt{display:flex;align-items:center;gap:12px;width:100%;text-align:left;border:3px solid var(--ln);background:#fff;border-radius:18px;padding:12px;margin:9px 0;font:inherit;font-size:17px;color:var(--ink);cursor:pointer;box-shadow:0 4px 0 var(--ln);transition:transform .08s}
 .opt:active{transform:translateY(3px);box-shadow:none}.opt i{flex:none;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-weight:900;color:#fff;background:var(--pri)}
 .opt:nth-child(2) i{background:var(--green)}.opt:nth-child(3) i{background:var(--or)}.opt:nth-child(4) i{background:#b45bd6}
@@ -41,6 +41,7 @@ details summary{font-weight:700;cursor:pointer}
 .gr{display:grid;grid-template-columns:repeat(auto-fill,minmax(44px,1fr));gap:6px;margin-top:10px}
 .chip{border:2px solid var(--ln);background:#fff;border-radius:12px;padding:8px 0;font:inherit;font-weight:800;cursor:pointer;color:var(--ink)}
 .chip.dn{background:#efefff;border-color:var(--pri)}.chip.ok{background:var(--green);color:#fff;border-color:var(--green)}.chip.no{background:var(--red);color:#fff;border-color:var(--red)}.chip.now{outline:3px solid var(--yel)}
+.bsr{border:3px solid var(--ln);border-radius:18px;padding:10px;margin:9px 0}.bst{font-weight:700;margin-bottom:8px}.bsb{display:grid;grid-template-columns:1fr 1fr;gap:8px}.bsb .opt{margin:0;justify-content:center;padding:10px;font-weight:800}
 .c{text-align:center}.stars{font-size:44px;letter-spacing:4px}
 .ring{--p:0;width:150px;height:150px;border-radius:50%;margin:10px auto;background:conic-gradient(var(--green) calc(var(--p)*1%),#e6ecf5 0);display:grid;place-items:center}
 .ring>div{width:116px;height:116px;border-radius:50%;background:#fff;display:grid;place-content:center}.ring b{font-size:30px}
@@ -79,14 +80,15 @@ const norm=s=>String(s??'').toLowerCase().trim().replace(/[.,!?;]/g,' ').replace
 const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
 const LS={g(k){try{return localStorage.getItem(k)}catch(e){return null}},s(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
 const rnd=a=>a[Math.floor(Math.random()*a.length)];
-const SEC={pg:'Pilihan Ganda',fill:'Isian',essay:'Uraian'};
+const SEC={pg:'Pilihan Ganda',fill:'Isian',essay:'Uraian',mcma:'Pilihan Ganda Kompleks',bs:'Benar / Salah'};
 const GOOD=['Hebat! 🎉','Keren banget! ⭐','Tepat sekali! 👏','Pintar! 💪'],BAD=['Tidak apa-apa, ayo belajar dari sini 💡','Hampir! Baca penjelasannya ya 📖','Salah itu wajar, kita ingat lain kali 🌱'];
 let B,BASE,mode='L',cur=0,ans=[],chk=[],rs=[],ms=[],pts=0,st=0,t0=0,tick,snd=true,AC,WR=[],eg=[],dur=0;
 function lev(a,b){const d=[];for(let i=0;i<=a.length;i++)d[i]=[i];for(let j=1;j<=b.length;j++)d[0][j]=j;for(let i=1;i<=a.length;i++)for(let j=1;j<=b.length;j++)d[i][j]=Math.min(d[i-1][j]+1,d[i][j-1]+1,d[i-1][j-1]+(a[i-1]==b[j-1]?0:1));return d[a.length][b.length]}
 const near=(a,b)=>{if(a===b)return true;if(/\d/.test(a+b))return false;const L=Math.min(a.length,b.length);return L>=5&&lev(a,b)<=(L>=12?2:1)};
 function fillOk(q,v){const n=norm(v);if(!n)return false;return q.all?q.all.every(k=>n.split(' ').some(w=>near(w,k))):q.a.some(x=>near(n,norm(x)))}
-function ok(q,i){return q.t==='pg'?ans[i]===q.a:q.t==='fill'?fillOk(q,ans[i]):null}
-const has=i=>ans[i]!==null&&String(ans[i]).trim()!=='';
+function ok(q,i){const v=ans[i];return q.t==='pg'?v===q.a:q.t==='fill'?fillOk(q,v):q.t==='mcma'?Array.isArray(v)&&v.length==q.a.length&&q.a.every(x=>v.includes(x)):q.t==='bs'?Array.isArray(v)&&q.a.every((x,j)=>v[j]===x):null}
+const L=j=>String.fromCharCode(65+j);
+const has=i=>{const v=ans[i],q=B.q[i];return q.t=='bs'?Array.isArray(v)&&v.length==q.s.length&&v.every(x=>x!==null):v!==null&&String(v).trim()!==''};
 function beep(f,d=.12,t='sine'){if(!snd)return;try{AC=AC||new(window.AudioContext||webkitAudioContext)();const o=AC.createOscillator(),g=AC.createGain();o.type=t;o.frequency.value=f;g.gain.value=.08;o.connect(g);g.connect(AC.destination);o.start();o.stop(AC.currentTime+d)}catch(e){}}
 const good=()=>{beep(660);setTimeout(()=>beep(880),110)},bad=()=>beep(200,.25,'triangle');
 function show(id){['home','quiz','res','rev'].forEach(x=>$(x).classList.toggle('h',x!==id));window.scrollTo(0,0)}
@@ -102,14 +104,25 @@ function start(b,idx){BASE=b;B=idx?{...b,q:idx.map(i=>({...b.q[i],no:i+1})),sub:
  if(mode=='S')tick=setInterval(()=>{const r=B.waktu*60-Math.floor((Date.now()-t0)/1000),a=Math.abs(r);$('tm').textContent=(r<0?'+':'')+String(Math.floor(a/60)).padStart(2,'0')+':'+String(a%60).padStart(2,'0')},500);draw()}
 function draw(){const q=B.q[cur],n=B.q.length,done=chk[cur],a=$('ar');
  $('pb').style.width=(cur+1)/n*100+'%';$('cnt').textContent=(cur+1)+' dari '+n;$('pts').textContent=pts;$('st').textContent=st;
- $('qn').textContent='Soal '+(q.no||cur+1);$('sec').textContent=SEC[q.t];$('qt').textContent=q.q;$('fig').innerHTML=q.svg||'';a.innerHTML='';
+ $('qn').textContent='Soal '+(q.no||cur+1);$('sec').textContent=SEC[q.t];$('qt').textContent=q.q+(q.t=='mcma'?'\n\n(Pilih semua jawaban yang benar)':'');$('fig').innerHTML=q.svg||'';a.innerHTML='';
  if(q.t=='pg')q.o.forEach((t,j)=>{const b=document.createElement('button');b.className='opt';b.innerHTML='<i></i><span></span>';b.firstChild.textContent=String.fromCharCode(65+j);b.lastChild.textContent=t;
   if(ans[cur]===j)b.classList.add('sel');if(done){b.disabled=true;b.classList.remove('sel');if(j===q.a)b.classList.add('right');else if(ans[cur]===j)b.classList.add('wrong')}
   b.onclick=()=>{ans[cur]=j;[...a.children].forEach((c,k)=>c.classList.toggle('sel',k===j));upd();beep(440,.05)};a.append(b)});
+ else if(q.t=='mcma')q.o.forEach((t,j)=>{const b=document.createElement('button');b.className='opt';b.innerHTML='<i></i><span></span>';b.firstChild.textContent=L(j);b.lastChild.textContent=t;
+  const on=(ans[cur]||[]).includes(j);if(on)b.classList.add('sel');
+  if(done){b.disabled=true;b.classList.remove('sel');if(q.a.includes(j))b.classList.add('right');else if(on)b.classList.add('wrong')}
+  b.onclick=()=>{let A=ans[cur]||[];A=A.includes(j)?A.filter(x=>x!==j):[...A,j].sort((x,y)=>x-y);ans[cur]=A;b.classList.toggle('sel');upd();beep(440,.05)};a.append(b)});
+ else if(q.t=='bs'){if(!Array.isArray(ans[cur]))ans[cur]=Array(q.s.length).fill(null);const A=ans[cur];
+  q.s.forEach((t,j)=>{const r=document.createElement('div'),h=document.createElement('div'),g=document.createElement('div');r.className='bsr';h.className='bst';h.textContent='('+(j+1)+') '+t;g.className='bsb';
+   [[true,'✅ Benar'],[false,'❌ Salah']].forEach(([v,lb])=>{const b=document.createElement('button');b.className='opt';b.textContent=lb;
+    if(A[j]===v)b.classList.add('sel');
+    if(done){b.disabled=true;b.classList.remove('sel');if(q.a[j]===v)b.classList.add('right');else if(A[j]===v)b.classList.add('wrong')}
+    b.onclick=()=>{A[j]=v;[...g.children].forEach(c=>c.classList.remove('sel'));b.classList.add('sel');upd();beep(440,.05)};g.append(b)});
+   r.append(h,g);a.append(r)})}
  else{const e=document.createElement(q.t=='fill'?'input':'textarea');if(q.t=='fill')e.type='text';e.placeholder=q.t=='fill'?'Ketik jawabanmu...':'Tulis jawabanmu di sini...';e.value=ans[cur]??'';e.disabled=done;
   e.oninput=()=>{ans[cur]=e.value;upd()};e.onkeydown=ev=>{if(ev.key=='Enter'&&q.t=='fill'&&!$('go').disabled)go()};a.append(e)}
  const f=$('fb');if(!done)f.className='fb h';else{const r=rs[cur];f.className='fb '+(r===null?'nt':r?'ok':'no');
-  const d=q.t=='pg'?`Jawaban benar: ${String.fromCharCode(65+q.a)}. ${q.o[q.a]}\n${q.e}`:q.t=='fill'?`Jawaban: ${q.all?q.all.join(', '):q.a[0]}\n${q.e}`:'Pedoman jawaban:\n'+q.g;
+  const d=q.t=='pg'?`Jawaban benar: ${String.fromCharCode(65+q.a)}. ${q.o[q.a]}\n${q.e}`:q.t=='fill'?`Jawaban: ${q.all?q.all.join(', '):q.a[0]}\n${q.e}`:q.t=='mcma'?`Jawaban benar: ${q.a.map(L).join(', ')}\n${q.e}`:q.t=='bs'?`Kunci: ${q.a.map((v,j)=>(j+1)+' = '+(v?'Benar':'Salah')).join(', ')}\n${q.e}`:'Pedoman jawaban:\n'+q.g;
   f.innerHTML='<div class="mm">🦉</div><div><b></b><p></p></div>';f.querySelector('b').textContent=ms[cur];f.querySelector('p').textContent=d;if(q.t=='essay')f.lastChild.append(gradeBtns(cur,()=>draw()))}
  upd();grid()}
 function upd(){const q=B.q[cur],last=cur==B.q.length-1,m=$('go');$('pv').disabled=!cur;
@@ -131,9 +144,9 @@ function summary(first){let s=0,tot=0,ung=0,M={};WR=[];
  $('mt').innerHTML=Object.entries(M).map(([k,v])=>{const q=Math.round(v[0]/v[1]*100);return `<div class="mb"><div class="ml"><span>${esc(k)}</span><b>${f1(v[0])}/${v[1]}</b></div><div class="tr"><i style="width:${q}%;background:${q<70?'var(--red)':'var(--green)'}"></i></div>${q<70?'<small>Perlu dipelajari lagi 📖</small>':''}</div>`}).join('');
  $('rw').classList.toggle('h',!WR.length);if(!B.sub){const k='best:'+B.id+':'+mode;if(p>(+LS.g(k)||0))LS.s(k,p)}if(first&&sr>=2)confetti()}
 function confetti(){for(let i=0;i<30;i++){const s=document.createElement('span');s.className='cf';s.textContent=rnd(['🎉','⭐','✨','🎈','🎊']);s.style.left=Math.random()*96+'vw';s.style.animationDelay=Math.random()*1.2+'s';s.style.fontSize=14+Math.random()*18+'px';document.body.append(s);setTimeout(()=>s.remove(),4500)}}
-function review(){const rc=$('rc');rc.innerHTML='';B.q.forEach((q,i)=>{const d=document.createElement('div');d.className='ri';const h=document.createElement('b');h.textContent=(q.no||i+1)+'. '+q.q;d.append(h);
+function review(){const rc=$('rc');rc.innerHTML='';B.q.forEach((q,i)=>{const d=document.createElement('div');d.className='ri';const h=document.createElement('b');h.textContent=(q.no||i+1)+'. '+q.q;h.style.whiteSpace='pre-line';d.append(h);
  if(q.svg){const f=document.createElement('div');f.innerHTML=q.svg;d.append(f)}const r=ok(q,i),f=document.createElement('div');f.className='fb '+(r===null?'nt':r?'ok':'no');f.style.whiteSpace='pre-wrap';
- f.textContent=(r===null?'📝 ':r?'✅ ':'❌ ')+(q.t=='pg'?`Jawabanmu: ${ans[i]===null?'-':String.fromCharCode(65+ans[i])} | Kunci: ${String.fromCharCode(65+q.a)}. ${q.o[q.a]}\n${q.e}`:q.t=='fill'?`Jawabanmu: ${ans[i]||'-'} | Kunci: ${q.all?q.all.join(', '):q.a[0]}\n${q.e}`:`Jawabanmu: ${ans[i]||'-'}\nPedoman: ${q.g}`);d.append(f);
+ f.textContent=(r===null?'📝 ':r?'✅ ':'❌ ')+(q.t=='pg'?`Jawabanmu: ${ans[i]===null?'-':String.fromCharCode(65+ans[i])} | Kunci: ${String.fromCharCode(65+q.a)}. ${q.o[q.a]}\n${q.e}`:q.t=='fill'?`Jawabanmu: ${ans[i]||'-'} | Kunci: ${q.all?q.all.join(', '):q.a[0]}\n${q.e}`:q.t=='mcma'?`Pilihan:\n${q.o.map((t,j)=>L(j)+'. '+t).join('\n')}\nJawabanmu: ${(ans[i]||[]).map(L).join(', ')||'-'} | Kunci: ${q.a.map(L).join(', ')}\n${q.e}`:q.t=='bs'?`${q.s.map((t,j)=>{const v=ans[i]&&ans[i][j];return '('+(j+1)+') '+t+'\n     Jawabanmu: '+(v==null?'-':v?'Benar':'Salah')+' | Kunci: '+(q.a[j]?'Benar':'Salah')}).join('\n')}\n${q.e}`:`Jawabanmu: ${ans[i]||'-'}\nPedoman: ${q.g}`);d.append(f);
  if(q.t=='essay'){const w=document.createElement('div'),mk=()=>{w.innerHTML='<small>Nilai jawabanmu sendiri (dengan bantuan bapak/ibu):</small>';w.append(gradeBtns(i,()=>{summary(false);mk()}))};mk();d.append(w)}
  rc.append(d)})}
 $('nm').value=LS.g('nama')||'';$('nm').oninput=()=>{LS.s('nama',$('nm').value);menu()};
@@ -147,8 +160,10 @@ $('imp').onchange=async e=>{for(const f of e.target.files){try{tambah(JSON.parse
 /* ===== PEMUAT BANK SOAL dari folder soal/ ===== */
 const BANKS=[],WARN=[];let INFO='Memuat daftar soal...';
 function cek(b,f){if(!b||!b.nama||!Array.isArray(b.q)||!b.q.length)return [f+': harus punya "nama" dan "q" (daftar soal), file dilewati'];const w=[];
- b.q.forEach((q,i)=>{const n=f+' no.'+(i+1);if(!['pg','fill','essay'].includes(q.t))w.push(n+': "t" harus pg, fill, atau essay');if(!q.q)w.push(n+': teks soal "q" kosong');
+ b.q.forEach((q,i)=>{const n=f+' no.'+(i+1);if(!['pg','mcma','bs','fill','essay'].includes(q.t))w.push(n+': "t" harus pg, mcma, bs, fill, atau essay');if(!q.q)w.push(n+': teks soal "q" kosong');
   if(q.t=='pg'&&(!Array.isArray(q.o)||q.o.length<2||!Number.isInteger(q.a)||q.a<0||q.a>=q.o.length))w.push(n+': pilihan "o" atau kunci "a" (angka urutan mulai 0) salah');
+  if(q.t=='mcma'&&(!Array.isArray(q.o)||q.o.length<2||!Array.isArray(q.a)||!q.a.length||q.a.some(x=>!Number.isInteger(x)||x<0||x>=q.o.length)))w.push(n+': mcma butuh pilihan "o" dan kunci "a" berupa daftar angka (mulai 0)');
+  if(q.t=='bs'&&(!Array.isArray(q.s)||!q.s.length||!Array.isArray(q.a)||q.a.length!=q.s.length||q.a.some(x=>typeof x!='boolean')))w.push(n+': bs butuh pernyataan "s" dan kunci "a" berupa daftar true/false yang jumlahnya sama');
   if(q.t=='fill'&&!((q.all&&q.all.length)||(q.a&&q.a.length)))w.push(n+': isian butuh "a" (daftar jawaban) atau "all"');
   if(q.t=='essay'&&!q.g)w.push(n+': uraian butuh pedoman "g"');
   if(q.m&&b.materi&&Object.keys(b.materi).length&&!b.materi[q.m])w.push(n+': kode materi "'+q.m+'" tidak ada di "materi"')});return w}

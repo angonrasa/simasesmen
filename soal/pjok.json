@@ -1,0 +1,526 @@
+{
+ "id": "pjok5",
+ "nama": "PJOK Kelas 5 (ASAS Sem. 1)",
+ "mapel": "PJOK",
+ "ikon": "🏃",
+ "kelas": 5,
+ "waktu": 60,
+ "materi": {
+  "E": "Eksplorasi gerak",
+  "B": "Berpikir cerdas, bergerak taktis",
+  "A": "Aturan baru, permainan seru"
+ },
+ "q": [
+  {
+   "t": "pg",
+   "m": "E",
+   "lv": "C1",
+   "q": "Sebelum memulai eksplorasi gerak dasar, hal yang harus dilakukan terlebih dahulu adalah ....",
+   "o": [
+    "Langsung berlari sekuat tenaga",
+    "Makan makanan berat",
+    "Melakukan pemanasan dan memastikan tempat bergerak aman",
+    "Beristirahat sambil duduk"
+   ],
+   "a": 2,
+   "e": "Pemanasan menyiapkan tubuh, dan area yang aman mencegah cedera."
+  },
+  {
+   "t": "pg",
+   "m": "E",
+   "lv": "C2",
+   "q": "Gerakan melempar dan menangkap bola termasuk gerak dasar ....",
+   "o": [
+    "manipulatif",
+    "lokomotor",
+    "nonlokomotor",
+    "statis"
+   ],
+   "a": 0,
+   "e": "Gerak yang memakai alat atau objek disebut gerak manipulatif."
+  },
+  {
+   "t": "pg",
+   "m": "E",
+   "lv": "C1",
+   "q": "Gerakan menahan atau menghentikan bola agar bola tetap dikuasai dan tidak lepas disebut ....",
+   "o": [
+    "menendang bola",
+    "mengontrol bola",
+    "melempar bola",
+    "memukul bola"
+   ],
+   "a": 1,
+   "e": "Mengontrol bola berarti menguasai bola agar tidak lepas."
+  },
+  {
+   "t": "pg",
+   "m": "E",
+   "lv": "C2",
+   "q": "Gerakan yang dapat dilakukan dalam aktivitas air adalah ....",
+   "o": [
+    "memanjat dan bergelantungan di tali",
+    "berlari cepat di lapangan",
+    "melompat tinggi di atas matras",
+    "berjalan, meluncur, dan menggerakkan kaki di dalam air"
+   ],
+   "a": 3,
+   "e": "Eksplorasi gerak di air antara lain berjalan, meluncur, dan menggerakkan anggota tubuh di dalam air."
+  },
+  {
+   "t": "pg",
+   "m": "E",
+   "lv": "C2",
+   "q": "Hal yang dilarang dilakukan di tepi kolam renang adalah ....",
+   "o": [
+    "berjalan pelan",
+    "berlari dan bercanda",
+    "memakai topi renang",
+    "mandi sebelum berenang"
+   ],
+   "a": 1,
+   "e": "Lantai tepi kolam licin, sehingga berlari dan bercanda bisa membuat terpeleset."
+  },
+  {
+   "t": "pg",
+   "m": "E",
+   "lv": "C1",
+   "q": "Kemampuan memahami posisi tubuh dalam suatu ruang disebut kesadaran ....",
+   "o": [
+    "ruang (space awareness)",
+    "usaha (effort awareness)",
+    "hubungan (relationship awareness)",
+    "waktu"
+   ],
+   "a": 0,
+   "e": "Space awareness = kesadaran ruang, yaitu ke mana dan di mana tubuh bergerak."
+  },
+  {
+   "t": "pg",
+   "m": "E",
+   "lv": "C1",
+   "q": "Kemampuan mengenali dan mengatur usaha atau tenaga saat bergerak, misalnya bergerak cepat atau lambat, kuat atau lemah, disebut kesadaran ....",
+   "o": [
+    "ruang",
+    "hubungan",
+    "usaha (effort awareness)",
+    "bentuk"
+   ],
+   "a": 2,
+   "e": "Effort awareness = kesadaran usaha, yaitu seberapa besar tenaga yang dipakai."
+  },
+  {
+   "t": "pg",
+   "m": "E",
+   "lv": "C1",
+   "q": "Rani menyesuaikan gerakannya dengan gerakan temannya saat menari berpasangan. Kemampuan ini disebut kesadaran ....",
+   "o": [
+    "ruang",
+    "usaha",
+    "waktu",
+    "hubungan (relationship awareness)"
+   ],
+   "a": 3,
+   "e": "Relationship awareness = kesadaran hubungan dengan objek atau orang lain di sekitar."
+  },
+  {
+   "t": "pg",
+   "m": "B",
+   "lv": "C2",
+   "q": "Cara menguji strategi gerak secara langsung adalah ....",
+   "o": [
+    "mencobanya dalam situasi bermain",
+    "membayangkannya saja di rumah",
+    "menonton televisi",
+    "menghafal nama pemain"
+   ],
+   "a": 0,
+   "e": "Strategi diuji dengan dipraktikkan langsung dalam permainan atau latihan."
+  },
+  {
+   "t": "pg",
+   "m": "B",
+   "lv": "C2",
+   "q": "Aktivitas yang bukan latihan strategi gerak adalah ....",
+   "o": [
+    "mengoper bola ke ruang yang kosong",
+    "memilih arah lari untuk menghindari lawan",
+    "menentukan posisi berdiri agar mudah menerima bola",
+    "duduk di pinggir lapangan sambil bermain gawai"
+   ],
+   "a": 3,
+   "e": "Tiga pilihan lain melibatkan pengambilan keputusan gerak dalam permainan."
+  },
+  {
+   "t": "pg",
+   "m": "A",
+   "lv": "C1",
+   "q": "Aktivitas jasmani yang dilakukan untuk kesenangan, hiburan, dan bebas disebut ....",
+   "o": [
+    "bekerja",
+    "bermain",
+    "bertanding resmi",
+    "belajar"
+   ],
+   "a": 1,
+   "e": "Bermain dilakukan secara bebas dan menyenangkan."
+  },
+  {
+   "t": "pg",
+   "m": "A",
+   "lv": "C2",
+   "q": "Cara memodifikasi permainan yang tidak tepat adalah ....",
+   "o": [
+    "mengecilkan ukuran lapangan untuk pemula",
+    "mengganti bola keras dengan bola lunak",
+    "menghilangkan aturan keselamatan agar permainan lebih cepat",
+    "mengurangi jumlah pemain dalam satu regu"
+   ],
+   "a": 2,
+   "e": "Modifikasi boleh mengubah alat, lapangan, atau jumlah pemain, tetapi tidak boleh menghilangkan keselamatan."
+  },
+  {
+   "t": "pg",
+   "m": "E",
+   "lv": "C1",
+   "q": "Kegiatan mencoba dan menemukan berbagai kemungkinan gerak tubuh secara bebas maupun terarah disebut ....",
+   "o": [
+    "eksplorasi gerak",
+    "pertandingan",
+    "pemanasan",
+    "pendinginan"
+   ],
+   "a": 0,
+   "e": "Eksplorasi gerak adalah menjelajahi kemungkinan gerak tubuh."
+  },
+  {
+   "t": "pg",
+   "m": "E",
+   "lv": "C2",
+   "q": "Konsep dasar gerak yang melatih koordinasi dan kekuatan tubuh adalah ....",
+   "o": [
+    "duduk, berbaring, dan diam",
+    "menonton dan mendengarkan",
+    "makan dan minum",
+    "gerak lokomotor, yaitu berjalan, berlari, melompat, dan meloncat"
+   ],
+   "a": 3,
+   "e": "Gerak lokomotor melibatkan banyak otot dan melatih koordinasi."
+  },
+  {
+   "t": "pg",
+   "m": "E",
+   "lv": "C2",
+   "q": "Gerakan yang menyebabkan tubuh berpindah tempat adalah ....",
+   "o": [
+    "memutar badan di tempat",
+    "mengayunkan lengan di tempat",
+    "berlari dari garis start ke garis finis",
+    "membungkuk dan menegakkan badan"
+   ],
+   "a": 2,
+   "e": "Gerak lokomotor memindahkan tubuh dari satu tempat ke tempat lain, contohnya berlari."
+  },
+  {
+   "t": "pg",
+   "m": "E",
+   "lv": "C2",
+   "q": "Berjalan, berlari, melompat, dan meloncat dikelompokkan sebagai gerak ....",
+   "o": [
+    "nonlokomotor",
+    "lokomotor",
+    "manipulatif",
+    "statis"
+   ],
+   "a": 1,
+   "e": "Keempatnya memindahkan tubuh dari satu tempat ke tempat lain."
+  },
+  {
+   "t": "pg",
+   "m": "E",
+   "lv": "C2",
+   "q": "Dalam permainan zona petualang, siswa berpindah dari satu zona ke zona lain dengan berjalan, berlari, melompat, dan meloncat melewati rintangan. Unsur gerakan yang dilatih adalah ....",
+   "o": [
+    "gerak lokomotor dan kelincahan",
+    "gerak diam di tempat saja",
+    "gerak melempar saja",
+    "gerak nonlokomotor saja"
+   ],
+   "a": 0,
+   "e": "Berpindah melewati rintangan melatih gerak lokomotor dan kelincahan."
+  },
+  {
+   "t": "pg",
+   "m": "E",
+   "lv": "C2",
+   "q": "Menendang, melempar, menangkap, dan menggiring bola dikelompokkan sebagai gerak ....",
+   "o": [
+    "lokomotor",
+    "nonlokomotor",
+    "manipulatif",
+    "statis"
+   ],
+   "a": 2,
+   "e": "Keempatnya menggunakan alat atau objek berupa bola."
+  },
+  {
+   "t": "pg",
+   "m": "E",
+   "lv": "C2",
+   "q": "Mengayun, memutar, jongkok, dan membungkuk dikelompokkan sebagai gerak ....",
+   "o": [
+    "lokomotor",
+    "manipulatif",
+    "statis",
+    "nonlokomotor"
+   ],
+   "a": 3,
+   "e": "Gerak nonlokomotor dilakukan di tempat tanpa berpindah."
+  },
+  {
+   "t": "pg",
+   "m": "A",
+   "lv": "C1",
+   "q": "Kelompok olahraga yang menggunakan bola besar adalah ....",
+   "o": [
+    "bulu tangkis, tenis meja, dan kasti",
+    "sepak bola, bola voli, dan bola basket",
+    "renang, senam, dan atletik",
+    "catur, bulu tangkis, dan panahan"
+   ],
+   "a": 1,
+   "e": "Sepak bola, bola voli, dan bola basket memakai bola berukuran besar."
+  },
+  {
+   "t": "pg",
+   "m": "A",
+   "lv": "C2",
+   "q": "Kelompok permainan yang menggunakan unsur lempar-tangkap adalah ....",
+   "o": [
+    "bola tangan, bola basket, dan kasti",
+    "sepak bola, futsal, dan sepak takraw",
+    "bulu tangkis, tenis meja, dan tenis",
+    "lompat tali, engklek, dan senam lantai"
+   ],
+   "a": 0,
+   "e": "Bola tangan, bola basket, dan kasti memakai gerak melempar dan menangkap."
+  },
+  {
+   "t": "pg",
+   "m": "A",
+   "lv": "C2",
+   "q": "Tujuan utama permainan bola tangan (handball) adalah ....",
+   "o": [
+    "menendang bola ke gawang lawan",
+    "memukul bola dengan raket melewati net",
+    "melempar bola ke gawang lawan sebanyak-banyaknya",
+    "memasukkan bola ke keranjang yang tinggi"
+   ],
+   "a": 2,
+   "e": "Pemain melempar bola dengan tangan ke gawang lawan untuk mencetak gol."
+  },
+  {
+   "t": "pg",
+   "m": "E",
+   "lv": "C1",
+   "q": "Contoh olahraga yang dilakukan di air adalah ....",
+   "o": [
+    "sepak bola, bola voli, dan kasti",
+    "renang, polo air, dan selam",
+    "bulu tangkis, tenis, dan golf",
+    "lari, lompat, dan lempar"
+   ],
+   "a": 1,
+   "e": "Renang, polo air, dan selam dilakukan di dalam air."
+  },
+  {
+   "t": "pg",
+   "m": "E",
+   "lv": "C2",
+   "q": "Gerakan menendang dan menghentikan bola dalam permainan sepak bola termasuk gerak ....",
+   "o": [
+    "lokomotor",
+    "nonlokomotor",
+    "statis",
+    "manipulatif"
+   ],
+   "a": 3,
+   "e": "Keduanya memakai bola sebagai objek, jadi termasuk gerak manipulatif."
+  },
+  {
+   "t": "pg",
+   "m": "E",
+   "lv": "C1",
+   "q": "Gerakan mengayunkan kaki untuk memberi dorongan pada bola disebut ....",
+   "o": [
+    "menendang",
+    "menangkap",
+    "memukul",
+    "memantulkan"
+   ],
+   "a": 0,
+   "e": "Menendang adalah mengayunkan kaki untuk mendorong bola."
+  },
+  {
+   "t": "fill",
+   "m": "E",
+   "lv": "C1",
+   "q": "Pada gerak berjalan, salah satu kaki selalu menapak di tanah. Pada gerak berlari, ada saat ketika kedua kaki ... dari tanah.",
+   "a": [
+    "lepas",
+    "terlepas",
+    "terangkat",
+    "melayang"
+   ],
+   "e": "Saat berlari, ada fase melayang ketika kedua kaki lepas dari tanah."
+  },
+  {
+   "t": "fill",
+   "m": "E",
+   "lv": "C2",
+   "q": "Dalam permainan selip rintangan, siswa berlari menyelip di antara rintangan dengan arah berbelok-belok. Nama gerakan lari yang dilatih adalah lari ....",
+   "a": [
+    "zig-zag",
+    "zig zag",
+    "zigzag",
+    "berbelok-belok",
+    "berkelok-kelok"
+   ],
+   "e": "Berlari berbelok-belok di antara rintangan disebut lari zig-zag."
+  },
+  {
+   "t": "fill",
+   "m": "E",
+   "lv": "C1",
+   "q": "Untuk melempar bola sejauh-jauhnya, bola dilempar dengan lemparan ... (bola melambung tinggi).",
+   "a": [
+    "melambung",
+    "lambung",
+    "lemparan melambung"
+   ],
+   "e": "Lemparan melambung dipakai untuk jarak jauh."
+  },
+  {
+   "t": "fill",
+   "m": "E",
+   "lv": "C2",
+   "q": "Dua hal yang memengaruhi cara menangkap bola adalah arah dan ... datangnya bola.",
+   "a": [
+    "kecepatan",
+    "ketinggian",
+    "tinggi",
+    "laju"
+   ],
+   "e": "Teknik menangkap disesuaikan dengan arah, kecepatan, dan ketinggian bola."
+  },
+  {
+   "t": "fill",
+   "m": "E",
+   "lv": "C2",
+   "q": "Lari berbelok-belok (zig-zag) bermanfaat untuk melatih ....",
+   "a": [
+    "kelincahan",
+    "ketangkasan",
+    "lincah"
+   ],
+   "e": "Zig-zag melatih kelincahan, yaitu kemampuan mengubah arah dengan cepat."
+  },
+  {
+   "t": "fill",
+   "m": "E",
+   "lv": "C2",
+   "q": "Saat hendak menendang bola, kaki tumpu diletakkan di ... bola.",
+   "a": [
+    "samping",
+    "di samping",
+    "sebelah"
+   ],
+   "e": "Kaki tumpu berada di samping bola agar tendangan terarah dan seimbang."
+  },
+  {
+   "t": "fill",
+   "m": "E",
+   "lv": "C2",
+   "q": "Saat menghentikan bola dengan kaki, kaki ditarik ke ... ketika bola menyentuh kaki agar bola tidak memantul jauh.",
+   "a": [
+    "belakang",
+    "ke belakang"
+   ],
+   "e": "Kaki menarik ke belakang untuk meredam laju bola."
+  },
+  {
+   "t": "fill",
+   "m": "E",
+   "lv": "C1",
+   "q": "Saat meluncur di air, kedua kaki harus rapat dan ....",
+   "a": [
+    "lurus",
+    "diluruskan",
+    "lurus ke belakang",
+    "ke belakang"
+   ],
+   "e": "Kaki dirapatkan dan diluruskan agar tubuh meluncur dengan hambatan kecil."
+  },
+  {
+   "t": "fill",
+   "m": "E",
+   "lv": "C1",
+   "q": "Alat bantu apung yang dipakai saat berada di air agar tidak tenggelam disebut ....",
+   "a": [
+    "pelampung",
+    "jaket pelampung",
+    "ban pelampung",
+    "papan pelampung",
+    "papan apung"
+   ],
+   "e": "Pelampung membantu tubuh tetap mengapung."
+  },
+  {
+   "t": "fill",
+   "m": "E",
+   "lv": "C2",
+   "q": "Keterampilan dasar agar tubuh tidak tenggelam dan bisa bertahan di air adalah ....",
+   "a": [
+    "mengapung",
+    "mengambang",
+    "floating"
+   ],
+   "e": "Mengapung adalah keterampilan keselamatan dasar di air."
+  },
+  {
+   "t": "essay",
+   "m": "E",
+   "lv": "C1",
+   "q": "Sebutkan tiga macam gerak dasar manusia!",
+   "g": "Gerak lokomotor (berpindah tempat), nonlokomotor (di tempat), dan manipulatif (memakai alat atau objek). Contoh boleh ditambahkan."
+  },
+  {
+   "t": "essay",
+   "m": "B",
+   "lv": "C2",
+   "q": "Apa yang dimaksud dengan lari zig-zag? Jelaskan maksudnya!",
+   "g": "Lari zig-zag adalah lari berbelok-belok ke kanan dan kiri melewati tanda atau rintangan. Tujuannya melatih kelincahan, yaitu mengubah arah dengan cepat."
+  },
+  {
+   "t": "essay",
+   "m": "E",
+   "lv": "C1",
+   "q": "Sebutkan tiga macam gerak dasar melempar!",
+   "g": "Melambung, mendatar, dan menyusur tanah."
+  },
+  {
+   "t": "essay",
+   "m": "B",
+   "lv": "C2",
+   "q": "Jelaskan cara menghentikan bola dalam permainan sepak bola!",
+   "g": "Contoh: kaki tumpu di samping bola; kaki yang menghentikan diangkat menyambut bola (sisi dalam kaki atau telapak kaki); saat bola menyentuh, kaki ditarik sedikit ke belakang; mata melihat bola. Kalimat siswa boleh berbeda."
+  },
+  {
+   "t": "essay",
+   "m": "E",
+   "lv": "C2",
+   "q": "Sebutkan berbagai jenis gerak berpindah tempat yang dapat dilakukan saat beraktivitas di air!",
+   "g": "Contoh: berjalan, berlari, melompat, meloncat di air dangkal, serta meluncur dan berenang. Jawaban lain yang sesuai diterima."
+  }
+ ]
+}
