@@ -1,0 +1,778 @@
+{
+ "id": "ipa9",
+ "nama": "Ilmu Pengetahuan Alam",
+ "mapel": "IPA",
+ "ikon": "🧬",
+ "kelas": 9,
+ "waktu": 90,
+ "materi": {
+  "A": "Pewarisan Sifat",
+  "B": "Interaksi dalam Ekosistem",
+  "C": "Keanekaragaman Hayati dan Pemanasan Global",
+  "D": "Pelestarian dan Penanggulangan Pencemaran"
+ },
+ "q": [
+  {
+   "t": "pg",
+   "m": "A",
+   "lv": "C1",
+   "q": "Perhatikan tabel berikut!{{fig}}Pasangan istilah dan penjelasan yang tepat adalah ....",
+   "o": [
+    "1–P, 2–Q, 3–R",
+    "1–R, 2–P, 3–Q",
+    "1–Q, 2–R, 3–P",
+    "1–Q, 2–P, 3–R"
+   ],
+   "a": 2,
+   "e": "Kromosom = struktur benang di inti sel (Q), DNA = molekul berpilin ganda penyimpan informasi genetik (R), gen = segmen DNA pengatur sifat (P).",
+   "tbl": [
+    [
+     "Istilah",
+     "Penjelasan"
+    ],
+    [
+     "1. Kromosom",
+     "P. Segmen DNA yang mengatur sifat tertentu"
+    ],
+    [
+     "2. DNA",
+     "Q. Struktur berbentuk benang di dalam inti sel yang tersusun dari DNA dan protein"
+    ],
+    [
+     "3. Gen",
+     "R. Molekul berpilin ganda yang menyimpan informasi genetik"
+    ]
+   ]
+  },
+  {
+   "t": "pg",
+   "m": "A",
+   "lv": "C1",
+   "q": "Perhatikan pernyataan berikut!\n\nGen adalah unit pembawa sifat yang diturunkan dari induk kepada keturunannya.\n\nGen terletak pada ....",
+   "o": [
+    "sitoplasma",
+    "kromosom di dalam inti sel",
+    "membran sel",
+    "ribosom"
+   ],
+   "a": 1,
+   "e": "Gen merupakan segmen DNA yang terletak pada kromosom di dalam inti sel."
+  },
+  {
+   "t": "pg",
+   "m": "A",
+   "lv": "C2",
+   "q": "Perbedaan DNA dan gen yang tepat adalah ....",
+   "o": [
+    "DNA adalah bagian kecil dari gen, sedangkan gen adalah keseluruhan molekul pembawa sifat",
+    "DNA hanya ada pada tumbuhan, sedangkan gen hanya ada pada hewan",
+    "DNA terletak di sitoplasma, sedangkan gen terletak di dinding sel",
+    "DNA adalah molekul penyimpan informasi genetik, sedangkan gen adalah segmen DNA yang mengatur sifat tertentu"
+   ],
+   "a": 3,
+   "e": "Gen adalah potongan (segmen) DNA yang menentukan sifat tertentu; DNA adalah molekul yang lebih besar dan menyimpan seluruh informasi genetik."
+  },
+  {
+   "t": "pg",
+   "m": "A",
+   "lv": "C1",
+   "q": "Perhatikan gambar kromosom berikut!{{fig}}Bagian yang ditunjukkan nomor 2 disebut ....",
+   "o": [
+    "sentromer",
+    "kromatid",
+    "nukleolus",
+    "lokus"
+   ],
+   "a": 0,
+   "e": "Sentromer adalah bagian yang menyatukan dua kromatid, tampak sebagai bagian yang menyempit di tengah kromosom.",
+   "svg": "<svg viewBox='0 0 300 200' role='img' style='width:100%;max-width:420px;background:#f6f9fc;border-radius:10px;margin-bottom:12px'><g transform='rotate(-15 150 100)'><rect x='140' y='20' width='20' height='160' rx='10' fill='#9b7fd1'/></g><g transform='rotate(15 150 100)'><rect x='140' y='20' width='20' height='160' rx='10' fill='#b79ae6'/></g><circle cx='150' cy='100' r='9' fill='#e8a23a'/><path d='M100 40L127 40' stroke='#334'/><text x='90' y='44' font-size='14' text-anchor='end' fill='#334'>1</text><path d='M200 100L160 100' stroke='#334'/><text x='210' y='105' font-size='14' fill='#334'>2</text></svg>"
+  },
+  {
+   "t": "pg",
+   "m": "A",
+   "lv": "C1",
+   "q": "Perhatikan pernyataan berikut!\n\nMolekul penyimpan informasi genetik berbentuk pita ganda berpilin yang tersusun dari nukleotida.\n\nIstilah yang tepat untuk molekul tersebut adalah ....",
+   "o": [
+    "RNA",
+    "ATP",
+    "DNA",
+    "protein"
+   ],
+   "a": 2,
+   "e": "DNA (asam deoksiribonukleat) berbentuk pita ganda berpilin dan menyimpan informasi genetik."
+  },
+  {
+   "t": "pg",
+   "m": "A",
+   "lv": "C1",
+   "q": "Sifat makhluk hidup ditentukan oleh protein yang dibentuk berdasarkan urutan basa nitrogen pada gen.\n\nProses pembentukan protein tersebut disebut ....",
+   "o": [
+    "sintesis protein",
+    "replikasi DNA",
+    "pembelahan sel",
+    "fertilisasi"
+   ],
+   "a": 0,
+   "e": "Urutan basa nitrogen pada gen dibaca untuk menyusun protein melalui proses sintesis protein; protein inilah yang memunculkan sifat."
+  },
+  {
+   "t": "pg",
+   "m": "A",
+   "lv": "C1",
+   "q": "Jumlah kromosom pada sel tubuh manusia normal adalah ....",
+   "o": [
+    "23 buah",
+    "44 buah",
+    "48 buah",
+    "46 buah (23 pasang)"
+   ],
+   "a": 3,
+   "e": "Sel tubuh (somatis) manusia memiliki 46 kromosom atau 23 pasang."
+  },
+  {
+   "t": "pg",
+   "m": "A",
+   "lv": "C1",
+   "q": "Perhatikan tabel istilah genetik berikut!{{fig}}Pasangan istilah dan pengertian yang tepat ditunjukkan oleh nomor ....",
+   "o": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "a": 1,
+   "e": "Homozigot memang individu dengan sepasang alel yang sama (misalnya TT atau tt). Fenotipe = sifat tampak, alel = bentuk alternatif gen, dominan = sifat yang muncul pada F1.",
+   "tbl": [
+    [
+     "No",
+     "Istilah",
+     "Pengertian"
+    ],
+    [
+     "1",
+     "Fenotipe",
+     "Susunan gen yang menentukan sifat"
+    ],
+    [
+     "2",
+     "Homozigot",
+     "Individu dengan sepasang alel yang sama"
+    ],
+    [
+     "3",
+     "Alel",
+     "Sifat yang tampak dari luar"
+    ],
+    [
+     "4",
+     "Dominan",
+     "Sifat yang tidak muncul pada keturunan pertama (F1)"
+    ]
+   ]
+  },
+  {
+   "t": "pg",
+   "m": "A",
+   "lv": "C2",
+   "q": "Perhatikan genotipe berikut!\n\n(1) TT\n(2) Tt\n(3) tt\n(4) Bb\n\nGenotipe yang bersifat heterozigot ditunjukkan oleh nomor ....",
+   "o": [
+    "2 dan 4",
+    "1 dan 3",
+    "1 dan 2",
+    "3 dan 4"
+   ],
+   "a": 0,
+   "e": "Heterozigot memiliki dua alel berbeda: Tt dan Bb."
+  },
+  {
+   "t": "pg",
+   "m": "A",
+   "lv": "C3",
+   "q": "Pada kacang ercis, batang tinggi (T) dominan terhadap batang pendek (t). Tanaman tinggi heterozigot (Tt) disilangkan dengan tanaman pendek (tt).\n\nPerbandingan fenotipe keturunannya adalah ....",
+   "o": [
+    "tinggi : pendek = 3 : 1",
+    "tinggi : pendek = 1 : 3",
+    "tinggi : pendek = 1 : 1",
+    "semuanya tinggi"
+   ],
+   "a": 2,
+   "e": "Tt × tt menghasilkan Tt dan tt dengan perbandingan 1 : 1, jadi tinggi : pendek = 1 : 1."
+  },
+  {
+   "t": "pg",
+   "m": "A",
+   "lv": "C3",
+   "q": "Pada kacang ercis, batang tinggi (T) dominan terhadap batang pendek (t). Dua tanaman tinggi heterozigot (Tt) disilangkan dan menghasilkan 80 tanaman.\n\nPerkiraan jumlah tanaman berbatang pendek adalah ....",
+   "o": [
+    "10 tanaman",
+    "20 tanaman",
+    "40 tanaman",
+    "60 tanaman"
+   ],
+   "a": 1,
+   "e": "Tt × Tt menghasilkan TT : Tt : tt = 1 : 2 : 1. Tanaman pendek (tt) = 1/4 × 80 = 20."
+  },
+  {
+   "t": "pg",
+   "m": "A",
+   "lv": "C3",
+   "q": "Pada marmut, rambut hitam (H) dominan terhadap rambut putih (h). Marmut hitam homozigot dikawinkan dengan marmut putih.\n\nPernyataan yang benar tentang keturunan pertama (F1) adalah ....",
+   "o": [
+    "semuanya bergenotipe HH dan berambut hitam",
+    "Hh dan hh dengan perbandingan 1 : 1",
+    "semuanya bergenotipe Hh dan berambut putih",
+    "semuanya bergenotipe Hh dan berambut hitam"
+   ],
+   "a": 3,
+   "e": "HH × hh menghasilkan Hh seluruhnya. Karena H dominan, fenotipenya berambut hitam."
+  },
+  {
+   "t": "pg",
+   "m": "A",
+   "lv": "C3",
+   "q": "Pada kacang ercis, biji bulat (B) dominan terhadap keriput (b) dan warna kuning (K) dominan terhadap hijau (k). Dua tanaman berbiji bulat kuning (BbKk) disilangkan.\n\nPerbandingan fenotipe bulat kuning : bulat hijau : keriput kuning : keriput hijau pada keturunannya adalah ....",
+   "o": [
+    "9 : 3 : 3 : 1",
+    "3 : 1 : 1 : 3",
+    "1 : 2 : 1 : 1",
+    "1 : 1 : 1 : 1"
+   ],
+   "a": 0,
+   "e": "Persilangan dihibrid BbKk × BbKk menghasilkan rasio fenotipe 9 : 3 : 3 : 1."
+  },
+  {
+   "t": "pg",
+   "m": "A",
+   "lv": "C5",
+   "q": "Seorang laki-laki normal menikah dengan perempuan pembawa sifat (carrier) hemofilia.\n\nKemungkinan lahirnya anak laki-laki penderita hemofilia dari seluruh anak mereka adalah ....",
+   "o": [
+    "0%",
+    "50%",
+    "25%",
+    "100%"
+   ],
+   "a": 2,
+   "e": "Hemofilia terpaut kromosom X (H = normal, h = hemofilia). Ayah XHY × ibu XHXh menghasilkan XHXH, XHXh, XHY, dan XhY. Hanya XhY (1 dari 4 anak) yang laki-laki hemofilia, yaitu 25%."
+  },
+  {
+   "t": "pg",
+   "m": "A",
+   "lv": "C1",
+   "q": "Seorang anak lahir dengan ciri mata sipit, lidah besar, dan tubuh pendek (sindrom Down). Kelainan ini terjadi karena trisomi pada kromosom nomor ....",
+   "o": [
+    "18",
+    "21",
+    "13",
+    "23"
+   ],
+   "a": 1,
+   "e": "Sindrom Down disebabkan trisomi kromosom nomor 21 (jumlah kromosom menjadi 47)."
+  },
+  {
+   "t": "pg",
+   "m": "A",
+   "lv": "C1",
+   "q": "Perhatikan tabel ciri-ciri berikut!{{fig}}Pasangan kelainan dan ciri-cirinya yang tepat adalah ....",
+   "o": [
+    "Hemofilia – R",
+    "Albinisme – P",
+    "Buta warna – Q",
+    "Thalasemia – S"
+   ],
+   "a": 3,
+   "e": "Thalasemia: sel darah merah mudah pecah (S). Hemofilia = P, albinisme = Q, buta warna = R.",
+   "tbl": [
+    [
+     "Kode",
+     "Ciri-ciri"
+    ],
+    [
+     "P",
+     "Darah sukar membeku"
+    ],
+    [
+     "Q",
+     "Kulit, rambut, dan mata tidak berpigmen"
+    ],
+    [
+     "R",
+     "Tidak dapat membedakan warna tertentu"
+    ],
+    [
+     "S",
+     "Sel darah merah mudah pecah"
+    ]
+   ]
+  },
+  {
+   "t": "pg",
+   "m": "A",
+   "lv": "C5",
+   "q": "Seorang anak berusia 10 tahun memiliki kulit, rambut, dan mata yang sangat pucat serta mudah terbakar sinar matahari. Kedua orang tuanya berpigmen normal.\n\nKemungkinan kelainan genetik yang diderita anak tersebut adalah ....",
+   "o": [
+    "albinisme",
+    "hemofilia",
+    "sindrom Down",
+    "buta warna"
+   ],
+   "a": 0,
+   "e": "Ciri tanpa pigmen menunjukkan albinisme. Sifat ini resesif sehingga bisa muncul pada anak dari orang tua normal yang sama-sama pembawa (carrier)."
+  },
+  {
+   "t": "pg",
+   "m": "A",
+   "lv": "C3",
+   "q": "Bacalah kutipan artikel berikut!\n\nPetani di Sleman menyilangkan padi varietas A (hasil panen tinggi tetapi rentan wereng) dengan padi varietas B (tahan wereng tetapi hasil panen rendah). Keturunan yang dihasilkan diseleksi hingga diperoleh padi baru yang hasil panennya tinggi dan tahan wereng.\n\nCara pemuliaan tanaman yang dilakukan petani adalah ....",
+   "o": [
+    "kultur jaringan",
+    "rekayasa genetika",
+    "hibridisasi (persilangan)",
+    "stek"
+   ],
+   "a": 2,
+   "e": "Menyilangkan dua varietas berbeda untuk mendapatkan sifat unggul gabungan disebut hibridisasi."
+  },
+  {
+   "t": "pg",
+   "m": "A",
+   "lv": "C3",
+   "q": "Bacalah kutipan artikel berikut!\n\nPetani di Sleman menyilangkan padi varietas A (hasil panen tinggi tetapi rentan wereng) dengan padi varietas B (tahan wereng tetapi hasil panen rendah). Keturunan yang dihasilkan diseleksi hingga diperoleh padi baru yang hasil panennya tinggi dan tahan wereng.\n\nTujuan pemuliaan tanaman pada artikel tersebut adalah ....",
+   "o": [
+    "memperbanyak tanaman tanpa perkawinan",
+    "memperoleh varietas yang menggabungkan sifat unggul kedua induk",
+    "mengubah jumlah kromosom tanaman",
+    "menghasilkan tanaman dengan sifat yang sama persis dengan induk A"
+   ],
+   "a": 1,
+   "e": "Persilangan A dan B bertujuan menggabungkan sifat unggul (hasil tinggi dan tahan wereng) dalam satu varietas."
+  },
+  {
+   "t": "pg",
+   "m": "A",
+   "lv": "C5",
+   "q": "Seorang peternak menyilangkan sapi berdaging banyak tetapi rentan penyakit (BBpp) dengan sapi berdaging sedikit tetapi tahan penyakit (bbPP). Keturunan pertama (F1) berupa BbPp kemudian disilangkan sesamanya. B = daging banyak, P = tahan penyakit, keduanya dominan.\n\nKeturunan F2 yang merupakan galur murni terbaik memiliki genotipe ....",
+   "o": [
+    "BbPp",
+    "BBPp",
+    "bbPP",
+    "BBPP"
+   ],
+   "a": 3,
+   "e": "Galur murni terbaik adalah yang berdaging banyak dan tahan penyakit dengan alel homozigot dominan, yaitu BBPP (peluang 1/16 pada F2)."
+  },
+  {
+   "t": "pg",
+   "m": "C",
+   "lv": "C5",
+   "q": "Di sebuah daerah, warga membuka hutan menjadi perkebunan satu jenis tanaman, memburu satwa langka untuk dijual, dan membuang limbah pabrik ke sungai.\n\nPerhatikan kegiatan berikut!\n(1) Alih fungsi hutan menjadi perkebunan monokultur\n(2) Penangkaran satwa langka\n(3) Perburuan liar satwa\n(4) Reboisasi\n(5) Pembuangan limbah industri ke sungai\n\nKegiatan yang menurunkan keanekaragaman hayati ditunjukkan oleh nomor ....",
+   "o": [
+    "1, 3, dan 5",
+    "1, 2, dan 4",
+    "2, 3, dan 4",
+    "2, 4, dan 5"
+   ],
+   "a": 0,
+   "e": "Alih fungsi hutan, perburuan liar, dan pencemaran sungai merusak habitat atau mengurangi populasi. Penangkaran dan reboisasi justru melestarikan."
+  },
+  {
+   "t": "pg",
+   "m": "C",
+   "lv": "C1",
+   "q": "Pemanasan global adalah ....",
+   "o": [
+    "menurunnya suhu rata-rata permukaan bumi",
+    "bertambah tebalnya lapisan ozon",
+    "meningkatnya suhu rata-rata atmosfer, laut, dan daratan bumi",
+    "berubahnya arah angin musim secara tiba-tiba"
+   ],
+   "a": 2,
+   "e": "Pemanasan global adalah kenaikan suhu rata-rata bumi akibat meningkatnya gas rumah kaca."
+  },
+  {
+   "t": "pg",
+   "m": "D",
+   "lv": "C1",
+   "q": "Konservasi keanekaragaman hayati penting dilakukan agar ....",
+   "o": [
+    "semua hewan langka dapat dijadikan peliharaan",
+    "keanekaragaman hayati tetap lestari dan bisa dimanfaatkan generasi sekarang maupun mendatang",
+    "hutan dapat diubah menjadi lahan industri",
+    "jenis makhluk hidup baru terus bertambah tanpa batas"
+   ],
+   "a": 1,
+   "e": "Konservasi menjaga kelestarian jenis, gen, dan ekosistem agar tetap bermanfaat bagi generasi mendatang."
+  },
+  {
+   "t": "pg",
+   "m": "D",
+   "lv": "C4",
+   "q": "Perhatikan contoh upaya konservasi berikut!\n\n(1) Taman Nasional Ujung Kulon\n(2) Kebun Binatang Ragunan\n(3) Cagar Alam\n(4) Kebun Raya Bogor\n\nKonservasi ex-situ ditunjukkan oleh nomor ....",
+   "o": [
+    "1 dan 2",
+    "1 dan 3",
+    "2 dan 3",
+    "2 dan 4"
+   ],
+   "a": 3,
+   "e": "Ex-situ = pelestarian di luar habitat aslinya (kebun binatang, kebun raya). In-situ = di habitat asli (taman nasional, cagar alam)."
+  },
+  {
+   "t": "pg",
+   "m": "C",
+   "lv": "C5",
+   "q": "Kebakaran hutan gambut di Sumatra menimbulkan kabut asap dan membuat banyak orangutan keluar dari hutan.\n\nDampak kebakaran hutan tersebut terhadap keanekaragaman hayati adalah ....",
+   "o": [
+    "habitat rusak sehingga populasi flora dan fauna menurun bahkan terancam punah",
+    "jumlah jenis flora dan fauna bertambah",
+    "kesuburan tanah meningkat sehingga semua tumbuhan tumbuh subur",
+    "rantai makanan menjadi lebih panjang"
+   ],
+   "a": 0,
+   "e": "Api menghancurkan habitat dan membunuh makhluk hidup sehingga keanekaragaman hayati menurun."
+  },
+  {
+   "t": "pg",
+   "m": "C",
+   "lv": "C5",
+   "q": "Perhatikan data pengamatan di sebuah daerah aliran sungai (data ilustrasi)!{{fig}}Kesimpulan yang tepat berdasarkan data tersebut adalah ....",
+   "o": [
+    "banjir menyebabkan hutan bertambah luas",
+    "luas hutan tidak berhubungan dengan banjir",
+    "berkurangnya hutan menurunkan daya serap air sehingga banjir semakin sering terjadi",
+    "banjir hanya terjadi karena curah hujan yang menurun"
+   ],
+   "a": 2,
+   "e": "Semakin luas hutan hilang, semakin sedikit akar yang menyerap air sehingga frekuensi banjir meningkat.",
+   "tbl": [
+    [
+     "Tahun",
+     "Luas hutan (ha)",
+     "Banjir per tahun"
+    ],
+    [
+     "2019",
+     "120",
+     "2 kali"
+    ],
+    [
+     "2022",
+     "80",
+     "4 kali"
+    ],
+    [
+     "2025",
+     "40",
+     "7 kali"
+    ]
+   ]
+  },
+  {
+   "t": "pg",
+   "m": "B",
+   "lv": "C3",
+   "q": "Perhatikan gambar rantai makanan berikut!{{fig}}Pada rantai makanan tersebut, yang berperan sebagai konsumen tingkat II adalah ....",
+   "o": [
+    "tikus",
+    "ular",
+    "elang",
+    "padi"
+   ],
+   "a": 1,
+   "e": "Padi = produsen, tikus = konsumen I, ular = konsumen II, elang = konsumen III.",
+   "svg": "<svg viewBox='0 0 400 120' role='img' style='width:100%;max-width:420px;background:#f6f9fc;border-radius:10px;margin-bottom:12px'><text x='50' y='62' font-size='36' text-anchor='middle'>🌾</text><text x='50' y='95' font-size='11' text-anchor='middle' fill='#334'>padi</text><path d='M82 50H106' stroke='#334' stroke-width='2'/><path d='M101 45L108 50L101 55' fill='none' stroke='#334' stroke-width='2'/><text x='150' y='62' font-size='36' text-anchor='middle'>🐭</text><text x='150' y='95' font-size='11' text-anchor='middle' fill='#334'>tikus</text><path d='M182 50H206' stroke='#334' stroke-width='2'/><path d='M201 45L208 50L201 55' fill='none' stroke='#334' stroke-width='2'/><text x='250' y='62' font-size='36' text-anchor='middle'>🐍</text><text x='250' y='95' font-size='11' text-anchor='middle' fill='#334'>ular</text><path d='M282 50H306' stroke='#334' stroke-width='2'/><path d='M301 45L308 50L301 55' fill='none' stroke='#334' stroke-width='2'/><text x='350' y='62' font-size='36' text-anchor='middle'>🦅</text><text x='350' y='95' font-size='11' text-anchor='middle' fill='#334'>elang</text></svg>"
+  },
+  {
+   "t": "pg",
+   "m": "B",
+   "lv": "C4",
+   "q": "Perhatikan gambar rantai makanan berikut!{{fig}}Jika ular hilang dari ekosistem, dampak yang mungkin terjadi adalah ....",
+   "o": [
+    "populasi tikus menurun dan populasi padi meningkat",
+    "populasi elang meningkat karena makanan melimpah",
+    "tidak ada perubahan pada ketiga komponen lain",
+    "populasi tikus meningkat dan populasi elang menurun"
+   ],
+   "a": 3,
+   "e": "Tanpa ular, tikus tidak lagi dimangsa sehingga bertambah dan memakan lebih banyak padi, sedangkan elang kehilangan sebagian sumber makanannya.",
+   "svg": "<svg viewBox='0 0 400 120' role='img' style='width:100%;max-width:420px;background:#f6f9fc;border-radius:10px;margin-bottom:12px'><text x='50' y='62' font-size='36' text-anchor='middle'>🌾</text><text x='50' y='95' font-size='11' text-anchor='middle' fill='#334'>padi</text><path d='M82 50H106' stroke='#334' stroke-width='2'/><path d='M101 45L108 50L101 55' fill='none' stroke='#334' stroke-width='2'/><text x='150' y='62' font-size='36' text-anchor='middle'>🐭</text><text x='150' y='95' font-size='11' text-anchor='middle' fill='#334'>tikus</text><path d='M182 50H206' stroke='#334' stroke-width='2'/><path d='M201 45L208 50L201 55' fill='none' stroke='#334' stroke-width='2'/><text x='250' y='62' font-size='36' text-anchor='middle'>🐍</text><text x='250' y='95' font-size='11' text-anchor='middle' fill='#334'>ular</text><path d='M282 50H306' stroke='#334' stroke-width='2'/><path d='M301 45L308 50L301 55' fill='none' stroke='#334' stroke-width='2'/><text x='350' y='62' font-size='36' text-anchor='middle'>🦅</text><text x='350' y='95' font-size='11' text-anchor='middle' fill='#334'>elang</text></svg>"
+  },
+  {
+   "t": "pg",
+   "m": "B",
+   "lv": "C3",
+   "q": "Contoh hidup bersama antarindividu yang menunjukkan simbiosis parasitisme adalah ....",
+   "o": [
+    "cacing pita dalam usus manusia",
+    "burung jalak dan kerbau",
+    "lebah dan bunga",
+    "bakteri Rhizobium pada akar kacang-kacangan"
+   ],
+   "a": 0,
+   "e": "Cacing pita diuntungkan, manusia dirugikan sehingga disebut parasitisme."
+  },
+  {
+   "t": "pg",
+   "m": "C",
+   "lv": "C5",
+   "q": "Perhatikan data berikut!{{fig}}Keanekaragaman hayati Indonesia lebih tinggi dibanding wilayah lain karena ....",
+   "o": [
+    "Indonesia tidak memiliki musim sehingga hewan tidak bermigrasi",
+    "jumlah manusia di Indonesia lebih banyak dari wilayah lain",
+    "iklim tropis yang hangat dan lembap mendukung kehidupan banyak jenis makhluk hidup",
+    "wilayah Indonesia tidak pernah mengalami perubahan lingkungan"
+   ],
+   "a": 2,
+   "e": "Suhu hangat, cahaya matahari, dan curah hujan tinggi mendukung kehidupan banyak spesies.",
+   "tbl": [
+    [
+     "Wilayah",
+     "Iklim",
+     "Jumlah jenis flora dan fauna"
+    ],
+    [
+     "Hutan hujan Indonesia",
+     "Tropis, hangat, hujan sepanjang tahun",
+     "Sangat banyak"
+    ],
+    [
+     "Tundra Arktik",
+     "Sangat dingin",
+     "Sedikit"
+    ],
+    [
+     "Gurun",
+     "Kering dan panas ekstrem",
+     "Sedikit"
+    ]
+   ]
+  },
+  {
+   "t": "pg",
+   "m": "C",
+   "lv": "C1",
+   "q": "Perhatikan gambar berikut!{{fig}}Hewan yang merupakan ciri khas (endemik) Pulau Sumatra dan Kalimantan adalah ....",
+   "o": [
+    "Gambar 1",
+    "Gambar 2",
+    "Gambar 3",
+    "Gambar 4"
+   ],
+   "a": 1,
+   "e": "Gambar 2 adalah orangutan yang hidup di Sumatra dan Kalimantan. Panda berasal dari Tiongkok, kanguru dari Australia, jerapah dari Afrika.",
+   "svg": "<svg viewBox='0 0 400 110' role='img' style='width:100%;max-width:420px;background:#f6f9fc;border-radius:10px;margin-bottom:12px'><text x='50' y='55' font-size='40' text-anchor='middle'>🐼</text><text x='50' y='95' font-size='13' text-anchor='middle' fill='#334'>Gambar 1</text><text x='150' y='55' font-size='40' text-anchor='middle'>🦧</text><text x='150' y='95' font-size='13' text-anchor='middle' fill='#334'>Gambar 2</text><text x='250' y='55' font-size='40' text-anchor='middle'>🦘</text><text x='250' y='95' font-size='13' text-anchor='middle' fill='#334'>Gambar 3</text><text x='350' y='55' font-size='40' text-anchor='middle'>🦒</text><text x='350' y='95' font-size='13' text-anchor='middle' fill='#334'>Gambar 4</text></svg>"
+  },
+  {
+   "t": "pg",
+   "m": "C",
+   "lv": "C3",
+   "q": "Perhatikan data berikut (data ilustrasi)!{{fig}}Kegiatan manusia yang paling mungkin menyebabkan penurunan keanekaragaman hayati berdasarkan data tersebut adalah ....",
+   "o": [
+    "penghijauan di lahan kritis",
+    "pendirian cagar alam",
+    "pengendalian perburuan satwa",
+    "penebangan liar dan pembukaan lahan"
+   ],
+   "a": 3,
+   "e": "Luas hutan yang terus berkurang menunjukkan adanya penebangan liar dan pembukaan lahan.",
+   "tbl": [
+    [
+     "Tahun",
+     "Luas hutan (km²)"
+    ],
+    [
+     "2015",
+     "100"
+    ],
+    [
+     "2020",
+     "70"
+    ],
+    [
+     "2025",
+     "40"
+    ]
+   ]
+  },
+  {
+   "t": "pg",
+   "m": "C",
+   "lv": "C3",
+   "q": "Perhatikan data berikut (data ilustrasi)!{{fig}}Kegiatan manusia yang paling mungkin menyebabkan penurunan tersebut adalah ....",
+   "o": [
+    "perburuan liar dan perdagangan ilegal satwa",
+    "penangkaran harimau",
+    "pembuatan taman nasional",
+    "penanaman pohon di habitat harimau"
+   ],
+   "a": 0,
+   "e": "Perburuan liar dan perdagangan ilegal mengurangi jumlah individu secara langsung.",
+   "tbl": [
+    [
+     "Tahun",
+     "Populasi harimau Sumatra (ekor)"
+    ],
+    [
+     "2010",
+     "600"
+    ],
+    [
+     "2020",
+     "400"
+    ]
+   ]
+  },
+  {
+   "t": "pg",
+   "m": "D",
+   "lv": "C1",
+   "q": "Tanah di sekitar kilang minyak tercemar tumpahan minyak. Salah satu cara menanggulanginya adalah bioremediasi.\n\nBioremediasi adalah ....",
+   "o": [
+    "penimbunan zat pencemar di dalam tanah",
+    "pembakaran tanah yang tercemar",
+    "penggunaan mikroorganisme atau tumbuhan untuk menguraikan zat pencemar",
+    "penyiraman tanah dengan air dalam jumlah besar"
+   ],
+   "a": 2,
+   "e": "Bioremediasi memanfaatkan makhluk hidup (mikroorganisme atau tumbuhan) untuk menguraikan atau menetralkan zat pencemar."
+  },
+  {
+   "t": "pg",
+   "m": "C",
+   "lv": "C1",
+   "q": "Perhatikan data berikut (data ilustrasi)!{{fig}}Dampak pemanasan global yang ditunjukkan data tersebut adalah ....",
+   "o": [
+    "lapisan ozon bertambah tebal",
+    "es di kutub mencair dan permukaan air laut naik",
+    "suhu rata-rata bumi menurun",
+    "curah hujan menjadi merata sepanjang tahun"
+   ],
+   "a": 1,
+   "e": "Suhu bumi yang naik mencairkan es kutub sehingga permukaan air laut meningkat.",
+   "tbl": [
+    [
+     "Tahun",
+     "Tinggi muka air laut",
+     "Luas es kutub"
+    ],
+    [
+     "2000",
+     "0 cm (acuan)",
+     "100%"
+    ],
+    [
+     "2025",
+     "naik 6 cm",
+     "80%"
+    ]
+   ]
+  },
+  {
+   "t": "pg",
+   "m": "C",
+   "lv": "C3",
+   "q": "Perhatikan pernyataan berikut!\n\n(1) Terumbu karang memutih akibat suhu laut naik\n(2) Beberapa spesies berpindah ke daerah yang lebih dingin\n(3) Tingkat kepunahan spesies menurun\n(4) Musim berbunga dan berbuah tumbuhan bergeser\n\nPernyataan yang menggambarkan dampak perubahan iklim bagi ekosistem ditunjukkan oleh nomor ....",
+   "o": [
+    "1, 2, dan 3",
+    "1, 3, dan 4",
+    "2, 3, dan 4",
+    "1, 2, dan 4"
+   ],
+   "a": 3,
+   "e": "Perubahan iklim memutihkan terumbu karang, memindahkan habitat spesies, dan menggeser musim. Kepunahan justru meningkat, bukan menurun."
+  },
+  {
+   "t": "pg",
+   "m": "D",
+   "lv": "C3",
+   "q": "Perhatikan informasi berikut!\n\nKonsentrasi karbon dioksida di atmosfer meningkat tajam sejak penggunaan bahan bakar fosil dan penebangan hutan semakin luas.\n\nSalah satu penyebab perubahan iklim berdasarkan informasi tersebut adalah ....",
+   "o": [
+    "meningkatnya gas rumah kaca akibat pembakaran bahan bakar fosil",
+    "bertambahnya jumlah pohon di hutan",
+    "penggunaan energi surya dan angin",
+    "berkurangnya jumlah penduduk"
+   ],
+   "a": 0,
+   "e": "Pembakaran bahan bakar fosil melepaskan CO₂ yang memerangkap panas di atmosfer sehingga iklim berubah."
+  },
+  {
+   "t": "pg",
+   "m": "B",
+   "lv": "C4",
+   "q": "Perhatikan gambar berikut!{{fig}}Hubungan interaksi antara kedua makhluk hidup pada gambar tersebut adalah ....",
+   "o": [
+    "parasitisme",
+    "komensalisme",
+    "mutualisme",
+    "predasi"
+   ],
+   "a": 2,
+   "e": "Burung mendapat makanan (kutu), kerbau terbebas dari kutu sehingga keduanya diuntungkan: mutualisme.",
+   "svg": "<svg viewBox='0 0 300 130' role='img' style='width:100%;max-width:420px;background:#f6f9fc;border-radius:10px;margin-bottom:12px'><text x='80' y='80' font-size='56' text-anchor='middle'>🐃</text><text x='135' y='40' font-size='30' text-anchor='middle'>🐦</text><text x='150' y='118' font-size='11' text-anchor='middle' fill='#334'>Burung memakan kutu di tubuh kerbau</text></svg>"
+  },
+  {
+   "t": "pg",
+   "m": "B",
+   "lv": "C4",
+   "q": "Pengamatan di sebuah sawah menunjukkan: wereng memakan daun padi, katak memakan wereng, dan ular memakan katak.\n\nRantai makanan yang mungkin terjadi adalah ....",
+   "o": [
+    "ular → katak → wereng → padi",
+    "padi → wereng → katak → ular",
+    "wereng → padi → katak → ular",
+    "padi → katak → wereng → ular"
+   ],
+   "a": 1,
+   "e": "Rantai makanan dimulai dari produsen (padi) dan arah panah menuju pemakannya: padi → wereng → katak → ular."
+  },
+  {
+   "t": "pg",
+   "m": "D",
+   "lv": "C1",
+   "q": "Limbah deterjen mengandung fosfat yang dapat mencemari perairan dan merusak ekosistem. Solusi yang tepat untuk mengatasi limbah berbahaya dan beracun (B3) seperti ini adalah ....",
+   "o": [
+    "membuang limbah langsung ke sungai berarus deras",
+    "membakar limbah di tempat terbuka",
+    "menimbun limbah di dekat permukiman",
+    "mengolah limbah di instalasi pengolahan air limbah (IPAL) sebelum dibuang ke lingkungan"
+   ],
+   "a": 3,
+   "e": "Limbah berbahaya harus diolah dulu (IPAL) agar kadar zat berbahayanya turun sebelum dibuang."
+  },
+  {
+   "t": "essay",
+   "m": "A",
+   "lv": "C5",
+   "q": "Pada bunga mawar, warna merah (M) dominan terhadap warna putih (m). Mawar merah heterozigot disilangkan dengan mawar putih.\n\na. Tuliskan diagram persilangannya sampai F1!\nb. Tentukan rasio genotipe dan fenotipe keturunannya!\nc. Jika diperoleh 60 tanaman, berapa perkiraan jumlah mawar merah?",
+   "g": "a. P: Mm (merah) × mm (putih); gamet M, m dan m; F1: Mm, Mm, mm, mm.\nb. Rasio genotipe Mm : mm = 1 : 1; rasio fenotipe merah : putih = 1 : 1.\nc. 1/2 × 60 = 30 tanaman merah."
+  },
+  {
+   "t": "essay",
+   "m": "A",
+   "lv": "C1",
+   "q": "Sebutkan tiga contoh penyakit atau kelainan genetik yang dapat diturunkan pada manusia!",
+   "g": "Tiga dari: hemofilia, buta warna, albinisme, thalasemia, sindrom Down, sindrom Turner, sindrom Klinefelter."
+  },
+  {
+   "t": "essay",
+   "m": "C",
+   "lv": "C1",
+   "q": "Jelaskan dua manfaat keanekaragaman hayati bagi kehidupan manusia!",
+   "g": "Contoh: (1) sumber pangan, sandang, dan papan (padi, kapas, kayu); (2) sumber obat-obatan (jahe, kunyit, temulawak); (3) sumber ekonomi dan pariwisata; (4) menjaga keseimbangan ekosistem. Dua manfaat dengan penjelasan yang benar."
+  },
+  {
+   "t": "essay",
+   "m": "B",
+   "lv": "C3",
+   "q": "Perhatikan gambar rantai makanan berikut!{{fig}}a. Tentukan produsen dan konsumen tingkat II pada rantai makanan tersebut!\nb. Jelaskan dampak yang terjadi jika katak punah!",
+   "g": "a. Produsen: rumput; konsumen II: katak.\nb. Populasi belalang meningkat karena tidak ada pemangsa sehingga rumput banyak dimakan dan berkurang; populasi ular menurun karena makanannya berkurang.",
+   "svg": "<svg viewBox='0 0 400 120' role='img' style='width:100%;max-width:420px;background:#f6f9fc;border-radius:10px;margin-bottom:12px'><text x='50' y='62' font-size='36' text-anchor='middle'>🌿</text><text x='50' y='95' font-size='11' text-anchor='middle' fill='#334'>rumput</text><path d='M82 50H106' stroke='#334' stroke-width='2'/><path d='M101 45L108 50L101 55' fill='none' stroke='#334' stroke-width='2'/><text x='150' y='62' font-size='36' text-anchor='middle'>🦗</text><text x='150' y='95' font-size='11' text-anchor='middle' fill='#334'>belalang</text><path d='M182 50H206' stroke='#334' stroke-width='2'/><path d='M201 45L208 50L201 55' fill='none' stroke='#334' stroke-width='2'/><text x='250' y='62' font-size='36' text-anchor='middle'>🐸</text><text x='250' y='95' font-size='11' text-anchor='middle' fill='#334'>katak</text><path d='M282 50H306' stroke='#334' stroke-width='2'/><path d='M301 45L308 50L301 55' fill='none' stroke='#334' stroke-width='2'/><text x='350' y='62' font-size='36' text-anchor='middle'>🐍</text><text x='350' y='95' font-size='11' text-anchor='middle' fill='#334'>ular</text></svg>"
+  },
+  {
+   "t": "essay",
+   "m": "D",
+   "lv": "C5",
+   "q": "Perhatikan grafik kadar PM2,5 (partikel pencemar udara) di sebuah kota berikut (data ilustrasi)!{{fig}}a. Simpulkan tren pencemaran udara berdasarkan grafik!\nb. Jelaskan dua upaya yang tepat untuk menanggulanginya!",
+   "g": "a. Kadar PM2,5 naik terus setiap tahun, dari 35 menjadi 75 µg/m³ (2020–2025), jadi pencemaran udara makin parah.\nb. Contoh upaya: memakai transportasi umum, uji emisi kendaraan, penghijauan, beralih ke energi bersih, tidak membakar sampah.",
+   "svg": "<svg viewBox='0 0 330 190' role='img' style='width:100%;max-width:420px;background:#f6f9fc;border-radius:10px;margin-bottom:12px'><path d='M40 20V150H310' stroke='#334' fill='none'/><path d='M40 138 L85 121 L130 102 L175 83 L220 61 L265 42' fill='none' stroke='#d9534f' stroke-width='2.5'/><circle cx='40' cy='138' r='3.5' fill='#d9534f'/><text x='40' y='168' font-size='10' text-anchor='middle' fill='#334'>2020</text><text x='40' y='130' font-size='10' text-anchor='middle' fill='#334'>35</text><circle cx='85' cy='121' r='3.5' fill='#d9534f'/><text x='85' y='168' font-size='10' text-anchor='middle' fill='#334'>2021</text><text x='85' y='113' font-size='10' text-anchor='middle' fill='#334'>42</text><circle cx='130' cy='102' r='3.5' fill='#d9534f'/><text x='130' y='168' font-size='10' text-anchor='middle' fill='#334'>2022</text><text x='130' y='94' font-size='10' text-anchor='middle' fill='#334'>50</text><circle cx='175' cy='83' r='3.5' fill='#d9534f'/><text x='175' y='168' font-size='10' text-anchor='middle' fill='#334'>2023</text><text x='175' y='75' font-size='10' text-anchor='middle' fill='#334'>58</text><circle cx='220' cy='61' r='3.5' fill='#d9534f'/><text x='220' y='168' font-size='10' text-anchor='middle' fill='#334'>2024</text><text x='220' y='53' font-size='10' text-anchor='middle' fill='#334'>67</text><circle cx='265' cy='42' r='3.5' fill='#d9534f'/><text x='265' y='168' font-size='10' text-anchor='middle' fill='#334'>2025</text><text x='265' y='34' font-size='10' text-anchor='middle' fill='#334'>75</text><text x='10' y='14' font-size='10' fill='#334'>Kadar PM2,5 (µg/m³)</text></svg>"
+  }
+ ]
+}

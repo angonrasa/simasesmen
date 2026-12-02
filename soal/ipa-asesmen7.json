@@ -1,0 +1,983 @@
+{
+ "id": "ipa7",
+ "nama": "Ilmu Pengetahuan Alam 7",
+ "mapel": "IPA",
+ "ikon": "🧬",
+ "kelas": 7,
+ "waktu": 90,
+ "materi": {
+  "A": "Karakteristik dan Klasifikasi Makhluk Hidup",
+  "B": "Metode Ilmiah, Pengukuran, dan Besaran",
+  "C": "Klasifikasi, Sifat, dan Perubahan Materi"
+ },
+ "q": [
+  {
+   "t": "pg",
+   "m": "A",
+   "lv": "C2",
+   "q": "Perhatikan pernyataan berikut!\n\nPernyataan yang merupakan ciri-ciri makhluk hidup adalah ....",
+   "o": [
+    "bernapas, tumbuh, dan berkembang biak",
+    "tidak memerlukan makanan dan energi",
+    "ukuran tubuhnya tetap sejak lahir sampai mati",
+    "tidak peka terhadap perubahan lingkungan"
+   ],
+   "a": 0,
+   "e": "Ciri makhluk hidup: bernapas, bergerak, peka terhadap rangsang, memerlukan makanan, tumbuh dan berkembang, berkembang biak, mengeluarkan zat sisa, dan beradaptasi."
+  },
+  {
+   "t": "pg",
+   "m": "A",
+   "lv": "C2",
+   "q": "Bunga putri malu menguncupkan daunnya ketika disentuh.\n\nFenomena tersebut menunjukkan ciri makhluk hidup berupa ....",
+   "o": [
+    "peka terhadap rangsang (iritabilitas)",
+    "bernapas",
+    "berkembang biak",
+    "mengeluarkan zat sisa"
+   ],
+   "a": 0,
+   "e": "Daun yang menguncup saat disentuh adalah tanggapan terhadap rangsang sentuhan, yaitu iritabilitas."
+  },
+  {
+   "t": "pg",
+   "m": "A",
+   "lv": "C2",
+   "q": "Perhatikan gambar berikut!{{fig}}Gambar tersebut menunjukkan ciri makhluk hidup berupa ....",
+   "o": [
+    "bernapas",
+    "tumbuh dan berkembang",
+    "bergerak berpindah tempat",
+    "mengeluarkan zat sisa"
+   ],
+   "a": 1,
+   "e": "Biji berubah menjadi tanaman yang makin tinggi dan berdaun banyak. Ini menunjukkan pertumbuhan (bertambah ukuran) dan perkembangan (perubahan bentuk).",
+   "svg": "<svg viewBox='0 0 360 155' role='img' style='width:100%;max-width:420px;background:#f6f9fc;border-radius:10px;margin-bottom:12px'><path d='M10 130H350' stroke='#8d6e63' stroke-width='3'/><ellipse cx='60' cy='124' rx='9' ry='6' fill='#8d6e63'/><text x='60' y='146' font-size='11' text-anchor='middle' fill='#334'>Hari 1</text><path d='M95 100H135M135 100L128 95M135 100L128 105' stroke='#334' stroke-width='2' fill='none'/><path d='M180 130V100' stroke='#3a9d4a' stroke-width='3'/><ellipse cx='171' cy='102' rx='8' ry='4' fill='#3a9d4a'/><ellipse cx='189' cy='102' rx='8' ry='4' fill='#3a9d4a'/><text x='180' y='146' font-size='11' text-anchor='middle' fill='#334'>Hari 7</text><path d='M215 100H255M255 100L248 95M255 100L248 105' stroke='#334' stroke-width='2' fill='none'/><path d='M300 130V45' stroke='#3a9d4a' stroke-width='3'/><ellipse cx='289' cy='60' rx='9' ry='4' fill='#3a9d4a'/><ellipse cx='311' cy='60' rx='9' ry='4' fill='#3a9d4a'/><ellipse cx='289' cy='82' rx='9' ry='4' fill='#3a9d4a'/><ellipse cx='311' cy='82' rx='9' ry='4' fill='#3a9d4a'/><ellipse cx='289' cy='104' rx='9' ry='4' fill='#3a9d4a'/><ellipse cx='311' cy='104' rx='9' ry='4' fill='#3a9d4a'/><text x='300' y='146' font-size='11' text-anchor='middle' fill='#334'>Hari 21</text></svg>"
+  },
+  {
+   "t": "pg",
+   "m": "A",
+   "lv": "C2",
+   "q": "Perhatikan pernyataan berikut!\n\nTujuan klasifikasi makhluk hidup adalah ....",
+   "o": [
+    "menambah jumlah jenis makhluk hidup di alam",
+    "memisahkan makhluk hidup yang berguna dari yang berbahaya",
+    "mempermudah mempelajari dan mengenali makhluk hidup yang beragam dengan mengelompokkannya berdasarkan persamaan dan perbedaan ciri",
+    "menentukan umur makhluk hidup"
+   ],
+   "a": 2,
+   "e": "Klasifikasi mengelompokkan makhluk hidup berdasarkan kesamaan ciri agar mudah dipelajari, dikenali, dan dibandingkan."
+  },
+  {
+   "t": "pg",
+   "m": "A",
+   "lv": "C2",
+   "q": "Pada kegiatan di laboratorium, seorang siswa mengamati ikan di dalam akuarium. Ia menghitung bahwa tutup insang (operkulum) ikan membuka dan menutup sebanyak 60 kali dalam satu menit.\n\nCiri makhluk hidup yang diamati siswa tersebut adalah ....",
+   "o": [
+    "tumbuh",
+    "bernapas",
+    "berkembang biak",
+    "beradaptasi"
+   ],
+   "a": 1,
+   "e": "Membuka dan menutupnya operkulum menunjukkan ikan sedang bernapas menggunakan insang."
+  },
+  {
+   "t": "pg",
+   "m": "A",
+   "lv": "C3",
+   "q": "Perhatikan pernyataan berikut!\n\nPernyataan yang bukan merupakan dasar pengelompokan makhluk hidup ke dalam lima kingdom adalah ....",
+   "o": [
+    "jumlah sel penyusun tubuh (uniseluler atau multiseluler)",
+    "ada tidaknya membran inti sel",
+    "cara memperoleh makanan (autotrof atau heterotrof)",
+    "nama daerah tempat makhluk hidup ditemukan"
+   ],
+   "a": 3,
+   "e": "Lima kingdom dikelompokkan berdasarkan jumlah sel, tipe sel (ada tidaknya membran inti), dan cara memperoleh makanan, bukan nama daerah."
+  },
+  {
+   "t": "pg",
+   "m": "A",
+   "lv": "C2",
+   "q": "Perhatikan gambar pengelompokan hewan berikut!{{fig}}Dasar pengelompokan hewan pada kelompok I dan kelompok II adalah ....",
+   "o": [
+    "tempat hidup (darat atau air)",
+    "cara berkembang biak (bertelur)",
+    "ada tidaknya tulang belakang",
+    "jumlah kaki"
+   ],
+   "a": 2,
+   "e": "Kelompok I (ikan, katak, burung) memiliki tulang belakang (vertebrata), sedangkan kelompok II (belalang, kepiting, siput) tidak (invertebrata).",
+   "svg": "<svg viewBox='0 0 406 126' role='img' style='width:100%;max-width:420px;background:#f6f9fc;border-radius:10px;margin-bottom:12px'><rect x='8' y='8' width='190' height='110' rx='10' fill='#eaf4ea' stroke='#6a9'/><rect x='208' y='8' width='190' height='110' rx='10' fill='#fdf1e3' stroke='#c93'/><text x='103' y='26' font-size='12' text-anchor='middle' fill='#334'>Kelompok I</text><text x='303' y='26' font-size='12' text-anchor='middle' fill='#334'>Kelompok II</text><text x='45' y='75' font-size='34' text-anchor='middle'>🐟</text><text x='45' y='105' font-size='11' text-anchor='middle' fill='#334'>ikan</text><text x='103' y='75' font-size='34' text-anchor='middle'>🐸</text><text x='103' y='105' font-size='11' text-anchor='middle' fill='#334'>katak</text><text x='161' y='75' font-size='34' text-anchor='middle'>🐦</text><text x='161' y='105' font-size='11' text-anchor='middle' fill='#334'>burung</text><text x='245' y='75' font-size='34' text-anchor='middle'>🦗</text><text x='245' y='105' font-size='11' text-anchor='middle' fill='#334'>belalang</text><text x='303' y='75' font-size='34' text-anchor='middle'>🦀</text><text x='303' y='105' font-size='11' text-anchor='middle' fill='#334'>kepiting</text><text x='361' y='75' font-size='34' text-anchor='middle'>🐌</text><text x='361' y='105' font-size='11' text-anchor='middle' fill='#334'>siput</text></svg>"
+  },
+  {
+   "t": "pg",
+   "m": "A",
+   "lv": "C3",
+   "q": "Perhatikan penulisan nama ilmiah padi berikut. Anggap huruf dicetak miring.\n\nPenulisan nama spesies yang benar sesuai aturan tata nama ganda (binomial nomenclature) adalah ....",
+   "o": [
+    "Oryza sativa",
+    "oryza Sativa",
+    "Oryza Sativa",
+    "Sativa oryza"
+   ],
+   "a": 0,
+   "e": "Aturan binomial nomenclature: nama genus ditulis lebih dulu dengan huruf awal kapital, diikuti nama spesies dengan huruf kecil, dan dicetak miring atau digarisbawahi."
+  },
+  {
+   "t": "pg",
+   "m": "A",
+   "lv": "C3",
+   "q": "Suatu makhluk hidup memiliki ciri: bersel satu (uniseluler), tidak memiliki membran inti sel, dan dinding selnya mengandung peptidoglikan.\n\nMakhluk hidup tersebut termasuk kingdom ....",
+   "o": [
+    "Protista",
+    "Monera",
+    "Fungi",
+    "Plantae"
+   ],
+   "a": 1,
+   "e": "Sel tanpa membran inti (prokariotik) dan bersel satu adalah ciri Kingdom Monera, misalnya bakteri."
+  },
+  {
+   "t": "pg",
+   "m": "A",
+   "lv": "C2",
+   "q": "Perhatikan kunci determinasi hewan berikut!{{fig}}Langkah penelusuran kunci determinasi yang tepat untuk menentukan ikan mas (bertulang belakang, tidak berambut, tidak berbulu, bernapas dengan insang, bersirip) adalah ....",
+   "o": [
+    "1a – 2a",
+    "1b – 3a",
+    "1b – 3b – 4a – 5a",
+    "1b – 3b – 4b – 5a"
+   ],
+   "a": 3,
+   "e": "Ikan mas bertulang belakang (1b), tidak berambut (3b), tidak berbulu (4b), bernapas dengan insang dan bersirip (5a), sehingga termasuk Pisces.",
+   "tbl": [
+    [
+     "Kode",
+     "Ciri",
+     "Lanjut ke / hasil"
+    ],
+    [
+     "1a",
+     "Tidak memiliki tulang belakang",
+     "2"
+    ],
+    [
+     "1b",
+     "Memiliki tulang belakang",
+     "3"
+    ],
+    [
+     "2a",
+     "Tubuh beruas-ruas, kaki bersendi",
+     "Insekta"
+    ],
+    [
+     "2b",
+     "Tubuh lunak dan bercangkang",
+     "Moluska"
+    ],
+    [
+     "3a",
+     "Tubuh berambut dan menyusui",
+     "Mamalia"
+    ],
+    [
+     "3b",
+     "Tubuh tidak berambut",
+     "4"
+    ],
+    [
+     "4a",
+     "Tubuh berbulu, berkaki dua, bersayap",
+     "Aves"
+    ],
+    [
+     "4b",
+     "Tubuh tidak berbulu",
+     "5"
+    ],
+    [
+     "5a",
+     "Bernapas dengan insang, bersirip",
+     "Pisces"
+    ],
+    [
+     "5b",
+     "Bernapas dengan paru-paru, bersisik kering",
+     "Reptilia"
+    ]
+   ]
+  },
+  {
+   "t": "pg",
+   "m": "A",
+   "lv": "C2",
+   "q": "Perhatikan kunci determinasi hewan berikut!{{fig}}Hewan yang melalui langkah 1a – 2b adalah ....",
+   "o": [
+    "siput (Moluska)",
+    "belalang (Insekta)",
+    "kucing (Mamalia)",
+    "burung merpati (Aves)"
+   ],
+   "a": 0,
+   "e": "1a berarti tidak bertulang belakang dan 2b berarti tubuh lunak bercangkang, yaitu Moluska seperti siput.",
+   "tbl": [
+    [
+     "Kode",
+     "Ciri",
+     "Lanjut ke / hasil"
+    ],
+    [
+     "1a",
+     "Tidak memiliki tulang belakang",
+     "2"
+    ],
+    [
+     "1b",
+     "Memiliki tulang belakang",
+     "3"
+    ],
+    [
+     "2a",
+     "Tubuh beruas-ruas, kaki bersendi",
+     "Insekta"
+    ],
+    [
+     "2b",
+     "Tubuh lunak dan bercangkang",
+     "Moluska"
+    ],
+    [
+     "3a",
+     "Tubuh berambut dan menyusui",
+     "Mamalia"
+    ],
+    [
+     "3b",
+     "Tubuh tidak berambut",
+     "4"
+    ],
+    [
+     "4a",
+     "Tubuh berbulu, berkaki dua, bersayap",
+     "Aves"
+    ],
+    [
+     "4b",
+     "Tubuh tidak berbulu",
+     "5"
+    ],
+    [
+     "5a",
+     "Bernapas dengan insang, bersirip",
+     "Pisces"
+    ],
+    [
+     "5b",
+     "Bernapas dengan paru-paru, bersisik kering",
+     "Reptilia"
+    ]
+   ]
+  },
+  {
+   "t": "pg",
+   "m": "A",
+   "lv": "C2",
+   "q": "Perhatikan kunci determinasi hewan berikut!{{fig}}Hewan Y bertulang belakang, tidak berambut, tubuhnya berbulu, berkaki dua, dan bersayap. Hewan Y termasuk kelompok ....",
+   "o": [
+    "Mamalia",
+    "Aves",
+    "Reptilia",
+    "Pisces"
+   ],
+   "a": 1,
+   "e": "Langkah 1b – 3b – 4a menghasilkan Aves.",
+   "tbl": [
+    [
+     "Kode",
+     "Ciri",
+     "Lanjut ke / hasil"
+    ],
+    [
+     "1a",
+     "Tidak memiliki tulang belakang",
+     "2"
+    ],
+    [
+     "1b",
+     "Memiliki tulang belakang",
+     "3"
+    ],
+    [
+     "2a",
+     "Tubuh beruas-ruas, kaki bersendi",
+     "Insekta"
+    ],
+    [
+     "2b",
+     "Tubuh lunak dan bercangkang",
+     "Moluska"
+    ],
+    [
+     "3a",
+     "Tubuh berambut dan menyusui",
+     "Mamalia"
+    ],
+    [
+     "3b",
+     "Tubuh tidak berambut",
+     "4"
+    ],
+    [
+     "4a",
+     "Tubuh berbulu, berkaki dua, bersayap",
+     "Aves"
+    ],
+    [
+     "4b",
+     "Tubuh tidak berbulu",
+     "5"
+    ],
+    [
+     "5a",
+     "Bernapas dengan insang, bersirip",
+     "Pisces"
+    ],
+    [
+     "5b",
+     "Bernapas dengan paru-paru, bersisik kering",
+     "Reptilia"
+    ]
+   ]
+  },
+  {
+   "t": "pg",
+   "m": "A",
+   "lv": "C2",
+   "q": "Perhatikan kunci determinasi hewan berikut!{{fig}}Seekor cicak bertulang belakang, tidak berambut, tidak berbulu, bernapas dengan paru-paru, dan bersisik kering. Cicak termasuk kelompok ....",
+   "o": [
+    "Pisces",
+    "Aves",
+    "Insekta",
+    "Reptilia"
+   ],
+   "a": 3,
+   "e": "Langkah 1b – 3b – 4b – 5b menghasilkan Reptilia.",
+   "tbl": [
+    [
+     "Kode",
+     "Ciri",
+     "Lanjut ke / hasil"
+    ],
+    [
+     "1a",
+     "Tidak memiliki tulang belakang",
+     "2"
+    ],
+    [
+     "1b",
+     "Memiliki tulang belakang",
+     "3"
+    ],
+    [
+     "2a",
+     "Tubuh beruas-ruas, kaki bersendi",
+     "Insekta"
+    ],
+    [
+     "2b",
+     "Tubuh lunak dan bercangkang",
+     "Moluska"
+    ],
+    [
+     "3a",
+     "Tubuh berambut dan menyusui",
+     "Mamalia"
+    ],
+    [
+     "3b",
+     "Tubuh tidak berambut",
+     "4"
+    ],
+    [
+     "4a",
+     "Tubuh berbulu, berkaki dua, bersayap",
+     "Aves"
+    ],
+    [
+     "4b",
+     "Tubuh tidak berbulu",
+     "5"
+    ],
+    [
+     "5a",
+     "Bernapas dengan insang, bersirip",
+     "Pisces"
+    ],
+    [
+     "5b",
+     "Bernapas dengan paru-paru, bersisik kering",
+     "Reptilia"
+    ]
+   ]
+  },
+  {
+   "t": "pg",
+   "m": "B",
+   "lv": "C1",
+   "q": "Perhatikan narasi pengamatan berikut!\n\nSiswa mengamati tanaman cabai. Tinggi tanaman 25 cm, daunnya hijau tua, jumlah daun 12 helai, dan batangnya kasar.\n\nKelompok data kuantitatif dari pengamatan tersebut adalah ....",
+   "o": [
+    "daun hijau tua dan batang kasar",
+    "tinggi 25 cm dan jumlah daun 12 helai",
+    "tinggi 25 cm dan batang kasar",
+    "daun hijau tua dan jumlah daun 12 helai"
+   ],
+   "a": 1,
+   "e": "Data kuantitatif berupa angka hasil pengukuran atau penghitungan (25 cm dan 12 helai). Data kualitatif berupa deskripsi (hijau tua, kasar)."
+  },
+  {
+   "t": "pg",
+   "m": "B",
+   "lv": "C2",
+   "q": "Perhatikan skenario percobaan berikut!\n\nSiswa ingin mengetahui pengaruh luas permukaan wadah terhadap kecepatan penguapan air. Tiga wadah dengan luas permukaan berbeda diisi 100 mL air, lalu dijemur di bawah matahari selama 3 jam.\n\nVariabel kontrol pada percobaan tersebut adalah ....",
+   "o": [
+    "volume air awal dan lama penjemuran",
+    "luas permukaan wadah",
+    "volume air yang menguap",
+    "luas permukaan wadah dan volume air yang menguap"
+   ],
+   "a": 0,
+   "e": "Variabel kontrol dijaga tetap agar adil, yaitu volume air awal dan lama penjemuran. Luas permukaan adalah variabel bebas, volume air yang menguap adalah variabel terikat."
+  },
+  {
+   "t": "pg",
+   "m": "B",
+   "lv": "C1",
+   "q": "Mengukur adalah kegiatan ....",
+   "o": [
+    "menghitung banyaknya benda yang diamati",
+    "menaksir ukuran benda tanpa alat",
+    "membandingkan suatu besaran dengan besaran sejenis yang dijadikan satuan",
+    "mengamati bentuk dan warna benda"
+   ],
+   "a": 2,
+   "e": "Mengukur berarti membandingkan suatu besaran dengan besaran sejenis yang ditetapkan sebagai satuan."
+  },
+  {
+   "t": "pg",
+   "m": "B",
+   "lv": "C1",
+   "q": "Kegiatan berikut yang termasuk mengukur adalah ....",
+   "o": [
+    "menebak berat batu hanya dengan melihatnya",
+    "menghitung jumlah siswa di dalam kelas",
+    "mengamati warna daun",
+    "membandingkan panjang meja dengan panjang mistar"
+   ],
+   "a": 3,
+   "e": "Mengukur melibatkan pembandingan dengan alat ukur bersatuan, misalnya panjang meja dengan mistar."
+  },
+  {
+   "t": "pg",
+   "m": "B",
+   "lv": "C1",
+   "q": "Seorang siswa mengukur panjang buku dengan mistar dan memperoleh hasil 25 cm.\n\nAngka 25 dan cm secara berturut-turut disebut ....",
+   "o": [
+    "besaran dan satuan",
+    "satuan dan nilai besaran",
+    "nilai besaran dan satuan",
+    "besaran dan alat ukur"
+   ],
+   "a": 2,
+   "e": "Hasil pengukuran terdiri atas nilai besaran (25) dan satuan (cm). Besarannya adalah panjang."
+  },
+  {
+   "t": "pg",
+   "m": "B",
+   "lv": "C2",
+   "q": "Perhatikan tabel besaran berikut!{{fig}}Pasangan besaran, jenis besaran, dan alat ukur yang valid ditunjukkan oleh nomor ....",
+   "o": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "a": 2,
+   "e": "Panjang adalah besaran pokok yang diukur dengan mistar. Massa diukur dengan neraca, luas adalah besaran turunan, dan suhu adalah besaran pokok yang diukur dengan termometer.",
+   "tbl": [
+    [
+     "No",
+     "Besaran",
+     "Jenis",
+     "Alat ukur"
+    ],
+    [
+     "1",
+     "Massa",
+     "Pokok",
+     "Termometer"
+    ],
+    [
+     "2",
+     "Luas",
+     "Pokok",
+     "Meteran"
+    ],
+    [
+     "3",
+     "Panjang",
+     "Pokok",
+     "Mistar"
+    ],
+    [
+     "4",
+     "Suhu",
+     "Turunan",
+     "Stopwatch"
+    ]
+   ]
+  },
+  {
+   "t": "pg",
+   "m": "B",
+   "lv": "C2",
+   "q": "Kelompok besaran yang seluruhnya merupakan besaran turunan adalah ....",
+   "o": [
+    "panjang, massa, dan waktu",
+    "luas, volume, dan massa jenis",
+    "massa, suhu, dan luas",
+    "waktu, volume, dan kecepatan"
+   ],
+   "a": 1,
+   "e": "Luas, volume, dan massa jenis diturunkan dari besaran pokok. Panjang, massa, waktu, dan suhu adalah besaran pokok."
+  },
+  {
+   "t": "pg",
+   "m": "B",
+   "lv": "C2",
+   "q": "Perhatikan gambar pengukuran panjang pulpen dengan mistar berikut!{{fig}}Panjang pulpen berdasarkan hasil pengukuran adalah ....",
+   "o": [
+    "12,0 cm",
+    "13,2 cm",
+    "12,4 cm",
+    "12,6 cm"
+   ],
+   "a": 3,
+   "e": "Ujung pulpen berada pada 12 cm lebih 6 skala kecil (1 skala kecil = 1 mm = 0,1 cm), sehingga panjangnya 12,6 cm.",
+   "svg": "<svg viewBox='0 0 405 115' role='img' style='width:100%;max-width:420px;background:#f6f9fc;border-radius:10px;margin-bottom:12px'><rect x='10' y='58' width='385' height='40' fill='#fbe7a1' stroke='#b89a3a'/><path d='M20.0 58V74' stroke='#333' stroke-width='.8'/><text x='20.0' y='86' font-size='10' text-anchor='middle' fill='#333'>0</text><path d='M22.5 58V64' stroke='#333' stroke-width='.8'/><path d='M25.0 58V64' stroke='#333' stroke-width='.8'/><path d='M27.5 58V64' stroke='#333' stroke-width='.8'/><path d='M30.0 58V64' stroke='#333' stroke-width='.8'/><path d='M32.5 58V69' stroke='#333' stroke-width='.8'/><path d='M35.0 58V64' stroke='#333' stroke-width='.8'/><path d='M37.5 58V64' stroke='#333' stroke-width='.8'/><path d='M40.0 58V64' stroke='#333' stroke-width='.8'/><path d='M42.5 58V64' stroke='#333' stroke-width='.8'/><path d='M45.0 58V74' stroke='#333' stroke-width='.8'/><text x='45.0' y='86' font-size='10' text-anchor='middle' fill='#333'>1</text><path d='M47.5 58V64' stroke='#333' stroke-width='.8'/><path d='M50.0 58V64' stroke='#333' stroke-width='.8'/><path d='M52.5 58V64' stroke='#333' stroke-width='.8'/><path d='M55.0 58V64' stroke='#333' stroke-width='.8'/><path d='M57.5 58V69' stroke='#333' stroke-width='.8'/><path d='M60.0 58V64' stroke='#333' stroke-width='.8'/><path d='M62.5 58V64' stroke='#333' stroke-width='.8'/><path d='M65.0 58V64' stroke='#333' stroke-width='.8'/><path d='M67.5 58V64' stroke='#333' stroke-width='.8'/><path d='M70.0 58V74' stroke='#333' stroke-width='.8'/><text x='70.0' y='86' font-size='10' text-anchor='middle' fill='#333'>2</text><path d='M72.5 58V64' stroke='#333' stroke-width='.8'/><path d='M75.0 58V64' stroke='#333' stroke-width='.8'/><path d='M77.5 58V64' stroke='#333' stroke-width='.8'/><path d='M80.0 58V64' stroke='#333' stroke-width='.8'/><path d='M82.5 58V69' stroke='#333' stroke-width='.8'/><path d='M85.0 58V64' stroke='#333' stroke-width='.8'/><path d='M87.5 58V64' stroke='#333' stroke-width='.8'/><path d='M90.0 58V64' stroke='#333' stroke-width='.8'/><path d='M92.5 58V64' stroke='#333' stroke-width='.8'/><path d='M95.0 58V74' stroke='#333' stroke-width='.8'/><text x='95.0' y='86' font-size='10' text-anchor='middle' fill='#333'>3</text><path d='M97.5 58V64' stroke='#333' stroke-width='.8'/><path d='M100.0 58V64' stroke='#333' stroke-width='.8'/><path d='M102.5 58V64' stroke='#333' stroke-width='.8'/><path d='M105.0 58V64' stroke='#333' stroke-width='.8'/><path d='M107.5 58V69' stroke='#333' stroke-width='.8'/><path d='M110.0 58V64' stroke='#333' stroke-width='.8'/><path d='M112.5 58V64' stroke='#333' stroke-width='.8'/><path d='M115.0 58V64' stroke='#333' stroke-width='.8'/><path d='M117.5 58V64' stroke='#333' stroke-width='.8'/><path d='M120.0 58V74' stroke='#333' stroke-width='.8'/><text x='120.0' y='86' font-size='10' text-anchor='middle' fill='#333'>4</text><path d='M122.5 58V64' stroke='#333' stroke-width='.8'/><path d='M125.0 58V64' stroke='#333' stroke-width='.8'/><path d='M127.5 58V64' stroke='#333' stroke-width='.8'/><path d='M130.0 58V64' stroke='#333' stroke-width='.8'/><path d='M132.5 58V69' stroke='#333' stroke-width='.8'/><path d='M135.0 58V64' stroke='#333' stroke-width='.8'/><path d='M137.5 58V64' stroke='#333' stroke-width='.8'/><path d='M140.0 58V64' stroke='#333' stroke-width='.8'/><path d='M142.5 58V64' stroke='#333' stroke-width='.8'/><path d='M145.0 58V74' stroke='#333' stroke-width='.8'/><text x='145.0' y='86' font-size='10' text-anchor='middle' fill='#333'>5</text><path d='M147.5 58V64' stroke='#333' stroke-width='.8'/><path d='M150.0 58V64' stroke='#333' stroke-width='.8'/><path d='M152.5 58V64' stroke='#333' stroke-width='.8'/><path d='M155.0 58V64' stroke='#333' stroke-width='.8'/><path d='M157.5 58V69' stroke='#333' stroke-width='.8'/><path d='M160.0 58V64' stroke='#333' stroke-width='.8'/><path d='M162.5 58V64' stroke='#333' stroke-width='.8'/><path d='M165.0 58V64' stroke='#333' stroke-width='.8'/><path d='M167.5 58V64' stroke='#333' stroke-width='.8'/><path d='M170.0 58V74' stroke='#333' stroke-width='.8'/><text x='170.0' y='86' font-size='10' text-anchor='middle' fill='#333'>6</text><path d='M172.5 58V64' stroke='#333' stroke-width='.8'/><path d='M175.0 58V64' stroke='#333' stroke-width='.8'/><path d='M177.5 58V64' stroke='#333' stroke-width='.8'/><path d='M180.0 58V64' stroke='#333' stroke-width='.8'/><path d='M182.5 58V69' stroke='#333' stroke-width='.8'/><path d='M185.0 58V64' stroke='#333' stroke-width='.8'/><path d='M187.5 58V64' stroke='#333' stroke-width='.8'/><path d='M190.0 58V64' stroke='#333' stroke-width='.8'/><path d='M192.5 58V64' stroke='#333' stroke-width='.8'/><path d='M195.0 58V74' stroke='#333' stroke-width='.8'/><text x='195.0' y='86' font-size='10' text-anchor='middle' fill='#333'>7</text><path d='M197.5 58V64' stroke='#333' stroke-width='.8'/><path d='M200.0 58V64' stroke='#333' stroke-width='.8'/><path d='M202.5 58V64' stroke='#333' stroke-width='.8'/><path d='M205.0 58V64' stroke='#333' stroke-width='.8'/><path d='M207.5 58V69' stroke='#333' stroke-width='.8'/><path d='M210.0 58V64' stroke='#333' stroke-width='.8'/><path d='M212.5 58V64' stroke='#333' stroke-width='.8'/><path d='M215.0 58V64' stroke='#333' stroke-width='.8'/><path d='M217.5 58V64' stroke='#333' stroke-width='.8'/><path d='M220.0 58V74' stroke='#333' stroke-width='.8'/><text x='220.0' y='86' font-size='10' text-anchor='middle' fill='#333'>8</text><path d='M222.5 58V64' stroke='#333' stroke-width='.8'/><path d='M225.0 58V64' stroke='#333' stroke-width='.8'/><path d='M227.5 58V64' stroke='#333' stroke-width='.8'/><path d='M230.0 58V64' stroke='#333' stroke-width='.8'/><path d='M232.5 58V69' stroke='#333' stroke-width='.8'/><path d='M235.0 58V64' stroke='#333' stroke-width='.8'/><path d='M237.5 58V64' stroke='#333' stroke-width='.8'/><path d='M240.0 58V64' stroke='#333' stroke-width='.8'/><path d='M242.5 58V64' stroke='#333' stroke-width='.8'/><path d='M245.0 58V74' stroke='#333' stroke-width='.8'/><text x='245.0' y='86' font-size='10' text-anchor='middle' fill='#333'>9</text><path d='M247.5 58V64' stroke='#333' stroke-width='.8'/><path d='M250.0 58V64' stroke='#333' stroke-width='.8'/><path d='M252.5 58V64' stroke='#333' stroke-width='.8'/><path d='M255.0 58V64' stroke='#333' stroke-width='.8'/><path d='M257.5 58V69' stroke='#333' stroke-width='.8'/><path d='M260.0 58V64' stroke='#333' stroke-width='.8'/><path d='M262.5 58V64' stroke='#333' stroke-width='.8'/><path d='M265.0 58V64' stroke='#333' stroke-width='.8'/><path d='M267.5 58V64' stroke='#333' stroke-width='.8'/><path d='M270.0 58V74' stroke='#333' stroke-width='.8'/><text x='270.0' y='86' font-size='10' text-anchor='middle' fill='#333'>10</text><path d='M272.5 58V64' stroke='#333' stroke-width='.8'/><path d='M275.0 58V64' stroke='#333' stroke-width='.8'/><path d='M277.5 58V64' stroke='#333' stroke-width='.8'/><path d='M280.0 58V64' stroke='#333' stroke-width='.8'/><path d='M282.5 58V69' stroke='#333' stroke-width='.8'/><path d='M285.0 58V64' stroke='#333' stroke-width='.8'/><path d='M287.5 58V64' stroke='#333' stroke-width='.8'/><path d='M290.0 58V64' stroke='#333' stroke-width='.8'/><path d='M292.5 58V64' stroke='#333' stroke-width='.8'/><path d='M295.0 58V74' stroke='#333' stroke-width='.8'/><text x='295.0' y='86' font-size='10' text-anchor='middle' fill='#333'>11</text><path d='M297.5 58V64' stroke='#333' stroke-width='.8'/><path d='M300.0 58V64' stroke='#333' stroke-width='.8'/><path d='M302.5 58V64' stroke='#333' stroke-width='.8'/><path d='M305.0 58V64' stroke='#333' stroke-width='.8'/><path d='M307.5 58V69' stroke='#333' stroke-width='.8'/><path d='M310.0 58V64' stroke='#333' stroke-width='.8'/><path d='M312.5 58V64' stroke='#333' stroke-width='.8'/><path d='M315.0 58V64' stroke='#333' stroke-width='.8'/><path d='M317.5 58V64' stroke='#333' stroke-width='.8'/><path d='M320.0 58V74' stroke='#333' stroke-width='.8'/><text x='320.0' y='86' font-size='10' text-anchor='middle' fill='#333'>12</text><path d='M322.5 58V64' stroke='#333' stroke-width='.8'/><path d='M325.0 58V64' stroke='#333' stroke-width='.8'/><path d='M327.5 58V64' stroke='#333' stroke-width='.8'/><path d='M330.0 58V64' stroke='#333' stroke-width='.8'/><path d='M332.5 58V69' stroke='#333' stroke-width='.8'/><path d='M335.0 58V64' stroke='#333' stroke-width='.8'/><path d='M337.5 58V64' stroke='#333' stroke-width='.8'/><path d='M340.0 58V64' stroke='#333' stroke-width='.8'/><path d='M342.5 58V64' stroke='#333' stroke-width='.8'/><path d='M345.0 58V74' stroke='#333' stroke-width='.8'/><text x='345.0' y='86' font-size='10' text-anchor='middle' fill='#333'>13</text><path d='M347.5 58V64' stroke='#333' stroke-width='.8'/><path d='M350.0 58V64' stroke='#333' stroke-width='.8'/><path d='M352.5 58V64' stroke='#333' stroke-width='.8'/><path d='M355.0 58V64' stroke='#333' stroke-width='.8'/><path d='M357.5 58V69' stroke='#333' stroke-width='.8'/><path d='M360.0 58V64' stroke='#333' stroke-width='.8'/><path d='M362.5 58V64' stroke='#333' stroke-width='.8'/><path d='M365.0 58V64' stroke='#333' stroke-width='.8'/><path d='M367.5 58V64' stroke='#333' stroke-width='.8'/><path d='M370.0 58V74' stroke='#333' stroke-width='.8'/><text x='370.0' y='86' font-size='10' text-anchor='middle' fill='#333'>14</text><path d='M372.5 58V64' stroke='#333' stroke-width='.8'/><path d='M375.0 58V64' stroke='#333' stroke-width='.8'/><path d='M377.5 58V64' stroke='#333' stroke-width='.8'/><path d='M380.0 58V64' stroke='#333' stroke-width='.8'/><path d='M382.5 58V69' stroke='#333' stroke-width='.8'/><path d='M385.0 58V64' stroke='#333' stroke-width='.8'/><path d='M387.5 58V64' stroke='#333' stroke-width='.8'/><path d='M390.0 58V64' stroke='#333' stroke-width='.8'/><path d='M392.5 58V64' stroke='#333' stroke-width='.8'/><path d='M395.0 58V74' stroke='#333' stroke-width='.8'/><text x='395.0' y='86' font-size='10' text-anchor='middle' fill='#333'>15</text><text x='385' y='108' font-size='9' text-anchor='end' fill='#333'>cm</text><rect x='20' y='26' width='307.0' height='14' rx='6' fill='#3b6fd4'/><path d='M327.0 26L335.0 33L327.0 40Z' fill='#444'/><path d='M335.0 40V58' stroke='#d9534f' stroke-dasharray='3 2'/><text x='20' y='18' font-size='10' fill='#334'>pulpen</text></svg>"
+  },
+  {
+   "t": "pg",
+   "m": "B",
+   "lv": "C2",
+   "q": "Perhatikan gambar pembacaan neraca Ohaus untuk menimbang tepung berikut!{{fig}}Massa tepung berdasarkan gambar tersebut adalah ....",
+   "o": [
+    "275,4 g",
+    "254,7 g",
+    "257,4 g",
+    "247,4 g"
+   ],
+   "a": 2,
+   "e": "Massa = 200 g (lengan 1) + 50 g (lengan 2) + 7,4 g (lengan 3) = 257,4 g.",
+   "svg": "<svg viewBox='0 0 400 200' role='img' style='width:100%;max-width:420px;background:#f6f9fc;border-radius:10px;margin-bottom:12px'><text x='200' y='14' font-size='11' text-anchor='middle' fill='#334'>Neraca tiga lengan (Ohaus): massa tepung</text><rect x='40' y='45' width='340' height='18' fill='#eef' stroke='#99a'/><text x='10' y='57' font-size='9' fill='#334'>lengan 1 (g)</text><path d='M40.0 45V59' stroke='#333' stroke-width='.8'/><text x='40.0' y='72' font-size='8' text-anchor='middle' fill='#333'>0</text><path d='M108.0 45V59' stroke='#333' stroke-width='.8'/><text x='108.0' y='72' font-size='8' text-anchor='middle' fill='#333'>100</text><path d='M176.0 45V59' stroke='#333' stroke-width='.8'/><text x='176.0' y='72' font-size='8' text-anchor='middle' fill='#333'>200</text><path d='M244.0 45V59' stroke='#333' stroke-width='.8'/><text x='244.0' y='72' font-size='8' text-anchor='middle' fill='#333'>300</text><path d='M312.0 45V59' stroke='#333' stroke-width='.8'/><text x='312.0' y='72' font-size='8' text-anchor='middle' fill='#333'>400</text><path d='M380.0 45V59' stroke='#333' stroke-width='.8'/><text x='380.0' y='72' font-size='8' text-anchor='middle' fill='#333'>500</text><path d='M176.0 46L170.0 33L182.0 33Z' fill='#d9534f'/><rect x='40' y='100' width='340' height='18' fill='#eef' stroke='#99a'/><text x='10' y='112' font-size='9' fill='#334'>lengan 2 (g)</text><path d='M40.0 100V114' stroke='#333' stroke-width='.8'/><text x='40.0' y='127' font-size='8' text-anchor='middle' fill='#333'>0</text><path d='M74.0 100V114' stroke='#333' stroke-width='.8'/><text x='74.0' y='127' font-size='8' text-anchor='middle' fill='#333'>10</text><path d='M108.0 100V114' stroke='#333' stroke-width='.8'/><text x='108.0' y='127' font-size='8' text-anchor='middle' fill='#333'>20</text><path d='M142.0 100V114' stroke='#333' stroke-width='.8'/><text x='142.0' y='127' font-size='8' text-anchor='middle' fill='#333'>30</text><path d='M176.0 100V114' stroke='#333' stroke-width='.8'/><text x='176.0' y='127' font-size='8' text-anchor='middle' fill='#333'>40</text><path d='M210.0 100V114' stroke='#333' stroke-width='.8'/><text x='210.0' y='127' font-size='8' text-anchor='middle' fill='#333'>50</text><path d='M244.0 100V114' stroke='#333' stroke-width='.8'/><text x='244.0' y='127' font-size='8' text-anchor='middle' fill='#333'>60</text><path d='M278.0 100V114' stroke='#333' stroke-width='.8'/><text x='278.0' y='127' font-size='8' text-anchor='middle' fill='#333'>70</text><path d='M312.0 100V114' stroke='#333' stroke-width='.8'/><text x='312.0' y='127' font-size='8' text-anchor='middle' fill='#333'>80</text><path d='M346.0 100V114' stroke='#333' stroke-width='.8'/><text x='346.0' y='127' font-size='8' text-anchor='middle' fill='#333'>90</text><path d='M380.0 100V114' stroke='#333' stroke-width='.8'/><text x='380.0' y='127' font-size='8' text-anchor='middle' fill='#333'>100</text><path d='M210.0 101L204.0 88L216.0 88Z' fill='#d9534f'/><rect x='40' y='155' width='340' height='18' fill='#eef' stroke='#99a'/><text x='10' y='167' font-size='9' fill='#334'>lengan 3 (g)</text><path d='M40.0 155V169' stroke='#333' stroke-width='.8'/><text x='40.0' y='182' font-size='8' text-anchor='middle' fill='#333'>0</text><path d='M43.4 155V162' stroke='#333' stroke-width='.8'/><path d='M46.8 155V162' stroke='#333' stroke-width='.8'/><path d='M50.2 155V162' stroke='#333' stroke-width='.8'/><path d='M53.6 155V162' stroke='#333' stroke-width='.8'/><path d='M57.0 155V162' stroke='#333' stroke-width='.8'/><path d='M60.4 155V162' stroke='#333' stroke-width='.8'/><path d='M63.8 155V162' stroke='#333' stroke-width='.8'/><path d='M67.2 155V162' stroke='#333' stroke-width='.8'/><path d='M70.6 155V162' stroke='#333' stroke-width='.8'/><path d='M74.0 155V169' stroke='#333' stroke-width='.8'/><text x='74.0' y='182' font-size='8' text-anchor='middle' fill='#333'>1</text><path d='M77.4 155V162' stroke='#333' stroke-width='.8'/><path d='M80.8 155V162' stroke='#333' stroke-width='.8'/><path d='M84.2 155V162' stroke='#333' stroke-width='.8'/><path d='M87.6 155V162' stroke='#333' stroke-width='.8'/><path d='M91.0 155V162' stroke='#333' stroke-width='.8'/><path d='M94.4 155V162' stroke='#333' stroke-width='.8'/><path d='M97.8 155V162' stroke='#333' stroke-width='.8'/><path d='M101.2 155V162' stroke='#333' stroke-width='.8'/><path d='M104.6 155V162' stroke='#333' stroke-width='.8'/><path d='M108.0 155V169' stroke='#333' stroke-width='.8'/><text x='108.0' y='182' font-size='8' text-anchor='middle' fill='#333'>2</text><path d='M111.4 155V162' stroke='#333' stroke-width='.8'/><path d='M114.8 155V162' stroke='#333' stroke-width='.8'/><path d='M118.2 155V162' stroke='#333' stroke-width='.8'/><path d='M121.6 155V162' stroke='#333' stroke-width='.8'/><path d='M125.0 155V162' stroke='#333' stroke-width='.8'/><path d='M128.4 155V162' stroke='#333' stroke-width='.8'/><path d='M131.8 155V162' stroke='#333' stroke-width='.8'/><path d='M135.2 155V162' stroke='#333' stroke-width='.8'/><path d='M138.6 155V162' stroke='#333' stroke-width='.8'/><path d='M142.0 155V169' stroke='#333' stroke-width='.8'/><text x='142.0' y='182' font-size='8' text-anchor='middle' fill='#333'>3</text><path d='M145.4 155V162' stroke='#333' stroke-width='.8'/><path d='M148.8 155V162' stroke='#333' stroke-width='.8'/><path d='M152.2 155V162' stroke='#333' stroke-width='.8'/><path d='M155.6 155V162' stroke='#333' stroke-width='.8'/><path d='M159.0 155V162' stroke='#333' stroke-width='.8'/><path d='M162.4 155V162' stroke='#333' stroke-width='.8'/><path d='M165.8 155V162' stroke='#333' stroke-width='.8'/><path d='M169.2 155V162' stroke='#333' stroke-width='.8'/><path d='M172.6 155V162' stroke='#333' stroke-width='.8'/><path d='M176.0 155V169' stroke='#333' stroke-width='.8'/><text x='176.0' y='182' font-size='8' text-anchor='middle' fill='#333'>4</text><path d='M179.4 155V162' stroke='#333' stroke-width='.8'/><path d='M182.8 155V162' stroke='#333' stroke-width='.8'/><path d='M186.2 155V162' stroke='#333' stroke-width='.8'/><path d='M189.6 155V162' stroke='#333' stroke-width='.8'/><path d='M193.0 155V162' stroke='#333' stroke-width='.8'/><path d='M196.4 155V162' stroke='#333' stroke-width='.8'/><path d='M199.8 155V162' stroke='#333' stroke-width='.8'/><path d='M203.2 155V162' stroke='#333' stroke-width='.8'/><path d='M206.6 155V162' stroke='#333' stroke-width='.8'/><path d='M210.0 155V169' stroke='#333' stroke-width='.8'/><text x='210.0' y='182' font-size='8' text-anchor='middle' fill='#333'>5</text><path d='M213.4 155V162' stroke='#333' stroke-width='.8'/><path d='M216.8 155V162' stroke='#333' stroke-width='.8'/><path d='M220.2 155V162' stroke='#333' stroke-width='.8'/><path d='M223.6 155V162' stroke='#333' stroke-width='.8'/><path d='M227.0 155V162' stroke='#333' stroke-width='.8'/><path d='M230.4 155V162' stroke='#333' stroke-width='.8'/><path d='M233.8 155V162' stroke='#333' stroke-width='.8'/><path d='M237.2 155V162' stroke='#333' stroke-width='.8'/><path d='M240.6 155V162' stroke='#333' stroke-width='.8'/><path d='M244.0 155V169' stroke='#333' stroke-width='.8'/><text x='244.0' y='182' font-size='8' text-anchor='middle' fill='#333'>6</text><path d='M247.4 155V162' stroke='#333' stroke-width='.8'/><path d='M250.8 155V162' stroke='#333' stroke-width='.8'/><path d='M254.2 155V162' stroke='#333' stroke-width='.8'/><path d='M257.6 155V162' stroke='#333' stroke-width='.8'/><path d='M261.0 155V162' stroke='#333' stroke-width='.8'/><path d='M264.4 155V162' stroke='#333' stroke-width='.8'/><path d='M267.8 155V162' stroke='#333' stroke-width='.8'/><path d='M271.2 155V162' stroke='#333' stroke-width='.8'/><path d='M274.6 155V162' stroke='#333' stroke-width='.8'/><path d='M278.0 155V169' stroke='#333' stroke-width='.8'/><text x='278.0' y='182' font-size='8' text-anchor='middle' fill='#333'>7</text><path d='M281.4 155V162' stroke='#333' stroke-width='.8'/><path d='M284.8 155V162' stroke='#333' stroke-width='.8'/><path d='M288.2 155V162' stroke='#333' stroke-width='.8'/><path d='M291.6 155V162' stroke='#333' stroke-width='.8'/><path d='M295.0 155V162' stroke='#333' stroke-width='.8'/><path d='M298.4 155V162' stroke='#333' stroke-width='.8'/><path d='M301.8 155V162' stroke='#333' stroke-width='.8'/><path d='M305.2 155V162' stroke='#333' stroke-width='.8'/><path d='M308.6 155V162' stroke='#333' stroke-width='.8'/><path d='M312.0 155V169' stroke='#333' stroke-width='.8'/><text x='312.0' y='182' font-size='8' text-anchor='middle' fill='#333'>8</text><path d='M315.4 155V162' stroke='#333' stroke-width='.8'/><path d='M318.8 155V162' stroke='#333' stroke-width='.8'/><path d='M322.2 155V162' stroke='#333' stroke-width='.8'/><path d='M325.6 155V162' stroke='#333' stroke-width='.8'/><path d='M329.0 155V162' stroke='#333' stroke-width='.8'/><path d='M332.4 155V162' stroke='#333' stroke-width='.8'/><path d='M335.8 155V162' stroke='#333' stroke-width='.8'/><path d='M339.2 155V162' stroke='#333' stroke-width='.8'/><path d='M342.6 155V162' stroke='#333' stroke-width='.8'/><path d='M346.0 155V169' stroke='#333' stroke-width='.8'/><text x='346.0' y='182' font-size='8' text-anchor='middle' fill='#333'>9</text><path d='M349.4 155V162' stroke='#333' stroke-width='.8'/><path d='M352.8 155V162' stroke='#333' stroke-width='.8'/><path d='M356.2 155V162' stroke='#333' stroke-width='.8'/><path d='M359.6 155V162' stroke='#333' stroke-width='.8'/><path d='M363.0 155V162' stroke='#333' stroke-width='.8'/><path d='M366.4 155V162' stroke='#333' stroke-width='.8'/><path d='M369.8 155V162' stroke='#333' stroke-width='.8'/><path d='M373.2 155V162' stroke='#333' stroke-width='.8'/><path d='M376.6 155V162' stroke='#333' stroke-width='.8'/><path d='M380.0 155V169' stroke='#333' stroke-width='.8'/><text x='380.0' y='182' font-size='8' text-anchor='middle' fill='#333'>10</text><path d='M291.6 156L285.6 143L297.6 143Z' fill='#d9534f'/></svg>"
+  },
+  {
+   "t": "pg",
+   "m": "B",
+   "lv": "C2",
+   "q": "Lama pelajaran IPA adalah 15 menit untuk satu kegiatan percobaan.\n\nJika dinyatakan dalam satuan SI, waktu tersebut adalah ....",
+   "o": [
+    "90 sekon",
+    "150 sekon",
+    "9.000 sekon",
+    "900 sekon"
+   ],
+   "a": 3,
+   "e": "1 menit = 60 sekon, sehingga 15 menit = 15 × 60 = 900 sekon."
+  },
+  {
+   "t": "pg",
+   "m": "B",
+   "lv": "C2",
+   "q": "Jarak rumah Ani ke sekolah adalah 3,5 km.\n\nJika dinyatakan dalam satuan SI, jarak tersebut adalah ....",
+   "o": [
+    "350 meter",
+    "35.000 meter",
+    "0,35 meter",
+    "3.500 meter"
+   ],
+   "a": 3,
+   "e": "1 km = 1.000 m, sehingga 3,5 km = 3,5 × 1.000 = 3.500 m."
+  },
+  {
+   "t": "pg",
+   "m": "B",
+   "lv": "C2",
+   "q": "Massa sekarung beras adalah 2.500 g.\n\nJika dinyatakan dalam satuan SI, massa tersebut adalah ....",
+   "o": [
+    "25 kg",
+    "2,5 kg",
+    "0,25 kg",
+    "250 kg"
+   ],
+   "a": 1,
+   "e": "1 kg = 1.000 g, sehingga 2.500 g = 2.500 ÷ 1.000 = 2,5 kg."
+  },
+  {
+   "t": "pg",
+   "m": "B",
+   "lv": "C3",
+   "q": "Perhatikan grafik pertumbuhan tinggi tanaman berikut!{{fig}}Pertambahan tinggi tanaman terbesar terjadi pada ....",
+   "o": [
+    "hari ke-10 sampai ke-15, sebesar 8 cm",
+    "hari ke-5 sampai ke-10, sebesar 5 cm",
+    "hari ke-15 sampai ke-20, sebesar 2 cm",
+    "hari ke-0 sampai ke-5, sebesar 2 cm"
+   ],
+   "a": 0,
+   "e": "Pertambahan tinggi: hari 0–5 = 2 cm, 5–10 = 5 cm, 10–15 = 8 cm, 15–20 = 2 cm. Yang terbesar adalah hari ke-10 sampai ke-15 (8 cm).",
+   "svg": "<svg viewBox='0 0 330 185' role='img' style='width:100%;max-width:420px;background:#f6f9fc;border-radius:10px;margin-bottom:12px'><path d='M40 20V150H310' stroke='#334' fill='none'/><text x='6' y='14' font-size='10' fill='#334'>Tinggi (cm)</text><text x='250' y='178' font-size='10' fill='#334'>Hari ke-</text><path d='M40 137L105 124L170 91L235 39L300 26' fill='none' stroke='#d9534f' stroke-width='2.5'/><circle cx='40' cy='137' r='3.5' fill='#d9534f'/><text x='40' y='164' font-size='10' text-anchor='middle' fill='#334'>0</text><text x='52' y='130' font-size='10' text-anchor='middle' fill='#334'>2</text><circle cx='105' cy='124' r='3.5' fill='#d9534f'/><text x='105' y='164' font-size='10' text-anchor='middle' fill='#334'>5</text><text x='115' y='117' font-size='10' text-anchor='middle' fill='#334'>4</text><circle cx='170' cy='91' r='3.5' fill='#d9534f'/><text x='170' y='164' font-size='10' text-anchor='middle' fill='#334'>10</text><text x='180' y='84' font-size='10' text-anchor='middle' fill='#334'>9</text><circle cx='235' cy='39' r='3.5' fill='#d9534f'/><text x='235' y='164' font-size='10' text-anchor='middle' fill='#334'>15</text><text x='245' y='32' font-size='10' text-anchor='middle' fill='#334'>17</text><circle cx='300' cy='26' r='3.5' fill='#d9534f'/><text x='300' y='164' font-size='10' text-anchor='middle' fill='#334'>20</text><text x='310' y='19' font-size='10' text-anchor='middle' fill='#334'>19</text></svg>"
+  },
+  {
+   "t": "pg",
+   "m": "B",
+   "lv": "C3",
+   "q": "Perhatikan gambar pengukuran volume batu dengan gelas ukur berikut!{{fig}}Volume batu tersebut adalah ....",
+   "o": [
+    "90 cm³",
+    "60 cm³",
+    "30 cm³",
+    "150 cm³"
+   ],
+   "a": 2,
+   "e": "Volume batu = volume akhir − volume awal = 90 mL − 60 mL = 30 mL = 30 cm³.",
+   "svg": "<svg viewBox='0 0 340 190' role='img' style='width:100%;max-width:420px;background:#f6f9fc;border-radius:10px;margin-bottom:12px'><rect x='60' y='82.0' width='40' height='78.0' fill='#a9d6f5'/><rect x='60' y='30' width='40' height='130' fill='none' stroke='#334' stroke-width='2'/><path d='M56 147.0H60' stroke='#334'/><path d='M52 134.0H60' stroke='#334'/><text x='50' y='137.0' font-size='9' text-anchor='end' fill='#334'>20</text><path d='M56 121.0H60' stroke='#334'/><path d='M52 108.0H60' stroke='#334'/><text x='50' y='111.0' font-size='9' text-anchor='end' fill='#334'>40</text><path d='M56 95.0H60' stroke='#334'/><path d='M52 82.0H60' stroke='#334'/><text x='50' y='85.0' font-size='9' text-anchor='end' fill='#334'>60</text><path d='M56 69.0H60' stroke='#334'/><path d='M52 56.0H60' stroke='#334'/><text x='50' y='59.0' font-size='9' text-anchor='end' fill='#334'>80</text><path d='M56 43.0H60' stroke='#334'/><path d='M52 30.0H60' stroke='#334'/><text x='50' y='33.0' font-size='9' text-anchor='end' fill='#334'>100</text><rect x='200' y='43.0' width='40' height='117.0' fill='#a9d6f5'/><rect x='200' y='30' width='40' height='130' fill='none' stroke='#334' stroke-width='2'/><path d='M196 147.0H200' stroke='#334'/><path d='M192 134.0H200' stroke='#334'/><text x='190' y='137.0' font-size='9' text-anchor='end' fill='#334'>20</text><path d='M196 121.0H200' stroke='#334'/><path d='M192 108.0H200' stroke='#334'/><text x='190' y='111.0' font-size='9' text-anchor='end' fill='#334'>40</text><path d='M196 95.0H200' stroke='#334'/><path d='M192 82.0H200' stroke='#334'/><text x='190' y='85.0' font-size='9' text-anchor='end' fill='#334'>60</text><path d='M196 69.0H200' stroke='#334'/><path d='M192 56.0H200' stroke='#334'/><text x='190' y='59.0' font-size='9' text-anchor='end' fill='#334'>80</text><path d='M196 43.0H200' stroke='#334'/><path d='M192 30.0H200' stroke='#334'/><text x='190' y='33.0' font-size='9' text-anchor='end' fill='#334'>100</text><ellipse cx='220' cy='150' rx='13' ry='9' fill='#777'/><text x='80' y='180' font-size='10' text-anchor='middle' fill='#334'>Sebelum</text><text x='220' y='180' font-size='10' text-anchor='middle' fill='#334'>Sesudah batu dimasukkan</text><text x='335' y='20' font-size='9' text-anchor='end' fill='#334'>skala dalam mL</text></svg>"
+  },
+  {
+   "t": "pg",
+   "m": "C",
+   "lv": "C2",
+   "q": "Perhatikan pernyataan berikut!\n\nPernyataan yang tepat tentang perbedaan unsur, senyawa, dan campuran adalah ....",
+   "o": [
+    "senyawa tersusun dari satu jenis atom, sedangkan unsur dari dua zat atau lebih yang berikatan kimia",
+    "campuran terbentuk dari ikatan kimia dengan perbandingan tetap, sedangkan senyawa dengan perbandingan bebas",
+    "unsur dapat diuraikan menjadi zat lain yang lebih sederhana dengan reaksi kimia biasa",
+    "unsur tersusun dari satu jenis atom, senyawa dari dua unsur atau lebih yang berikatan kimia dengan perbandingan tetap, campuran dari beberapa zat tanpa ikatan kimia"
+   ],
+   "a": 3,
+   "e": "Unsur adalah zat tunggal dari satu jenis atom. Senyawa terbentuk dari ikatan kimia unsur dengan perbandingan tetap. Campuran tidak berikatan kimia dan perbandingannya bebas."
+  },
+  {
+   "t": "pg",
+   "m": "C",
+   "lv": "C2",
+   "q": "Kelompok zat berikut yang seluruhnya termasuk unsur adalah ....",
+   "o": [
+    "emas, besi, dan oksigen",
+    "air, garam dapur, dan gula",
+    "udara, air laut, dan tanah",
+    "karbon dioksida, besi, dan emas"
+   ],
+   "a": 0,
+   "e": "Emas (Au), besi (Fe), dan oksigen (O) adalah unsur. Air, garam, gula, dan karbon dioksida adalah senyawa, sedangkan udara dan air laut adalah campuran."
+  },
+  {
+   "t": "pg",
+   "m": "C",
+   "lv": "C2",
+   "q": "Suatu senyawa tersusun dari 1 atom karbon dan 2 atom oksigen.\n\nRumus molekul senyawa tersebut adalah ....",
+   "o": [
+    "CO",
+    "CO₂",
+    "C₂O",
+    "C₂O₂"
+   ],
+   "a": 1,
+   "e": "1 atom C dan 2 atom O ditulis CO₂ (karbon dioksida)."
+  },
+  {
+   "t": "pg",
+   "m": "C",
+   "lv": "C3",
+   "q": "Perhatikan model susunan partikel berikut!{{fig}}Wujud zat yang ditunjukkan oleh model P, Q, dan R secara berurutan adalah ....",
+   "o": [
+    "padat, cair, gas",
+    "cair, padat, gas",
+    "gas, padat, cair",
+    "gas, cair, padat"
+   ],
+   "a": 2,
+   "e": "P: partikel sangat renggang dan bebas (gas). Q: rapat dan teratur (padat). R: rapat tetapi tidak teratur dan dapat bergeser (cair).",
+   "svg": "<svg viewBox='0 0 380 130' role='img' style='width:100%;max-width:420px;background:#f6f9fc;border-radius:10px;margin-bottom:12px'><rect x='10' y='12' width='110' height='90' fill='#fff' stroke='#334'/><circle cx='25' cy='30' r='5' fill='#3b82c4'/><circle cx='75' cy='35' r='5' fill='#3b82c4'/><circle cx='100' cy='65' r='5' fill='#3b82c4'/><circle cx='40' cy='75' r='5' fill='#3b82c4'/><circle cx='65' cy='90' r='5' fill='#3b82c4'/><circle cx='90' cy='27' r='5' fill='#3b82c4'/><rect x='135' y='12' width='110' height='90' fill='#fff' stroke='#334'/><circle cx='153' cy='28' r='8' fill='#d9534f'/><circle cx='172' cy='28' r='8' fill='#d9534f'/><circle cx='191' cy='28' r='8' fill='#d9534f'/><circle cx='210' cy='28' r='8' fill='#d9534f'/><circle cx='229' cy='28' r='8' fill='#d9534f'/><circle cx='153' cy='47' r='8' fill='#d9534f'/><circle cx='172' cy='47' r='8' fill='#d9534f'/><circle cx='191' cy='47' r='8' fill='#d9534f'/><circle cx='210' cy='47' r='8' fill='#d9534f'/><circle cx='229' cy='47' r='8' fill='#d9534f'/><circle cx='153' cy='66' r='8' fill='#d9534f'/><circle cx='172' cy='66' r='8' fill='#d9534f'/><circle cx='191' cy='66' r='8' fill='#d9534f'/><circle cx='210' cy='66' r='8' fill='#d9534f'/><circle cx='229' cy='66' r='8' fill='#d9534f'/><circle cx='153' cy='85' r='8' fill='#d9534f'/><circle cx='172' cy='85' r='8' fill='#d9534f'/><circle cx='191' cy='85' r='8' fill='#d9534f'/><circle cx='210' cy='85' r='8' fill='#d9534f'/><circle cx='229' cy='85' r='8' fill='#d9534f'/><rect x='260' y='12' width='110' height='90' fill='#fff' stroke='#334'/><circle cx='277' cy='29' r='8' fill='#3a9d4a'/><circle cx='301' cy='26' r='8' fill='#3a9d4a'/><circle cx='317' cy='29' r='8' fill='#3a9d4a'/><circle cx='338' cy='30' r='8' fill='#3a9d4a'/><circle cx='351' cy='29' r='8' fill='#3a9d4a'/><circle cx='279' cy='50' r='8' fill='#3a9d4a'/><circle cx='305' cy='46' r='8' fill='#3a9d4a'/><circle cx='325' cy='45' r='8' fill='#3a9d4a'/><circle cx='339' cy='49' r='8' fill='#3a9d4a'/><circle cx='362' cy='48' r='8' fill='#3a9d4a'/><circle cx='282' cy='66' r='8' fill='#3a9d4a'/><circle cx='299' cy='68' r='8' fill='#3a9d4a'/><circle cx='314' cy='64' r='8' fill='#3a9d4a'/><circle cx='333' cy='69' r='8' fill='#3a9d4a'/><circle cx='358' cy='66' r='8' fill='#3a9d4a'/><circle cx='279' cy='87' r='8' fill='#3a9d4a'/><circle cx='299' cy='83' r='8' fill='#3a9d4a'/><circle cx='317' cy='84' r='8' fill='#3a9d4a'/><circle cx='336' cy='88' r='8' fill='#3a9d4a'/><circle cx='359' cy='85' r='8' fill='#3a9d4a'/><text x='65' y='122' font-size='13' text-anchor='middle' fill='#334'>P</text><text x='190' y='122' font-size='13' text-anchor='middle' fill='#334'>Q</text><text x='315' y='122' font-size='13' text-anchor='middle' fill='#334'>R</text></svg>"
+  },
+  {
+   "t": "pg",
+   "m": "C",
+   "lv": "C3",
+   "q": "Zat X tersusun dari partikel-partikel yang letaknya berdekatan tetapi tidak teratur, dan partikelnya dapat saling bergeser.\n\nPernyataan yang tepat tentang zat X adalah ....",
+   "o": [
+    "bentuk dan volumenya tetap",
+    "bentuknya mengikuti wadah, tetapi volumenya tetap",
+    "bentuk dan volumenya berubah mengikuti wadah",
+    "mudah dimampatkan sehingga volumenya berkurang drastis"
+   ],
+   "a": 1,
+   "e": "Zat dengan ciri tersebut berwujud cair: bentuk mengikuti wadah, volume tetap, dan sukar dimampatkan."
+  },
+  {
+   "t": "pg",
+   "m": "C",
+   "lv": "C2",
+   "q": "Perhatikan pernyataan berikut!\n\nPenerapan sifat kimia zat pada penggunaan bahan tertentu ditunjukkan oleh ....",
+   "o": [
+    "panci aluminium dipakai karena menghantarkan panas dengan baik",
+    "kayu dipakai untuk meja karena keras",
+    "kaca dipakai untuk jendela karena tembus cahaya",
+    "emas dipakai untuk perhiasan karena tidak mudah berkarat"
+   ],
+   "a": 3,
+   "e": "Tidak mudah berkarat (tidak mudah bereaksi) adalah sifat kimia. Penghantar panas, kekerasan, dan transparansi adalah sifat fisika."
+  },
+  {
+   "t": "pg",
+   "m": "C",
+   "lv": "C2",
+   "q": "Perhatikan tabel pernyataan tentang sifat zat berikut!{{fig}}Pernyataan yang benar ditunjukkan oleh nomor ....",
+   "o": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "a": 0,
+   "e": "Massa jenis tidak bergantung pada jumlah zat sehingga termasuk sifat intensif. Berkarat adalah sifat kimia, volume adalah sifat ekstensif, dan titik didih adalah sifat fisika.",
+   "tbl": [
+    [
+     "No",
+     "Pernyataan",
+     "Jenis sifat"
+    ],
+    [
+     "1",
+     "Massa jenis air 1 g/cm³",
+     "Sifat intensif"
+    ],
+    [
+     "2",
+     "Besi berkarat",
+     "Sifat fisika"
+    ],
+    [
+     "3",
+     "Volume 1 liter air",
+     "Sifat intensif"
+    ],
+    [
+     "4",
+     "Titik didih air 100 °C",
+     "Sifat kimia"
+    ]
+   ]
+  },
+  {
+   "t": "pg",
+   "m": "C",
+   "lv": "C2",
+   "q": "Penerapan sifat fisika zat pada penggunaan bahan tertentu ditunjukkan oleh ....",
+   "o": [
+    "tembaga dipakai untuk kabel listrik karena penghantar listrik yang baik",
+    "bensin dipakai sebagai bahan bakar karena mudah terbakar",
+    "besi diberi cat agar tidak berkarat",
+    "singkong difermentasi menjadi tape"
+   ],
+   "a": 0,
+   "e": "Daya hantar listrik adalah sifat fisika. Mudah terbakar, berkarat, dan fermentasi berkaitan dengan sifat kimia."
+  },
+  {
+   "t": "pg",
+   "m": "C",
+   "lv": "C3",
+   "q": "Perhatikan sifat zat berikut!\n\n(1) mudah berkarat\n(2) titik didih 78 °C\n(3) dapat terbakar\n(4) berwujud cair pada suhu kamar\n(5) massa jenis 0,8 g/cm³\n\nSifat fisika ditunjukkan oleh nomor ....",
+   "o": [
+    "1, 3, dan 5",
+    "2, 4, dan 5",
+    "1, 2, dan 3",
+    "2, 3, dan 4"
+   ],
+   "a": 1,
+   "e": "Titik didih, wujud, dan massa jenis dapat diamati tanpa mengubah zat (sifat fisika). Berkarat dan dapat terbakar adalah sifat kimia."
+  },
+  {
+   "t": "pg",
+   "m": "C",
+   "lv": "C2",
+   "q": "Sendok besi yang dibiarkan di udara lembab berubah warna menjadi cokelat kemerahan.\n\nJenis perubahan dan alasan yang tepat adalah ....",
+   "o": [
+    "perubahan kimia, karena terbentuk zat baru berupa karat",
+    "perubahan fisika, karena hanya warnanya yang berubah",
+    "perubahan fisika, karena besi tidak berubah jenisnya",
+    "perubahan kimia, karena sendok menjadi lebih ringan"
+   ],
+   "a": 0,
+   "e": "Besi bereaksi dengan oksigen dan air membentuk karat, zat baru yang berbeda dari besi. Itu ciri perubahan kimia."
+  },
+  {
+   "t": "pg",
+   "m": "C",
+   "lv": "C2",
+   "q": "Perubahan zat berikut yang tidak menghasilkan zat baru adalah ....",
+   "o": [
+    "susu menjadi asam",
+    "kertas terbakar",
+    "es mencair",
+    "nasi menjadi basi"
+   ],
+   "a": 2,
+   "e": "Es mencair hanya berubah wujud tanpa terbentuk zat baru (perubahan fisika). Yang lain menghasilkan zat baru (perubahan kimia)."
+  },
+  {
+   "t": "pg",
+   "m": "C",
+   "lv": "C2",
+   "q": "Perhatikan data hasil percobaan berikut!{{fig}}Perubahan kimia ditunjukkan oleh percobaan ....",
+   "o": [
+    "P dan Q",
+    "P dan R",
+    "Q dan S",
+    "R dan S"
+   ],
+   "a": 2,
+   "e": "Magnesium dibakar menghasilkan serbuk putih baru (Q) dan telur yang direbus mengeras secara permanen (S) adalah perubahan kimia. Menyublim (P) dan menguap (R) adalah perubahan fisika.",
+   "tbl": [
+    [
+     "Percobaan",
+     "Pengamatan"
+    ],
+    [
+     "P",
+     "Kapur barus dipanaskan, menyublim menjadi gas"
+    ],
+    [
+     "Q",
+     "Pita magnesium dibakar, nyala terang dan muncul serbuk putih"
+    ],
+    [
+     "R",
+     "Air dipanaskan, menguap"
+    ],
+    [
+     "S",
+     "Telur direbus, berubah mengeras dan tidak kembali"
+    ]
+   ]
+  },
+  {
+   "t": "pg",
+   "m": "C",
+   "lv": "C3",
+   "q": "Perhatikan peristiwa sehari-hari berikut!\n\n(1) buah membusuk\n(2) es batu mencair\n(3) bensin terbakar\n(4) kapur barus menyublim\n(5) singkong menjadi tape\n\nPeristiwa yang termasuk perubahan kimia ditunjukkan oleh nomor ....",
+   "o": [
+    "2, 3, dan 5",
+    "1, 2, dan 4",
+    "2, 4, dan 5",
+    "1, 3, dan 5"
+   ],
+   "a": 3,
+   "e": "Pembusukan, pembakaran, dan fermentasi menghasilkan zat baru (kimia). Mencair dan menyublim hanya perubahan wujud (fisika)."
+  },
+  {
+   "t": "essay",
+   "m": "A",
+   "lv": "C3",
+   "q": "Kingdom Fungi dan Kingdom Plantae sama-sama memiliki dinding sel dan inti sel.\n\nJelaskan perbedaan mendasar antara kedua kingdom tersebut!",
+   "g": "Fungi: heterotrof (saprofit/parasit) karena tidak berklorofil, dinding sel dari kitin, tidak berfotosintesis. Plantae: autotrof karena memiliki klorofil sehingga berfotosintesis, dinding sel dari selulosa. Skor penuh jika cara memperoleh makanan dan komponen dinding sel dibedakan dengan benar."
+  },
+  {
+   "t": "essay",
+   "m": "A",
+   "lv": "C2",
+   "q": "Perhatikan kunci determinasi hewan berikut!{{fig}}a. Tuliskan urutan langkah penelusuran dan kelompok hewan untuk kucing (bertulang belakang, berambut, menyusui)!\nb. Tuliskan urutan langkah dan kelompok hewan untuk ular (bertulang belakang, tidak berambut, tidak berbulu, bernapas dengan paru-paru, bersisik kering)!\nc. Mengapa setiap langkah kunci determinasi memuat dua pilihan ciri yang berlawanan?",
+   "g": "a. 1b – 3a: Mamalia.\nb. 1b – 3b – 4b – 5b: Reptilia.\nc. Dua pilihan berlawanan (dikotom) membuat setiap makhluk hidup hanya cocok dengan satu pilihan sehingga penelusuran jelas dan tidak membingungkan.",
+   "tbl": [
+    [
+     "Kode",
+     "Ciri",
+     "Lanjut ke / hasil"
+    ],
+    [
+     "1a",
+     "Tidak memiliki tulang belakang",
+     "2"
+    ],
+    [
+     "1b",
+     "Memiliki tulang belakang",
+     "3"
+    ],
+    [
+     "2a",
+     "Tubuh beruas-ruas, kaki bersendi",
+     "Insekta"
+    ],
+    [
+     "2b",
+     "Tubuh lunak dan bercangkang",
+     "Moluska"
+    ],
+    [
+     "3a",
+     "Tubuh berambut dan menyusui",
+     "Mamalia"
+    ],
+    [
+     "3b",
+     "Tubuh tidak berambut",
+     "4"
+    ],
+    [
+     "4a",
+     "Tubuh berbulu, berkaki dua, bersayap",
+     "Aves"
+    ],
+    [
+     "4b",
+     "Tubuh tidak berbulu",
+     "5"
+    ],
+    [
+     "5a",
+     "Bernapas dengan insang, bersirip",
+     "Pisces"
+    ],
+    [
+     "5b",
+     "Bernapas dengan paru-paru, bersisik kering",
+     "Reptilia"
+    ]
+   ]
+  },
+  {
+   "t": "essay",
+   "m": "B",
+   "lv": "C2",
+   "q": "Perhatikan daftar besaran berikut: massa, luas, panjang, kecepatan, suhu, volume.\n\na. Kelompokkan ke dalam besaran pokok dan besaran turunan!\nb. Sebutkan alat ukur untuk masing-masing besaran pokok tersebut!",
+   "g": "a. Besaran pokok: massa, panjang, suhu. Besaran turunan: luas, kecepatan, volume.\nb. Massa: neraca; panjang: mistar/meteran/jangka sorong; suhu: termometer."
+  },
+  {
+   "t": "essay",
+   "m": "C",
+   "lv": "C3",
+   "q": "Seorang siswa mengamati sebatang lilin. Ketika dipanaskan, lilin meleleh menjadi cair. Ketika sumbunya dinyalakan, lilin terbakar, menghasilkan api, uap air, dan jelaga.\n\na. Tentukan sifat fisika yang teramati!\nb. Tentukan sifat kimia yang teramati!\nc. Jelaskan perbedaan mendasar sifat fisika dan sifat kimia!",
+   "g": "a. Sifat fisika: mudah meleleh (titik leleh rendah), wujud padat pada suhu kamar.\nb. Sifat kimia: dapat terbakar.\nc. Sifat fisika dapat diamati tanpa mengubah zat menjadi zat lain, sedangkan sifat kimia hanya tampak ketika zat bereaksi dan membentuk zat baru."
+  },
+  {
+   "t": "essay",
+   "m": "C",
+   "lv": "C3",
+   "q": "Ibu memasak di dapur dengan kegiatan berikut:\n(1) mentega dipanaskan hingga mencair\n(2) telur digoreng hingga matang\n(3) bawang merah diiris\n(4) nasi yang disimpan berhari-hari menjadi basi\n\nKelompokkan peristiwa tersebut ke dalam perubahan fisika dan perubahan kimia, lalu jelaskan alasannya berdasarkan ada atau tidaknya zat baru!",
+   "g": "Perubahan fisika: (1) mentega mencair dan (3) bawang diiris, hanya berubah wujud/bentuk tanpa zat baru.\nPerubahan kimia: (2) telur digoreng (protein berubah, tidak dapat kembali) dan (4) nasi basi (terbentuk zat baru, berbau dan berubah rasa)."
+  }
+ ]
+}

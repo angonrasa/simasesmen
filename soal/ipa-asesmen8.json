@@ -1,0 +1,747 @@
+{
+ "id": "ipa8",
+ "nama": "Ilmu Pengetahuan Alam 8",
+ "mapel": "IPA",
+ "ikon": "🧬",
+ "kelas": 8,
+ "waktu": 90,
+ "materi": {
+  "A": "Tata Surya dan Perubahan Iklim",
+  "B": "Sistem Organisasi Kehidupan dan Sistem Organ",
+  "C": "Zat Aditif dan Zat Adiktif"
+ },
+ "q": [
+  {
+   "t": "pg",
+   "m": "A",
+   "lv": "C1",
+   "q": "Perhatikan informasi berikut!\n\nGalileo Galilei mengamati dengan teleskop bahwa planet Venus menampakkan fase seperti Bulan dan Jupiter memiliki bulan-bulan yang mengorbitnya.\n\nFakta yang mendukung teori heliosentris dari pengamatan tersebut adalah ....",
+   "o": [
+    "tidak semua benda langit mengorbit Bumi, sebab Venus mengorbit Matahari dan bulan-bulan Jupiter mengorbit Jupiter",
+    "Bumi tidak bergerak dan menjadi pusat peredaran semua benda langit",
+    "Matahari mengelilingi Bumi setiap hari sehingga fase Venus berubah",
+    "semua planet bergerak mengelilingi Bumi dengan lintasan lingkaran"
+   ],
+   "a": 0,
+   "e": "Teori heliosentris menyatakan Matahari sebagai pusat tata surya. Fase Venus dan bulan-bulan Jupiter menunjukkan bahwa tidak semua benda langit mengorbit Bumi."
+  },
+  {
+   "t": "pg",
+   "m": "A",
+   "lv": "C1",
+   "q": "Pernyataan yang menjelaskan cara kerja sistem tata surya dengan tepat adalah ....",
+   "o": [
+    "Matahari menjadi pusat tata surya, sedangkan planet dan benda langit lain bergerak mengelilinginya pada lintasan tertentu karena gaya gravitasi Matahari",
+    "Planet-planet diam di tempatnya, sedangkan Matahari yang bergerak mengelilingi masing-masing planet",
+    "Semua planet mengelilingi Bumi karena gaya tarik magnet Bumi yang paling kuat",
+    "Planet bergerak bebas ke segala arah tanpa lintasan yang tetap"
+   ],
+   "a": 0,
+   "e": "Dalam tata surya, Matahari adalah pusatnya. Gaya gravitasi Matahari menahan planet dan benda langit lain agar tetap bergerak pada orbitnya."
+  },
+  {
+   "t": "pg",
+   "m": "A",
+   "lv": "C1",
+   "q": "Perhatikan pernyataan berikut!\n\n(1) Tersusun dari es, debu, dan gas yang membeku.\n(2) Lintasannya berbentuk elips yang sangat lonjong.\n(3) Jika mendekati Matahari, tampak memiliki ekor yang selalu menjauhi Matahari.\n\nBenda langit yang dimaksud adalah ....",
+   "o": [
+    "meteor",
+    "komet",
+    "asteroid",
+    "satelit alami"
+   ],
+   "a": 1,
+   "e": "Komet tersusun dari es, debu, dan gas beku. Saat mendekati Matahari, es menguap dan membentuk ekor yang menjauhi Matahari."
+  },
+  {
+   "t": "pg",
+   "m": "A",
+   "lv": "C1",
+   "q": "Perhatikan gambar susunan planet dalam tata surya berikut!{{fig}}Kelompok planet inferior ditunjukkan oleh ....",
+   "o": [
+    "Bumi dan Mars",
+    "Mars dan Jupiter",
+    "Merkurius dan Venus",
+    "Jupiter dan Saturnus"
+   ],
+   "a": 2,
+   "e": "Planet inferior adalah planet yang orbitnya berada di dalam orbit Bumi, yaitu Merkurius dan Venus. Planet superior berada di luar orbit Bumi.",
+   "svg": "<svg viewBox='0 0 400 135' role='img' style='width:100%;max-width:420px;background:#f6f9fc;border-radius:10px;margin-bottom:12px'><circle cx='30' cy='70' r='24' fill='#f7b731'/><text x='30' y='108' font-size='9' text-anchor='middle' fill='#334'>Matahari</text><circle cx='85' cy='70' r='4' fill='#9e9e9e'/><text x='85' y='108' font-size='9' text-anchor='middle' fill='#334'>Merkurius</text><circle cx='125' cy='70' r='7' fill='#e0b36a'/><text x='125' y='122' font-size='9' text-anchor='middle' fill='#334'>Venus</text><circle cx='172' cy='70' r='8' fill='#3b82c4'/><text x='172' y='108' font-size='9' text-anchor='middle' fill='#334'>Bumi</text><circle cx='218' cy='70' r='6' fill='#d9534f'/><text x='218' y='122' font-size='9' text-anchor='middle' fill='#334'>Mars</text><circle cx='278' cy='70' r='17' fill='#d8a46b'/><text x='278' y='108' font-size='9' text-anchor='middle' fill='#334'>Jupiter</text><circle cx='348' cy='70' r='13' fill='#d9c28a'/><ellipse cx='348' cy='70' rx='22' ry='5' fill='none' stroke='#b89a5a' stroke-width='2'/><text x='348' y='122' font-size='9' text-anchor='middle' fill='#334'>Saturnus</text></svg>"
+  },
+  {
+   "t": "pg",
+   "m": "A",
+   "lv": "C3",
+   "q": "Perhatikan peristiwa berikut!\n\n(1) Kapal yang berlayar menjauhi pantai tampak menghilang mulai dari badan kapal, lalu tiang layarnya.\n(2) Bayangan Bumi pada Bulan saat gerhana bulan selalu berbentuk lengkung.\n(3) Terdapat perbedaan waktu antara daerah di bagian timur dan barat Bumi.\n(4) Bulan tampak berubah bentuk dari hari ke hari.\n\nPeristiwa yang menandakan bahwa Bumi berbentuk bulat ditunjukkan oleh nomor ....",
+   "o": [
+    "1, 3, dan 4",
+    "1, 2, dan 3",
+    "2, 3, dan 4",
+    "1, 2, dan 4"
+   ],
+   "a": 1,
+   "e": "Kapal menghilang dari badan ke tiang, bayangan Bumi selalu lengkung, dan perbedaan waktu antardaerah menunjukkan Bumi bulat. Perubahan bentuk Bulan (fase Bulan) tidak berkaitan dengan bentuk Bumi."
+  },
+  {
+   "t": "pg",
+   "m": "A",
+   "lv": "C2",
+   "q": "Perhatikan gambar berikut!{{fig}}Jika Bumi berhenti berotasi seperti pada gambar, dampak yang paling mungkin terjadi bagi kelangsungan hidup manusia adalah ....",
+   "o": [
+    "seluruh permukaan Bumi mendapat suhu yang sama sepanjang hari",
+    "siang dan malam tetap bergantian setiap 12 jam",
+    "seluruh Bumi mengalami malam sehingga tumbuhan tumbuh lebih subur",
+    "sisi yang terang menjadi sangat panas dan sisi yang gelap sangat dingin sehingga sulit dihuni"
+   ],
+   "a": 3,
+   "e": "Rotasi membuat seluruh permukaan Bumi bergantian menerima cahaya Matahari. Tanpa rotasi, sisi terang terus dipanaskan dan sisi gelap terus mendingin, sehingga kehidupan sulit berlangsung.",
+   "svg": "<svg viewBox='0 0 300 155' role='img' style='width:100%;max-width:420px;background:#f6f9fc;border-radius:10px;margin-bottom:12px'><circle cx='25' cy='75' r='20' fill='#f7b731'/><path d='M50 55H135M50 75H135M50 95H135' stroke='#f7b731' stroke-width='2'/><circle cx='190' cy='75' r='50' fill='#2c3e6b'/><path d='M190 25A50 50 0 0 0 190 125Z' fill='#7fc4f0'/><text x='160' y='79' font-size='11' text-anchor='middle' fill='#123'>Terang</text><text x='220' y='79' font-size='11' text-anchor='middle' fill='#fff'>Gelap</text><text x='150' y='146' font-size='10' text-anchor='middle' fill='#334'>Bumi tidak berotasi: satu sisi selalu menghadap Matahari</text></svg>"
+  },
+  {
+   "t": "pg",
+   "m": "A",
+   "lv": "C1",
+   "q": "Perhatikan informasi berikut!\n\nSetiap hari Matahari tampak terbit di timur, bergerak naik ke langit, lalu terbenam di barat.\n\nPerubahan posisi Matahari di langit tersebut disebabkan oleh ....",
+   "o": [
+    "revolusi Bumi mengelilingi Matahari",
+    "Matahari yang berputar mengelilingi Bumi",
+    "rotasi Bumi dari arah barat ke timur",
+    "revolusi Bulan mengelilingi Bumi"
+   ],
+   "a": 2,
+   "e": "Rotasi Bumi dari barat ke timur menimbulkan gerak semu harian Matahari: tampak terbit di timur dan terbenam di barat."
+  },
+  {
+   "t": "pg",
+   "m": "A",
+   "lv": "C1",
+   "q": "Perhatikan akibat gerak Bumi berikut!\n\n(1) pergantian siang dan malam\n(2) pergantian musim\n(3) perbedaan waktu di berbagai daerah\n(4) perubahan rasi bintang yang tampak sepanjang tahun\n\nPengelompokan akibat rotasi dan revolusi Bumi yang tepat adalah ....",
+   "o": [
+    "rotasi: (1) dan (3); revolusi: (2) dan (4)",
+    "rotasi: (1) dan (2); revolusi: (3) dan (4)",
+    "rotasi: (2) dan (4); revolusi: (1) dan (3)",
+    "rotasi: (1) dan (4); revolusi: (2) dan (3)"
+   ],
+   "a": 0,
+   "e": "Rotasi menyebabkan pergantian siang-malam dan perbedaan waktu. Revolusi menyebabkan pergantian musim dan perubahan rasi bintang yang tampak."
+  },
+  {
+   "t": "pg",
+   "m": "A",
+   "lv": "C2",
+   "q": "Perhatikan gambar gerhana berikut!{{fig}}Posisi Matahari, Bumi, dan Bulan ketika terjadi gerhana bulan sebagian adalah ....",
+   "o": [
+    "Matahari – Bulan – Bumi, dengan Bulan menutupi sebagian Matahari",
+    "Matahari – Bumi – Bulan, dengan sebagian Bulan memasuki umbra Bumi",
+    "Matahari – Bumi – Bulan, dengan seluruh Bulan berada di dalam umbra Bumi",
+    "Bumi – Matahari – Bulan, dengan Bulan berada di balik Matahari"
+   ],
+   "a": 1,
+   "e": "Gerhana bulan terjadi ketika Bumi berada di antara Matahari dan Bulan. Pada gerhana bulan sebagian, hanya sebagian Bulan yang masuk ke umbra Bumi.",
+   "svg": "<svg viewBox='0 0 360 125' role='img' style='width:100%;max-width:420px;background:#f6f9fc;border-radius:10px;margin-bottom:12px'><circle cx='40' cy='70' r='26' fill='#f7b731'/><text x='40' y='112' font-size='10' text-anchor='middle' fill='#334'>Matahari</text><path d='M66 70H154' stroke='#f7b731' stroke-width='1.5' stroke-dasharray='4 3'/><circle cx='170' cy='70' r='16' fill='#3b82c4'/><text x='170' y='104' font-size='10' text-anchor='middle' fill='#334'>Bumi</text><circle cx='300' cy='57' r='13' fill='#d9d9d9' stroke='#999'/><path d='M170 54L330 63L330 77L170 86Z' fill='#444' opacity='.4'/><text x='300' y='34' font-size='10' text-anchor='middle' fill='#334'>Bulan</text><text x='250' y='104' font-size='9' text-anchor='middle' fill='#555'>bayangan inti (umbra) Bumi</text></svg>"
+  },
+  {
+   "t": "pg",
+   "m": "A",
+   "lv": "C1",
+   "q": "Perhatikan informasi berikut!\n\nPada bulan Juni, belahan Bumi utara condong ke arah Matahari.\n\nMusim yang dialami penduduk di belahan Bumi selatan pada saat itu adalah ....",
+   "o": [
+    "musim panas",
+    "musim semi",
+    "musim gugur",
+    "musim dingin"
+   ],
+   "a": 3,
+   "e": "Saat belahan utara condong ke Matahari (musim panas), belahan selatan menjauhi Matahari sehingga mengalami musim dingin."
+  },
+  {
+   "t": "pg",
+   "m": "A",
+   "lv": "C3",
+   "q": "Perhatikan informasi berikut!\n\nPada 22 Desember, Matahari tampak tepat di atas garis balik selatan (23,5° LS).\n\nPernyataan yang tepat tentang hubungan posisi Bumi terhadap Matahari dan perubahan musim pada saat itu adalah ....",
+   "o": [
+    "belahan Bumi selatan condong ke Matahari sehingga menerima sinar lebih tegak dan mengalami musim panas, sedangkan belahan utara mengalami musim dingin",
+    "Bumi berada paling dekat dengan Matahari sehingga seluruh Bumi mengalami musim panas",
+    "belahan Bumi utara condong ke Matahari sehingga mengalami musim panas, sedangkan belahan selatan mengalami musim dingin",
+    "sumbu Bumi tegak lurus bidang orbit sehingga semua daerah mengalami musim yang sama"
+   ],
+   "a": 0,
+   "e": "Pada Desember belahan selatan condong ke Matahari: sinar datang lebih tegak dan siang lebih panjang sehingga musim panas. Belahan utara menjauhi Matahari sehingga musim dingin."
+  },
+  {
+   "t": "pg",
+   "m": "A",
+   "lv": "C3",
+   "q": "Perhatikan fenomena berikut!\n\nPada bulan Juni, penduduk Eropa menikmati musim panas dengan siang yang panjang, sedangkan penduduk Australia mengalami musim dingin dengan siang yang pendek.\n\nPenyebab perbedaan energi Matahari yang diterima kedua belahan Bumi tersebut adalah ....",
+   "o": [
+    "jarak Bumi ke Matahari berbeda jauh untuk belahan utara dan belahan selatan",
+    "sumbu Bumi miring 23,5° sehingga sudut datang sinar Matahari dan lama penyinaran berbeda di tiap belahan",
+    "Matahari hanya memancarkan cahayanya ke satu belahan Bumi pada bulan tertentu",
+    "Bulan menghalangi sebagian sinar Matahari yang menuju belahan selatan"
+   ],
+   "a": 1,
+   "e": "Kemiringan sumbu Bumi membuat sudut datang sinar dan lama penyinaran berbeda di kedua belahan, sehingga energi yang diterima juga berbeda."
+  },
+  {
+   "t": "pg",
+   "m": "A",
+   "lv": "C2",
+   "q": "Perhatikan data lama siang di sebuah kota di belahan Bumi utara berikut (data ilustrasi)!{{fig}}Penjelasan yang tepat berdasarkan data tersebut adalah ....",
+   "o": [
+    "pada Juni rotasi Bumi menjadi lebih lambat sehingga siang lebih lama",
+    "pada Desember Bumi berhenti berotasi sehingga siang menjadi lebih pendek",
+    "lama siang tidak berubah sepanjang tahun karena Bumi hanya berotasi",
+    "pada Juni belahan utara condong ke Matahari akibat revolusi Bumi dengan sumbu miring sehingga siang lebih lama, dan sebaliknya pada Desember"
+   ],
+   "a": 3,
+   "e": "Selama Bumi berevolusi, kemiringan sumbunya membuat belahan utara bergantian condong dan menjauhi Matahari, sehingga lama siang berubah sepanjang tahun.",
+   "tbl": [
+    [
+     "Bulan",
+     "Lama siang"
+    ],
+    [
+     "Maret",
+     "12 jam"
+    ],
+    [
+     "Juni",
+     "15 jam"
+    ],
+    [
+     "September",
+     "12 jam"
+    ],
+    [
+     "Desember",
+     "9 jam"
+    ]
+   ]
+  },
+  {
+   "t": "pg",
+   "m": "B",
+   "lv": "C1",
+   "q": "Perhatikan pernyataan tentang teori sel berikut!\n\nPernyataan yang tidak sesuai dengan teori sel adalah ....",
+   "o": [
+    "semua makhluk hidup tersusun atas satu atau lebih sel",
+    "sel dapat terbentuk secara spontan dari benda mati",
+    "sel merupakan unit struktural dan fungsional terkecil makhluk hidup",
+    "sel baru berasal dari pembelahan sel yang sudah ada"
+   ],
+   "a": 1,
+   "e": "Menurut teori sel, sel baru berasal dari sel yang sudah ada, bukan terbentuk spontan dari benda mati."
+  },
+  {
+   "t": "pg",
+   "m": "B",
+   "lv": "C2",
+   "q": "Perhatikan gambar irisan melintang sel tumbuhan berikut!{{fig}}Nama organel yang ditunjuk oleh nomor 1, 2, 3, dan 4 secara berurutan adalah ....",
+   "o": [
+    "dinding sel, kloroplas, vakuola, inti sel",
+    "membran sel, mitokondria, vakuola, inti sel",
+    "dinding sel, vakuola, kloroplas, inti sel",
+    "dinding sel, kloroplas, sitoplasma, nukleolus"
+   ],
+   "a": 0,
+   "e": "1 = dinding sel (lapisan terluar yang kaku), 2 = kloroplas (tempat fotosintesis), 3 = vakuola (rongga besar berisi cairan), 4 = inti sel (pusat pengatur sel).",
+   "svg": "<svg viewBox='0 0 330 175' role='img' style='width:100%;max-width:420px;background:#f6f9fc;border-radius:10px;margin-bottom:12px'><rect x='40' y='20' width='220' height='140' rx='14' fill='#cfe8c4' stroke='#4a7c3a' stroke-width='6'/><rect x='46' y='26' width='208' height='128' rx='10' fill='none' stroke='#7a9' stroke-width='1.5'/><ellipse cx='150' cy='95' rx='68' ry='38' fill='#cfe9f7' stroke='#6aa5c9'/><circle cx='76' cy='55' r='15' fill='#b79ae6' stroke='#7e5fb8'/><circle cx='76' cy='55' r='5' fill='#7e5fb8'/><ellipse cx='232' cy='48' rx='13' ry='7' fill='#3a9d4a'/><ellipse cx='228' cy='138' rx='13' ry='7' fill='#3a9d4a'/><ellipse cx='72' cy='134' rx='13' ry='7' fill='#3a9d4a'/><path d='M264 95L296 95' stroke='#334' stroke-width='1.2'/><circle cx='306' cy='95' r='9' fill='#fff' stroke='#334'/><text x='306' y='99' font-size='12' text-anchor='middle' fill='#334'>1</text><path d='M245 48L296 42' stroke='#334' stroke-width='1.2'/><circle cx='306' cy='42' r='9' fill='#fff' stroke='#334'/><text x='306' y='46' font-size='12' text-anchor='middle' fill='#334'>2</text><path d='M150 25L150 66' stroke='#334' stroke-width='1.2'/><circle cx='150' cy='14' r='9' fill='#fff' stroke='#334'/><text x='150' y='18' font-size='12' text-anchor='middle' fill='#334'>3</text><path d='M62 55L28 55' stroke='#334' stroke-width='1.2'/><circle cx='18' cy='55' r='9' fill='#fff' stroke='#334'/><text x='18' y='59' font-size='12' text-anchor='middle' fill='#334'>4</text></svg>"
+  },
+  {
+   "t": "pg",
+   "m": "B",
+   "lv": "C2",
+   "q": "Perhatikan pernyataan berikut!\n\nPernyataan yang tepat mengenai perbedaan struktur sel tumbuhan dan sel hewan adalah ....",
+   "o": [
+    "sel hewan memiliki dinding sel dan kloroplas, sedangkan sel tumbuhan tidak",
+    "sel tumbuhan tidak memiliki inti sel, sedangkan sel hewan memiliki inti sel",
+    "sel tumbuhan memiliki dinding sel, kloroplas, dan vakuola besar, sedangkan sel hewan tidak memiliki dinding sel dan kloroplas",
+    "sel tumbuhan dan sel hewan memiliki organel yang sama persis, termasuk kloroplas"
+   ],
+   "a": 2,
+   "e": "Dinding sel, kloroplas, dan vakuola besar adalah ciri khas sel tumbuhan. Sel hewan tidak memilikinya (vakuolanya kecil atau tidak ada)."
+  },
+  {
+   "t": "pg",
+   "m": "B",
+   "lv": "C2",
+   "q": "Perhatikan tingkat organisasi kehidupan pada sistem gerak manusia!\n\nUrutan tingkat organisasi dari yang paling sederhana sampai yang paling kompleks yang tepat adalah ....",
+   "o": [
+    "jaringan otot → sel otot → organ otot biseps → sistem gerak → manusia",
+    "sel otot → organ otot biseps → jaringan otot → sistem gerak → manusia",
+    "sel otot → jaringan otot → sistem gerak → organ otot biseps → manusia",
+    "sel otot → jaringan otot → organ otot biseps → sistem gerak → manusia"
+   ],
+   "a": 3,
+   "e": "Urutannya: sel → jaringan → organ → sistem organ → organisme. Pada sistem gerak: sel otot → jaringan otot → otot biseps → sistem gerak → manusia."
+  },
+  {
+   "t": "pg",
+   "m": "B",
+   "lv": "C2",
+   "q": "Perhatikan tabel tingkat organisasi kehidupan berikut!{{fig}}Pasangan tingkat organisasi kehidupan dan contohnya yang tepat ditunjukkan oleh nomor ....",
+   "o": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "a": 2,
+   "e": "Jantung adalah organ. Lambung adalah organ (bukan sel), sistem pencernaan adalah sistem organ (bukan jaringan), dan sel darah merah adalah sel (bukan sistem organ).",
+   "tbl": [
+    [
+     "No",
+     "Tingkat organisasi",
+     "Contoh"
+    ],
+    [
+     "1",
+     "Sel",
+     "Lambung"
+    ],
+    [
+     "2",
+     "Jaringan",
+     "Sistem pencernaan"
+    ],
+    [
+     "3",
+     "Organ",
+     "Jantung"
+    ],
+    [
+     "4",
+     "Sistem organ",
+     "Sel darah merah"
+    ]
+   ]
+  },
+  {
+   "t": "pg",
+   "m": "B",
+   "lv": "C2",
+   "q": "Perhatikan gambar organ sistem pencernaan manusia berikut!{{fig}}Organ yang berfungsi menyerap sebagian besar nutrisi makanan ditunjukkan oleh nomor ....",
+   "o": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "a": 2,
+   "e": "Penyerapan sebagian besar nutrisi terjadi di usus halus karena memiliki vili (jonjot) yang memperluas permukaan penyerapan.",
+   "svg": "<svg viewBox='0 0 300 205' role='img' style='width:100%;max-width:420px;background:#f6f9fc;border-radius:10px;margin-bottom:12px'><path d='M155 8V68' stroke='#e57a8a' stroke-width='10' stroke-linecap='round'/><ellipse cx='165' cy='86' rx='26' ry='18' fill='#f4a7a0' stroke='#c9605f'/><path d='M165 104V125' stroke='#e8a23a' stroke-width='8'/><rect x='98' y='108' width='104' height='84' rx='8' fill='none' stroke='#8d6e63' stroke-width='10'/><path d='M120 125H180Q190 125 190 135.5Q190 146 180 146H120Q110 146 110 156.5Q110 167 120 167H180' fill='none' stroke='#e8a23a' stroke-width='8' stroke-linecap='round'/><path d='M160 35L206 35' stroke='#334' stroke-width='1.2'/><circle cx='215' cy='35' r='9' fill='#fff' stroke='#334'/><text x='215' y='39' font-size='12' text-anchor='middle' fill='#334'>1</text><path d='M192 85L226 85' stroke='#334' stroke-width='1.2'/><circle cx='235' cy='85' r='9' fill='#fff' stroke='#334'/><text x='235' y='89' font-size='12' text-anchor='middle' fill='#334'>2</text><path d='M190 146L246 146' stroke='#334' stroke-width='1.2'/><circle cx='256' cy='146' r='9' fill='#fff' stroke='#334'/><text x='256' y='150' font-size='12' text-anchor='middle' fill='#334'>3</text><path d='M93 150L59 150' stroke='#334' stroke-width='1.2'/><circle cx='50' cy='150' r='9' fill='#fff' stroke='#334'/><text x='50' y='154' font-size='12' text-anchor='middle' fill='#334'>4</text></svg>"
+  },
+  {
+   "t": "pg",
+   "m": "B",
+   "lv": "C2",
+   "q": "Perhatikan gambar organ pernapasan manusia berikut!{{fig}}Fungsi bagian yang ditunjuk huruf X adalah ....",
+   "o": [
+    "tempat terjadinya pertukaran oksigen dan karbon dioksida antara udara dan darah",
+    "menyalurkan udara dari laring ke bronkus; dindingnya ditopang cincin tulang rawan agar tidak menutup",
+    "menghasilkan getaran pita suara sehingga manusia dapat berbicara",
+    "mengatur gerakan naik-turun rongga dada saat bernapas"
+   ],
+   "a": 1,
+   "e": "Bagian X adalah trakea (batang tenggorok) yang bercincin tulang rawan. Pertukaran gas terjadi di alveolus, bukan di trakea.",
+   "svg": "<svg viewBox='0 0 300 195' role='img' style='width:100%;max-width:420px;background:#f6f9fc;border-radius:10px;margin-bottom:12px'><rect x='143' y='12' width='14' height='62' rx='5' fill='#e9b6a8' stroke='#b5776a'/><path d='M143 24H157M143 36H157M143 48H157M143 60H157' stroke='#b5776a'/><path d='M150 74L108 104M150 74L192 104' stroke='#b5776a' stroke-width='8' stroke-linecap='round'/><ellipse cx='100' cy='135' rx='45' ry='52' fill='#f5b7b1' stroke='#c9605f'/><ellipse cx='200' cy='135' rx='45' ry='52' fill='#f5b7b1' stroke='#c9605f'/><path d='M108 104L88 140M108 104L120 150M192 104L212 140M192 104L180 150' stroke='#b5776a' stroke-width='4'/><text x='215' y='34' font-size='16' font-weight='bold' fill='#334'>X</text><path d='M210 30L160 36' stroke='#334' stroke-width='1.2'/></svg>"
+  },
+  {
+   "t": "pg",
+   "m": "B",
+   "lv": "C2",
+   "q": "Perhatikan uraian berikut!\n\nSaat tubuh kekurangan air, otak memicu pelepasan hormon ADH sehingga ginjal menyerap lebih banyak air dan urine menjadi pekat. Saat tubuh kelebihan air, urine yang keluar menjadi lebih encer dan banyak.\n\nBagian otak yang mengatur keseimbangan air tubuh tersebut adalah ....",
+   "o": [
+    "otak kecil",
+    "otak besar",
+    "sumsum lanjutan",
+    "hipotalamus"
+   ],
+   "a": 3,
+   "e": "Hipotalamus memantau kadar air dalam darah dan mengendalikan pelepasan ADH untuk menjaga keseimbangan air (homeostasis)."
+  },
+  {
+   "t": "pg",
+   "m": "B",
+   "lv": "C2",
+   "q": "Perhatikan pernyataan berikut!\n\n(1) Dinding tebal dan elastis.\n(2) Darah mengalir dengan tekanan tinggi dan terasa berdenyut.\n(3) Membawa darah keluar dari jantung.\n\nPembuluh darah yang sesuai dengan ciri-ciri tersebut adalah ....",
+   "o": [
+    "vena",
+    "kapiler",
+    "arteri",
+    "pembuluh limfa"
+   ],
+   "a": 2,
+   "e": "Arteri berdinding tebal dan elastis, membawa darah dari jantung dengan tekanan tinggi sehingga terasa berdenyut sebagai nadi."
+  },
+  {
+   "t": "pg",
+   "m": "B",
+   "lv": "C2",
+   "q": "Perhatikan gambar organ reproduksi perempuan berikut!{{fig}}Organ yang berfungsi menghasilkan sel telur ditunjukkan oleh nomor ....",
+   "o": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "a": 3,
+   "e": "Sel telur (ovum) dihasilkan oleh ovarium (indung telur). Tuba falopi menyalurkan sel telur, uterus tempat janin berkembang, dan vagina adalah saluran lahir.",
+   "svg": "<svg viewBox='0 0 300 185' role='img' style='width:100%;max-width:420px;background:#f6f9fc;border-radius:10px;margin-bottom:12px'><path d='M128 76C100 58 80 66 62 62M172 76C200 58 220 66 238 62' fill='none' stroke='#e58fa0' stroke-width='7' stroke-linecap='round'/><ellipse cx='52' cy='70' rx='14' ry='10' fill='#e8a23a' stroke='#b47b1c'/><ellipse cx='248' cy='70' rx='14' ry='10' fill='#e8a23a' stroke='#b47b1c'/><path d='M125 72H175L186 122H114Z' fill='#f2a7b5' stroke='#c9605f' stroke-linejoin='round'/><rect x='140' y='122' width='20' height='52' rx='5' fill='#f6c2cb' stroke='#c9605f'/><path d='M95 66L95 40' stroke='#334' stroke-width='1.2'/><circle cx='95' cy='31' r='9' fill='#fff' stroke='#334'/><text x='95' y='35' font-size='12' text-anchor='middle' fill='#334'>1</text><path d='M52 80L52 112' stroke='#334' stroke-width='1.2'/><circle cx='52' cy='122' r='9' fill='#fff' stroke='#334'/><text x='52' y='126' font-size='12' text-anchor='middle' fill='#334'>4</text><path d='M170 100L214 108' stroke='#334' stroke-width='1.2'/><circle cx='224' cy='108' r='9' fill='#fff' stroke='#334'/><text x='224' y='112' font-size='12' text-anchor='middle' fill='#334'>2</text><path d='M160 150L206 150' stroke='#334' stroke-width='1.2'/><circle cx='216' cy='150' r='9' fill='#fff' stroke='#334'/><text x='216' y='154' font-size='12' text-anchor='middle' fill='#334'>3</text></svg>"
+  },
+  {
+   "t": "pg",
+   "m": "B",
+   "lv": "C2",
+   "q": "Perhatikan pernyataan berikut!\n\nPernyataan yang tepat sebagai upaya pencegahan penyakit menular pada sistem pernapasan adalah ....",
+   "o": [
+    "berbagi alat makan dengan penderita agar tubuh menjadi kebal",
+    "merokok secara teratur untuk melatih kekuatan paru-paru",
+    "tidur di kamar tanpa ventilasi agar udara tetap hangat",
+    "memakai masker saat sakit, menutup mulut ketika batuk atau bersin, dan mencuci tangan secara rutin"
+   ],
+   "a": 3,
+   "e": "Penyakit pernapasan menular menyebar lewat percikan ludah dan udara. Masker, etika batuk, dan cuci tangan memutus penularannya."
+  },
+  {
+   "t": "pg",
+   "m": "B",
+   "lv": "C1",
+   "q": "Bacalah studi kasus berikut!\n\nDito suka jajan sembarangan tanpa mencuci tangan dan sering terlambat makan. Dua hari kemudian ia sakit perut dan diare.\n\nUpaya yang tepat agar Dito terhindar dari gangguan pencernaan tersebut adalah ....",
+   "o": [
+    "mengurangi minum air agar tidak sering buang air besar",
+    "mencuci tangan dengan sabun sebelum makan dan memilih makanan yang bersih",
+    "makan makanan yang sangat pedas supaya kuman mati",
+    "tetap jajan sembarangan tetapi minum obat setiap hari"
+   ],
+   "a": 1,
+   "e": "Diare sering disebabkan makanan atau tangan yang terkontaminasi kuman. Mencuci tangan dan memilih makanan bersih adalah pencegahan yang tepat."
+  },
+  {
+   "t": "pg",
+   "m": "B",
+   "lv": "C2",
+   "q": "Perhatikan pernyataan berikut!\n\nGinjal, kulit, paru-paru, dan hati adalah organ ekskresi yang harus dijaga kesehatannya.\n\nUpaya yang tepat untuk menjaga kesehatan organ ekskresi (ginjal) adalah ....",
+   "o": [
+    "minum air putih yang cukup dan tidak menahan buang air kecil",
+    "mengurangi minum air agar ginjal tidak bekerja berat",
+    "banyak mengonsumsi minuman beralkohol agar ginjal bersih",
+    "menahan buang air kecil selama mungkin agar urine lebih pekat"
+   ],
+   "a": 0,
+   "e": "Air putih yang cukup membantu ginjal membuang zat sisa. Menahan buang air kecil dapat memicu infeksi dan batu ginjal."
+  },
+  {
+   "t": "pg",
+   "m": "B",
+   "lv": "C2",
+   "q": "Perhatikan tabel penyakit dan upaya pencegahannya berikut!{{fig}}Pasangan penyakit dan upaya pencegahan yang tepat ditunjukkan oleh nomor ....",
+   "o": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "a": 2,
+   "e": "Sembelit dicegah dengan makanan berserat dan cukup air. Diare dicegah dengan menjaga kebersihan makanan, batu ginjal dengan cukup minum, dan bronkitis dengan menghindari rokok.",
+   "tbl": [
+    [
+     "No",
+     "Penyakit",
+     "Upaya pencegahan"
+    ],
+    [
+     "1",
+     "Diare",
+     "Jajan sembarangan agar tubuh menjadi kebal"
+    ],
+    [
+     "2",
+     "Batu ginjal",
+     "Mengurangi minum air putih"
+    ],
+    [
+     "3",
+     "Sembelit",
+     "Memperbanyak makan sayur, buah, dan minum air putih"
+    ],
+    [
+     "4",
+     "Bronkitis",
+     "Merokok secara teratur"
+    ]
+   ]
+  },
+  {
+   "t": "pg",
+   "m": "C",
+   "lv": "C2",
+   "q": "Perhatikan pernyataan berikut!\n\nBahan aditif alami berasal dari tumbuhan atau hewan, sedangkan aditif sintetis dibuat melalui proses kimia.\n\nKelompok bahan yang seluruhnya merupakan aditif alami adalah ....",
+   "o": [
+    "tartrazin sebagai pewarna, sakarin sebagai pemanis, dan natrium benzoat sebagai pengawet",
+    "daun suji sebagai pewarna hijau, natrium benzoat sebagai pengawet, dan garam sebagai pengawet",
+    "kunyit sebagai pewarna kuning, sakarin sebagai pemanis, dan gula sebagai pemanis",
+    "kunyit sebagai pewarna kuning, daun suji sebagai pewarna hijau, dan garam sebagai pengawet"
+   ],
+   "a": 3,
+   "e": "Kunyit, daun suji, dan garam berasal dari alam. Tartrazin, sakarin, dan natrium benzoat adalah aditif sintetis."
+  },
+  {
+   "t": "pg",
+   "m": "C",
+   "lv": "C2",
+   "q": "Perhatikan pasangan bahan aditif sintetis dan fungsinya berikut!\n\nPasangan yang tepat adalah ....",
+   "o": [
+    "natrium benzoat – pengawet",
+    "tartrazin – pemanis",
+    "sakarin – pewarna",
+    "monosodium glutamat (MSG) – pengawet"
+   ],
+   "a": 0,
+   "e": "Natrium benzoat berfungsi sebagai pengawet. Tartrazin adalah pewarna, sakarin pemanis buatan, dan MSG penguat rasa."
+  },
+  {
+   "t": "pg",
+   "m": "C",
+   "lv": "C2",
+   "q": "Perhatikan pernyataan berikut!\n\nZat adiktif yang mempercepat kerja sistem saraf pusat sehingga pemakainya merasa sangat waspada, jantung berdebar, dan sulit tidur termasuk golongan ....",
+   "o": [
+    "depresan",
+    "stimulan",
+    "halusinogen",
+    "aditif sintetis"
+   ],
+   "a": 1,
+   "e": "Stimulan (misalnya kafein dan nikotin) mempercepat kerja sistem saraf pusat sehingga pemakai menjadi waspada dan sulit tidur."
+  },
+  {
+   "t": "pg",
+   "m": "C",
+   "lv": "C2",
+   "q": "Perhatikan ciri-ciri pemakai suatu zat adiktif berikut!\n\n(1) Bicara tidak jelas (pelo).\n(2) Gerakan menjadi lambat.\n(3) Mengantuk dan refleks menurun.\n\nZat adiktif yang menimbulkan ciri-ciri tersebut termasuk golongan ....",
+   "o": [
+    "stimulan",
+    "halusinogen",
+    "depresan",
+    "aditif alami"
+   ],
+   "a": 2,
+   "e": "Depresan (misalnya alkohol dan heroin) memperlambat kerja sistem saraf pusat sehingga pemakai mengantuk, geraknya lambat, dan refleksnya menurun."
+  },
+  {
+   "t": "pg",
+   "m": "C",
+   "lv": "C3",
+   "q": "Seseorang yang mengonsumsi zat adiktif tertentu mengaku melihat warna-warni yang berputar dan mendengar suara padahal tidak ada sumber suara.\n\nAnalisis yang tepat mengenai pengaruh zat tersebut terhadap pancaindra adalah ....",
+   "o": [
+    "zat tersebut tergolong stimulan karena merusak organ mata dan telinga secara langsung",
+    "zat tersebut tergolong halusinogen karena mengganggu cara otak menafsirkan rangsangan sehingga persepsi menjadi menyimpang",
+    "zat tersebut tergolong depresan karena membuat mata dan telinga berhenti berfungsi",
+    "zat tersebut tergolong aditif alami yang justru memperbaiki ketajaman pancaindra"
+   ],
+   "a": 1,
+   "e": "Halusinogen mengubah pemrosesan rangsangan di otak sehingga muncul halusinasi, yaitu mengalami sesuatu yang sebenarnya tidak ada."
+  },
+  {
+   "t": "pg",
+   "m": "C",
+   "lv": "C3",
+   "q": "Seorang remaja rutin mengonsumsi mi instan, minuman bubuk berpewarna, dan makanan ringan berpengawet setiap hari.\n\nPerbandingan dampak kesehatan jangka pendek dan jangka panjang yang tepat adalah ....",
+   "o": [
+    "jangka pendek berupa kerusakan hati dan ginjal; jangka panjang hanya berupa alergi ringan",
+    "jangka pendek tidak ada dampak; jangka panjang tubuh menjadi kebal terhadap aditif",
+    "jangka pendek dan jangka panjang sama-sama meningkatkan daya tahan tubuh",
+    "jangka pendek berupa alergi, pusing, atau mual; jangka panjang berupa risiko kerusakan hati dan ginjal serta gangguan kesehatan kronis"
+   ],
+   "a": 3,
+   "e": "Konsumsi aditif sintetis berlebihan dapat menimbulkan gejala ringan dalam waktu singkat (alergi, pusing, mual) dan penumpukan beban pada organ dalam jangka panjang."
+  },
+  {
+   "t": "pg",
+   "m": "C",
+   "lv": "C3",
+   "q": "Perhatikan dampak konsumsi aditif sintetis berlebihan berikut!\n\n(1) sakit kepala setelah makan banyak penyedap rasa\n(2) gangguan fungsi ginjal setelah bertahun-tahun\n(3) gatal-gatal akibat pewarna sintetis\n(4) meningkatnya risiko penyakit kronis akibat konsumsi bertahun-tahun\n\nDampak jangka pendek dan dampak jangka panjang berturut-turut ditunjukkan oleh nomor ....",
+   "o": [
+    "(1) dan (3); (2) dan (4)",
+    "(2) dan (4); (1) dan (3)",
+    "(1) dan (2); (3) dan (4)",
+    "(1) dan (4); (2) dan (3)"
+   ],
+   "a": 0,
+   "e": "Dampak jangka pendek muncul tidak lama setelah konsumsi (sakit kepala, gatal). Dampak jangka panjang muncul setelah bertahun-tahun (gangguan ginjal, penyakit kronis)."
+  },
+  {
+   "t": "pg",
+   "m": "C",
+   "lv": "C2",
+   "q": "Perhatikan pernyataan berikut!\n\nPenyalahgunaan zat adiktif dalam jangka panjang merusak organ tubuh.\n\nPasangan zat adiktif dan dampak organ yang tepat adalah ....",
+   "o": [
+    "alkohol – hati – kerusakan sel hati (sirosis)",
+    "alkohol – paru-paru – emfisema",
+    "rokok – hati – sirosis",
+    "nikotin – ginjal – batu ginjal"
+   ],
+   "a": 0,
+   "e": "Alkohol dimetabolisme di hati sehingga penggunaan berlebihan dalam jangka panjang merusak sel hati (sirosis). Rokok merusak paru-paru dan pembuluh darah."
+  },
+  {
+   "t": "pg",
+   "m": "C",
+   "lv": "C3",
+   "q": "Bacalah kasus berikut!\n\nSeorang remaja kecanduan zat adiktif. Ia sering bolos sekolah, nilainya menurun, bertengkar dengan keluarga, dan membuang bekas suntikan sembarangan.\n\nDampak sosial dan lingkungan yang tepat dari kasus tersebut adalah ....",
+   "o": [
+    "prestasi meningkat karena lebih fokus, tetapi hubungan keluarga memburuk",
+    "prestasi menurun, hubungan dengan keluarga dan teman memburuk, serta sampah bekas pakai mencemari lingkungan",
+    "hubungan sosial membaik karena banyak teman baru dan lingkungan menjadi lebih bersih",
+    "tidak ada dampak sosial karena zat adiktif hanya berpengaruh pada tubuh pemakainya"
+   ],
+   "a": 1,
+   "e": "Kecanduan membuat remaja sulit belajar dan merusak hubungan sosial. Sampah penyalahgunaan zat, seperti bekas suntikan, juga mencemari lingkungan dan membahayakan orang lain."
+  },
+  {
+   "t": "pg",
+   "m": "C",
+   "lv": "C3",
+   "q": "Perhatikan label komposisi dua produk minuman kemasan berikut!{{fig}}Keputusan gaya hidup sehat yang paling tepat berdasarkan label tersebut adalah ....",
+   "o": [
+    "memilih produk Q karena aditif sintetisnya lebih sedikit dan kandungan sari buahnya lebih tinggi",
+    "memilih produk P karena warnanya lebih menarik dan tahan lebih lama",
+    "memilih produk P karena semakin banyak bahan tambahan berarti semakin bergizi",
+    "menganggap keduanya sama saja karena semua bahan tambahan tidak berpengaruh pada kesehatan"
+   ],
+   "a": 0,
+   "e": "Produk Q memakai pewarna alami, tanpa pengawet, dan sari buahnya lebih banyak. Produk P mengandung banyak aditif sintetis dengan sari buah yang sedikit.",
+   "tbl": [
+    [
+     "Komposisi",
+     "Produk P",
+     "Produk Q"
+    ],
+    [
+     "Sari buah",
+     "5%",
+     "60%"
+    ],
+    [
+     "Pewarna",
+     "Tartrazin (sintetis)",
+     "Sari buah bit (alami)"
+    ],
+    [
+     "Pengawet",
+     "Natrium benzoat",
+     "Tidak ada"
+    ],
+    [
+     "Pemanis",
+     "Sakarin dan siklamat",
+     "Gula secukupnya"
+    ]
+   ]
+  },
+  {
+   "t": "pg",
+   "m": "C",
+   "lv": "C3",
+   "q": "Bacalah kasus berikut!\n\nRafi diajak temannya mencoba rokok elektrik. Temannya berkata, \"Sekali saja, kalau tidak ikut berarti bukan teman.\"\n\nTindakan yang paling tepat dilakukan Rafi adalah ....",
+   "o": [
+    "menerima hanya sekali agar dianggap setia kawan",
+    "mencoba sedikit untuk membuktikan bahwa dirinya tidak akan kecanduan",
+    "menolak dengan tegas disertai alasan kesehatan, menjauh, lalu menceritakannya kepada guru atau orang tua",
+    "diam dan menuruti ajakan agar tidak dikucilkan"
+   ],
+   "a": 2,
+   "e": "Menghadapi tekanan teman sebaya, sikap tegas menolak dan mencari dukungan orang dewasa melindungi diri dari risiko kecanduan."
+  },
+  {
+   "t": "pg",
+   "m": "C",
+   "lv": "C3",
+   "q": "Sebuah sekolah ingin membuat kampanye pencegahan penyalahgunaan zat adiktif dan aditif berbahaya.\n\nLangkah kampanye yang paling efektif adalah ....",
+   "o": [
+    "mengadakan satu kali ceramah dengan memarahi siswa yang ketahuan merokok",
+    "memasang satu poster kecil di gudang sekolah",
+    "melibatkan siswa sebagai duta, memakai poster dan media sosial, serta mengadakan kegiatan interaktif secara rutin",
+    "melarang tanpa penjelasan dan memberi hukuman berat"
+   ],
+   "a": 2,
+   "e": "Kampanye efektif melibatkan teman sebaya, memakai berbagai media, dan dilakukan berulang agar pesan tertanam."
+  },
+  {
+   "t": "pg",
+   "m": "C",
+   "lv": "C3",
+   "q": "Perhatikan pernyataan tentang bahan pengawet makanan!\n\nPerbandingan mekanisme kerja dan dampak kesehatan pengawet alami dan sintetis yang tepat adalah ....",
+   "o": [
+    "pengawet alami menambah jumlah mikroba, sedangkan pengawet sintetis membunuh semua mikroba",
+    "pengawet sintetis selalu aman berapa pun jumlahnya karena dibuat di pabrik, sedangkan pengawet alami selalu berbahaya",
+    "keduanya sama-sama tidak berdampak pada kesehatan walaupun dikonsumsi berlebihan",
+    "garam dan gula mengawetkan dengan menarik air dari sel mikroba, tetapi garam berlebih memicu tekanan darah tinggi; natrium benzoat menghambat pertumbuhan mikroba dan berlebih dapat memicu alergi"
+   ],
+   "a": 3,
+   "e": "Pengawet alami (garam, gula) dan sintetis (natrium benzoat) sama-sama menghambat mikroba dengan cara berbeda, dan keduanya tetap berisiko jika dikonsumsi berlebihan."
+  },
+  {
+   "t": "essay",
+   "m": "A",
+   "lv": "C2",
+   "q": "Perhatikan gambar kedudukan Matahari, Bulan, dan Bumi berikut!{{fig}}a. Tentukan kedudukan Bulan terhadap Matahari dan Bumi pada gambar!\nb. Prediksikan peristiwa yang terjadi di Bumi dan jelaskan alasannya!\nc. Pada fase Bulan apa peristiwa tersebut terjadi?",
+   "g": "a. Bulan berada di antara Matahari dan Bumi, ketiganya hampir segaris lurus.\nb. Terjadi gerhana matahari, karena Bulan menghalangi sinar Matahari sehingga bayangan Bulan jatuh ke permukaan Bumi (gerhana total di daerah yang terkena umbra).\nc. Fase bulan baru (bulan mati).",
+   "svg": "<svg viewBox='0 0 360 120' role='img' style='width:100%;max-width:420px;background:#f6f9fc;border-radius:10px;margin-bottom:12px'><circle cx='40' cy='60' r='28' fill='#f7b731'/><text x='40' y='108' font-size='10' text-anchor='middle' fill='#334'>Matahari</text><path d='M170 52L292 59L292 61L170 68Z' fill='#444' opacity='.45'/><circle cx='170' cy='60' r='8' fill='#9e9e9e'/><text x='170' y='88' font-size='10' text-anchor='middle' fill='#334'>Bulan</text><circle cx='305' cy='60' r='20' fill='#3b82c4'/><text x='305' y='100' font-size='10' text-anchor='middle' fill='#334'>Bumi</text><path d='M68 60H160' stroke='#f7b731' stroke-width='1.5' stroke-dasharray='4 3'/></svg>"
+  },
+  {
+   "t": "essay",
+   "m": "A",
+   "lv": "C2",
+   "q": "Perhatikan informasi berikut!\n\nKetika Juni di Indonesia sedang kemarau, penduduk Eropa menikmati musim panas dengan siang yang panjang. Enam bulan kemudian, penduduk Eropa mengalami musim dingin.\n\nSebutkan dan jelaskan dua faktor penyebab pergantian musim tersebut!",
+   "g": "Dua dari faktor berikut dengan penjelasan benar:\n1) Kemiringan sumbu Bumi sebesar 23,5° terhadap bidang orbit sehingga belahan Bumi bergantian condong dan menjauhi Matahari, dan sudut datang sinar berubah.\n2) Revolusi Bumi mengelilingi Matahari selama satu tahun sehingga posisi Bumi terhadap Matahari berubah sepanjang tahun.\n3) Arah sumbu Bumi yang tetap (selalu mengarah ke bintang utara) selama revolusi."
+  },
+  {
+   "t": "essay",
+   "m": "B",
+   "lv": "C3",
+   "q": "Urine dibentuk melalui beberapa tahap di dalam ginjal.\n\nSusunlah tahapan pembentukan urine secara berurutan, tentukan tempat terjadinya, dan sebutkan jenis urine yang dihasilkan pada setiap tahap!",
+   "g": "1) Filtrasi (penyaringan): di badan Malpighi (glomerulus dan kapsul Bowman); menghasilkan urine primer (filtrat glomerulus).\n2) Reabsorpsi (penyerapan kembali): di tubulus kontortus proksimal; menghasilkan urine sekunder (filtrat tubulus) yang kaya urea, setelah glukosa, asam amino, dan sebagian air diserap kembali.\n3) Augmentasi (pengeluaran): di tubulus kontortus distal dan tubulus pengumpul; menghasilkan urine sesungguhnya (urine definitif) yang kemudian dialirkan ke kandung kemih."
+  },
+  {
+   "t": "essay",
+   "m": "C",
+   "lv": "C3",
+   "q": "Perhatikan label komposisi sebuah mi instan kemasan berikut!{{fig}}a. Tentukan dua bahan aditif sintetis pada label beserta fungsinya!\nb. Jelaskan bahaya jika bahan tersebut dikonsumsi berlebihan!\nc. Rumuskan solusi alami sebagai pengganti kedua bahan tersebut!",
+   "g": "a. Tartrazin (pewarna sintetis) dan natrium benzoat (pengawet); boleh juga monosodium glutamat (penguat rasa).\nb. Konsumsi berlebihan dapat menimbulkan alergi, sakit kepala, dan dalam jangka panjang membebani hati dan ginjal serta meningkatkan risiko penyakit kronis.\nc. Pewarna diganti kunyit atau daun suji; penguat rasa/pengawet diganti bumbu alami seperti bawang, garam, dan gula secukupnya.",
+   "tbl": [
+    [
+     "Komposisi",
+     "Keterangan"
+    ],
+    [
+     "Tepung terigu, minyak nabati",
+     "Bahan utama"
+    ],
+    [
+     "Garam, gula",
+     "Bumbu"
+    ],
+    [
+     "Monosodium glutamat (MSG)",
+     "Penguat rasa"
+    ],
+    [
+     "Tartrazin (CI 19140)",
+     "Pewarna kuning"
+    ],
+    [
+     "Natrium benzoat",
+     "Pengawet"
+    ]
+   ]
+  },
+  {
+   "t": "essay",
+   "m": "C",
+   "lv": "C3",
+   "q": "Di sekolahmu mulai banyak siswa yang merokok dan sering jajan makanan berwarna mencolok dengan pengawet berlebihan.\n\na. Rumuskan tiga tindakan konkret gaya hidup sehat yang dapat kamu lakukan!\nb. Rancanglah konsep kampanye edukatif pencegahan zat adiktif di sekolah (judul/slogan, media, dan kegiatan)!",
+   "g": "a. Tiga dari: menolak ajakan merokok/zat adiktif, memilih jajanan alami dan membaca label komposisi, berolahraga rutin, minum air putih, istirahat cukup, mengisi waktu dengan kegiatan positif.\nb. Rancangan kampanye memuat: slogan/judul yang menarik (mis. \"Sehat Tanpa Rokok\"), media (poster, mading, media sosial, video pendek), dan kegiatan (penyuluhan oleh teman sebaya/duta, lomba poster, pemeriksaan label jajanan). Skor penuh jika ketiga unsur ada dan sesuai tujuan."
+  }
+ ]
+}
