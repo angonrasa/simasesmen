@@ -1,0 +1,536 @@
+{
+ "id": "bing5",
+ "nama": "Bahasa Inggris",
+ "mapel": "Bahasa Inggris",
+ "ikon": "🇬🇧",
+ "kelas": 5,
+ "waktu": 60,
+ "materi": {
+  "S": "Shopping & fruits (belanja dan buah)",
+  "K": "Kitchen & cooking (dapur dan resep)",
+  "N": "Neighborhood & places (lingkungan sekitar)"
+ },
+ "q": [
+  {
+   "t": "pg",
+   "m": "S",
+   "lv": "C1",
+   "q": "Where can we buy fruits and vegetables?",
+   "o": [
+    "Library",
+    "Traditional market",
+    "Hospital",
+    "Post office"
+   ],
+   "a": 1,
+   "e": "Buah dan sayur dijual di pasar (traditional market)."
+  },
+  {
+   "t": "pg",
+   "m": "S",
+   "lv": "C2",
+   "q": "Look at the picture. What fruit is it?",
+   "o": [
+    "Orange",
+    "Banana",
+    "Apple",
+    "Grape"
+   ],
+   "a": 2,
+   "e": "Gambar menunjukkan apel (apple).",
+   "svg": "<svg viewBox='0 0 300 140' role='img' style='width:100%;max-width:420px;background:#f6f9fc;border-radius:10px;margin-bottom:12px'><circle cx='150' cy='84' r='42' fill='#e53935'/><path d='M150 44q4-18 16-22' stroke='#6d4c41' stroke-width='5' fill='none' stroke-linecap='round'/><path d='M154 42q22-14 34 2q-20 10-34-2z' fill='#43a047'/></svg>"
+  },
+  {
+   "t": "pg",
+   "m": "S",
+   "lv": "C2",
+   "q": "My mother buys two ___ of oranges.",
+   "o": [
+    "kilos",
+    "bottles",
+    "sheets",
+    "glasses"
+   ],
+   "a": 0,
+   "e": "Jeruk dibeli dengan satuan kilo (kilos). Bottles, sheets, dan glasses tidak cocok untuk jeruk."
+  },
+  {
+   "t": "pg",
+   "m": "S",
+   "lv": "C2",
+   "q": "Look at the picture. Which phrase matches the picture?",
+   "o": [
+    "a glass of water",
+    "a cup of tea",
+    "a plate of rice",
+    "a bowl of soup"
+   ],
+   "a": 3,
+   "e": "Gambar menunjukkan mangkuk berisi sup (a bowl of soup).",
+   "svg": "<svg viewBox='0 0 300 140' role='img' style='width:100%;max-width:420px;background:#f6f9fc;border-radius:10px;margin-bottom:12px'><path d='M80 70H220A70 55 0 0 1 80 70Z' fill='#ffb74d' stroke='#8d6e63' stroke-width='3'/><ellipse cx='150' cy='70' rx='70' ry='9' fill='#ef6c00'/><path d='M120 56q-8-12 0-22M150 56q-8-12 0-22M180 56q-8-12 0-22' stroke='#90a4ae' stroke-width='3' fill='none' stroke-linecap='round'/></svg>"
+  },
+  {
+   "t": "pg",
+   "m": "S",
+   "lv": "C3",
+   "q": "Customer: How much are the apples, please?\nSeller: ....",
+   "o": [
+    "They are very fresh.",
+    "They are twelve thousand rupiah a kilo.",
+    "I like apples.",
+    "Yes, please."
+   ],
+   "a": 1,
+   "e": "Pertanyaan 'How much' menanyakan harga, jadi jawabannya harus menyebut harga."
+  },
+  {
+   "t": "pg",
+   "m": "S",
+   "lv": "C3",
+   "q": "Read the dialog.\nSeller: Good morning. May I help you?\nDina: Yes, please. I want to buy some bananas.\nSeller: How many kilos do you want?\nDina: Two kilos, please. How much are they?\nSeller: They are twenty thousand rupiah.\nDina: Here you are. Thank you.\n\nWhat is the dialog about?",
+   "o": [
+    "Cooking bananas at home",
+    "Visiting a doctor",
+    "Buying bananas at a fruit stall",
+    "Going to school"
+   ],
+   "a": 2,
+   "e": "Dina membeli pisang (bananas) dari penjual buah."
+  },
+  {
+   "t": "pg",
+   "m": "S",
+   "lv": "C1",
+   "q": "Read the dialog.\nSeller: Good morning. May I help you?\nDina: Yes, please. I want to buy some bananas.\nSeller: How many kilos do you want?\nDina: Two kilos, please. How much are they?\nSeller: They are twenty thousand rupiah.\nDina: Here you are. Thank you.\n\nWhat fruit does Dina buy?",
+   "o": [
+    "Bananas",
+    "Apples",
+    "Mangoes",
+    "Grapes"
+   ],
+   "a": 0,
+   "e": "Dina berkata, 'I want to buy some bananas.'"
+  },
+  {
+   "t": "pg",
+   "m": "S",
+   "lv": "C2",
+   "q": "Customer: Are these grapes fresh?\nSeller: ....",
+   "o": [
+    "They are fifteen thousand rupiah.",
+    "I want two kilos.",
+    "Here you are.",
+    "Yes, they are fresh."
+   ],
+   "a": 3,
+   "e": "Pertanyaan tentang kesegaran dijawab dengan 'Yes, they are fresh.'"
+  },
+  {
+   "t": "pg",
+   "m": "S",
+   "lv": "C3",
+   "q": "Read the dialog.\nBudi: Are the apples fresh?\nSeller: Yes, they are very fresh. I picked them this morning.\nBudi: How much are they?\nSeller: Fifteen thousand rupiah a kilo.\nBudi: I want one kilo, please.\n\nWhich statement is true based on the dialog?",
+   "o": [
+    "Budi wants two kilos of apples.",
+    "The apples are not fresh.",
+    "The apples cost fifteen thousand rupiah a kilo.",
+    "The seller picked the apples yesterday."
+   ],
+   "a": 2,
+   "e": "Penjual menyebut harga apel lima belas ribu rupiah per kilo."
+  },
+  {
+   "t": "pg",
+   "m": "K",
+   "lv": "C1",
+   "q": "Mother usually cooks in the ....",
+   "o": [
+    "bedroom",
+    "bathroom",
+    "kitchen",
+    "garage"
+   ],
+   "a": 2,
+   "e": "Ibu memasak di dapur (kitchen)."
+  },
+  {
+   "t": "pg",
+   "m": "K",
+   "lv": "C1",
+   "q": "We use a ... to cut vegetables.",
+   "o": [
+    "spoon",
+    "knife",
+    "plate",
+    "glass"
+   ],
+   "a": 1,
+   "e": "Pisau (knife) dipakai untuk memotong sayur."
+  },
+  {
+   "t": "pg",
+   "m": "K",
+   "lv": "C2",
+   "q": "Which activity helps mother in the kitchen?",
+   "o": [
+    "Washing the dishes",
+    "Watching television",
+    "Playing video games",
+    "Sleeping late"
+   ],
+   "a": 0,
+   "e": "Mencuci piring (washing the dishes) membantu ibu di dapur."
+  },
+  {
+   "t": "pg",
+   "m": "N",
+   "lv": "C2",
+   "q": "Look at the picture. The ball is ... the table.",
+   "o": [
+    "on",
+    "under",
+    "in",
+    "beside"
+   ],
+   "a": 1,
+   "e": "Bola berada di bawah meja, jadi kata yang tepat adalah under.",
+   "svg": "<svg viewBox='0 0 300 140' role='img' style='width:100%;max-width:420px;background:#f6f9fc;border-radius:10px;margin-bottom:12px'><rect x='70' y='40' width='160' height='12' fill='#8d6e63'/><rect x='80' y='52' width='10' height='70' fill='#6d4c41'/><rect x='210' y='52' width='10' height='70' fill='#6d4c41'/><circle cx='150' cy='106' r='15' fill='#e53935'/><text x='150' y='30' font-size='12' fill='#334' text-anchor='middle'>table</text><text x='150' y='110' font-size='9' fill='#fff' text-anchor='middle'>ball</text><path d='M0 122H300' stroke='#9aa'/></svg>"
+  },
+  {
+   "t": "pg",
+   "m": "K",
+   "lv": "C2",
+   "q": "Which one is NOT a kitchen utensil?",
+   "o": [
+    "Spoon",
+    "Pan",
+    "Pillow",
+    "Knife"
+   ],
+   "a": 2,
+   "e": "Pillow (bantal) bukan peralatan dapur."
+  },
+  {
+   "t": "pg",
+   "m": "K",
+   "lv": "C1",
+   "q": "What is the meaning of 'recipe' in Bahasa Indonesia?",
+   "o": [
+    "Resep",
+    "Bahan",
+    "Alat",
+    "Porsi"
+   ],
+   "a": 0,
+   "e": "Recipe artinya resep."
+  },
+  {
+   "t": "pg",
+   "m": "K",
+   "lv": "C2",
+   "q": "Read the recipe.\nFried Rice\nIngredients: rice, eggs, shallots, garlic, vegetables, salt.\nSteps:\n1. Heat oil in a frying pan.\n2. Fry the shallots and garlic.\n3. Add the eggs and stir until cooked.\n4. Add the vegetables and mix.\n5. Add the rice and salt.\n6. Mix well and serve.\n\nWhat is the main ingredient of fried rice?",
+   "o": [
+    "Noodles",
+    "Rice",
+    "Bread",
+    "Potatoes"
+   ],
+   "a": 1,
+   "e": "Bahan utama nasi goreng adalah nasi (rice)."
+  },
+  {
+   "t": "pg",
+   "m": "K",
+   "lv": "C3",
+   "q": "Read the recipe.\nFried Rice\nIngredients: rice, eggs, shallots, garlic, vegetables, salt.\nSteps:\n1. Heat oil in a frying pan.\n2. Fry the shallots and garlic.\n3. Add the eggs and stir until cooked.\n4. Add the vegetables and mix.\n5. Add the rice and salt.\n6. Mix well and serve.\n\nWhen do we put the shallots and garlic into the pan?",
+   "o": [
+    "Before heating the oil",
+    "After adding the rice",
+    "After serving the fried rice",
+    "After heating the oil"
+   ],
+   "a": 3,
+   "e": "Langkah 1 memanaskan minyak, langkah 2 memasukkan bawang merah dan putih."
+  },
+  {
+   "t": "pg",
+   "m": "K",
+   "lv": "C3",
+   "q": "Read the recipe.\nFried Rice\nIngredients: rice, eggs, shallots, garlic, vegetables, salt.\nSteps:\n1. Heat oil in a frying pan.\n2. Fry the shallots and garlic.\n3. Add the eggs and stir until cooked.\n4. Add the vegetables and mix.\n5. Add the rice and salt.\n6. Mix well and serve.\n\nWhat should we do after the eggs are cooked and mixed with the vegetables?",
+   "o": [
+    "Heat the oil",
+    "Add the rice and salt",
+    "Wash the pan",
+    "Serve the fried rice"
+   ],
+   "a": 1,
+   "e": "Langkah berikutnya (langkah 5) adalah menambahkan nasi dan garam."
+  },
+  {
+   "t": "pg",
+   "m": "K",
+   "lv": "C1",
+   "q": "Read the recipe.\nFried Rice\nIngredients: rice, eggs, shallots, garlic, vegetables, salt.\nSteps:\n1. Heat oil in a frying pan.\n2. Fry the shallots and garlic.\n3. Add the eggs and stir until cooked.\n4. Add the vegetables and mix.\n5. Add the rice and salt.\n6. Mix well and serve.\n\nWhich main cooking tool is used to make fried rice?",
+   "o": [
+    "Oven",
+    "Teapot",
+    "Frying pan",
+    "Toaster"
+   ],
+   "a": 2,
+   "e": "Resep menyebut frying pan (wajan) sebagai alat masak utama."
+  },
+  {
+   "t": "pg",
+   "m": "N",
+   "lv": "C3",
+   "q": "Read the text.\nRani's Neighborhood\nI live in a quiet neighborhood. There is a small garden behind my house. My school is near my house, so I walk to school every morning. The playground is next to the school. Walking is good for my health.\n\nWhat is the text about?",
+   "o": [
+    "Rani's favorite food",
+    "Rani's neighborhood",
+    "A trip to the hospital",
+    "Cooking fried rice"
+   ],
+   "a": 1,
+   "e": "Teks menggambarkan lingkungan tempat tinggal Rani."
+  },
+  {
+   "t": "pg",
+   "m": "N",
+   "lv": "C2",
+   "q": "Read the text.\nRani's Neighborhood\nI live in a quiet neighborhood. There is a small garden behind my house. My school is near my house, so I walk to school every morning. The playground is next to the school. Walking is good for my health.\n\nWhere is the garden?",
+   "o": [
+    "Behind Rani's house",
+    "In front of the school",
+    "Next to the playground",
+    "Inside the school"
+   ],
+   "a": 0,
+   "e": "Teks menyebut 'a small garden behind my house'."
+  },
+  {
+   "t": "pg",
+   "m": "N",
+   "lv": "C2",
+   "q": "Read the text.\nRani's Neighborhood\nI live in a quiet neighborhood. There is a small garden behind my house. My school is near my house, so I walk to school every morning. The playground is next to the school. Walking is good for my health.\n\nWhere is the playground?",
+   "o": [
+    "Behind the house",
+    "Under the school",
+    "In the garden",
+    "Next to the school"
+   ],
+   "a": 3,
+   "e": "Teks menyebut 'The playground is next to the school'."
+  },
+  {
+   "t": "pg",
+   "m": "N",
+   "lv": "C3",
+   "q": "Read the text.\nRani's Neighborhood\nI live in a quiet neighborhood. There is a small garden behind my house. My school is near my house, so I walk to school every morning. The playground is next to the school. Walking is good for my health.\n\nWhy does Rani walk to school?",
+   "o": [
+    "Because her school is near her house.",
+    "Because she does not have shoes.",
+    "Because the bus is broken.",
+    "Because she is late."
+   ],
+   "a": 0,
+   "e": "Rani berjalan kaki karena sekolahnya dekat dengan rumah."
+  },
+  {
+   "t": "pg",
+   "m": "N",
+   "lv": "C1",
+   "q": "What is the meaning of 'neighborhood' in Bahasa Indonesia?",
+   "o": [
+    "Sekolah",
+    "Dapur",
+    "Lingkungan tempat tinggal",
+    "Toko"
+   ],
+   "a": 2,
+   "e": "Neighborhood artinya lingkungan tempat tinggal."
+  },
+  {
+   "t": "pg",
+   "m": "N",
+   "lv": "C1",
+   "q": "What is the meaning of 'near' in Bahasa Indonesia?",
+   "o": [
+    "Jauh",
+    "Besar",
+    "Tinggi",
+    "Dekat"
+   ],
+   "a": 3,
+   "e": "Near artinya dekat."
+  },
+  {
+   "t": "fill",
+   "m": "S",
+   "lv": "C2",
+   "q": "My mother buys fruits and vegetables at the ....",
+   "a": [
+    "market",
+    "supermarket",
+    "traditional market",
+    "fruit stall"
+   ],
+   "e": "Tempat membeli buah dan sayur: market atau supermarket."
+  },
+  {
+   "t": "fill",
+   "m": "K",
+   "lv": "C1",
+   "q": "Mother adds a little ... to make the soup salty.",
+   "a": [
+    "salt"
+   ],
+   "e": "Salt (garam) membuat sup terasa asin."
+  },
+  {
+   "t": "fill",
+   "m": "S",
+   "lv": "C2",
+   "q": "I am thirsty. Please give me a ... of water.",
+   "a": [
+    "glass",
+    "cup",
+    "bottle"
+   ],
+   "e": "Takaran air minum: a glass, a cup, atau a bottle of water."
+  },
+  {
+   "t": "fill",
+   "m": "S",
+   "lv": "C2",
+   "q": "My mother buys a ... of spinach at the market.",
+   "a": [
+    "bunch"
+   ],
+   "e": "Bayam dihitung dengan satuan ikat: a bunch of spinach."
+  },
+  {
+   "t": "fill",
+   "m": "K",
+   "lv": "C2",
+   "q": "Look at the picture. The pot is ... the stove.",
+   "a": [
+    "on"
+   ],
+   "e": "Panci berada di atas kompor: on the stove.",
+   "svg": "<svg viewBox='0 0 300 140' role='img' style='width:100%;max-width:420px;background:#f6f9fc;border-radius:10px;margin-bottom:12px'><rect x='80' y='84' width='140' height='38' rx='4' fill='#90a4ae'/><circle cx='120' cy='84' r='6' fill='#455a64'/><circle cx='180' cy='84' r='6' fill='#455a64'/><rect x='108' y='46' width='84' height='38' rx='4' fill='#5c6bc0'/><rect x='92' y='56' width='16' height='6' fill='#3949ab'/><rect x='192' y='56' width='16' height='6' fill='#3949ab'/><text x='150' y='70' font-size='12' fill='#fff' text-anchor='middle'>pot</text><text x='150' y='108' font-size='12' fill='#fff' text-anchor='middle'>stove</text></svg>"
+  },
+  {
+   "t": "fill",
+   "m": "K",
+   "lv": "C3",
+   "q": "Arrange the jumbled letters into a kitchen utensil: N - O - S - P - O ...",
+   "a": [
+    "spoon"
+   ],
+   "e": "N-O-S-P-O disusun menjadi SPOON (sendok)."
+  },
+  {
+   "t": "fill",
+   "m": "N",
+   "lv": "C3",
+   "q": "Look at the map. The library is ... the school.",
+   "a": [
+    "next to",
+    "beside",
+    "near"
+   ],
+   "e": "Perpustakaan berada di samping sekolah: next to / beside.",
+   "svg": "<svg viewBox='0 0 300 160' role='img' style='width:100%;max-width:420px;background:#f6f9fc;border-radius:10px;margin-bottom:12px'><rect x='10' y='30' width='80' height='44' fill='#ffcc80' stroke='#8d6e63'/><text x='50' y='56' font-size='11' fill='#334' text-anchor='middle'>Library</text><rect x='110' y='30' width='80' height='44' fill='#a5d6a7' stroke='#8d6e63'/><text x='150' y='56' font-size='11' fill='#334' text-anchor='middle'>School</text><rect x='210' y='30' width='80' height='44' fill='#ef9a9a' stroke='#8d6e63'/><text x='250' y='56' font-size='11' fill='#334' text-anchor='middle'>Hospital</text><rect x='0' y='80' width='300' height='20' fill='#b0bec5'/><text x='150' y='94' font-size='9' fill='#fff' text-anchor='middle'>ROAD</text><rect x='110' y='108' width='80' height='44' fill='#90caf9' stroke='#8d6e63'/><text x='150' y='134' font-size='11' fill='#334' text-anchor='middle'>House</text></svg>"
+  },
+  {
+   "t": "fill",
+   "m": "N",
+   "lv": "C3",
+   "q": "Look at the map. The school is ... the library and the hospital.",
+   "a": [
+    "between"
+   ],
+   "e": "Sekolah berada di antara perpustakaan dan rumah sakit: between.",
+   "svg": "<svg viewBox='0 0 300 160' role='img' style='width:100%;max-width:420px;background:#f6f9fc;border-radius:10px;margin-bottom:12px'><rect x='10' y='30' width='80' height='44' fill='#ffcc80' stroke='#8d6e63'/><text x='50' y='56' font-size='11' fill='#334' text-anchor='middle'>Library</text><rect x='110' y='30' width='80' height='44' fill='#a5d6a7' stroke='#8d6e63'/><text x='150' y='56' font-size='11' fill='#334' text-anchor='middle'>School</text><rect x='210' y='30' width='80' height='44' fill='#ef9a9a' stroke='#8d6e63'/><text x='250' y='56' font-size='11' fill='#334' text-anchor='middle'>Hospital</text><rect x='0' y='80' width='300' height='20' fill='#b0bec5'/><text x='150' y='94' font-size='9' fill='#fff' text-anchor='middle'>ROAD</text><rect x='110' y='108' width='80' height='44' fill='#90caf9' stroke='#8d6e63'/><text x='150' y='134' font-size='11' fill='#334' text-anchor='middle'>House</text></svg>"
+  },
+  {
+   "t": "fill",
+   "m": "N",
+   "lv": "C3",
+   "q": "Look at the map. The house is ... the school. There is a road between them.",
+   "a": [
+    "opposite",
+    "across from",
+    "in front of"
+   ],
+   "e": "Rumah berada di seberang sekolah: opposite / across from.",
+   "svg": "<svg viewBox='0 0 300 160' role='img' style='width:100%;max-width:420px;background:#f6f9fc;border-radius:10px;margin-bottom:12px'><rect x='10' y='30' width='80' height='44' fill='#ffcc80' stroke='#8d6e63'/><text x='50' y='56' font-size='11' fill='#334' text-anchor='middle'>Library</text><rect x='110' y='30' width='80' height='44' fill='#a5d6a7' stroke='#8d6e63'/><text x='150' y='56' font-size='11' fill='#334' text-anchor='middle'>School</text><rect x='210' y='30' width='80' height='44' fill='#ef9a9a' stroke='#8d6e63'/><text x='250' y='56' font-size='11' fill='#334' text-anchor='middle'>Hospital</text><rect x='0' y='80' width='300' height='20' fill='#b0bec5'/><text x='150' y='94' font-size='9' fill='#fff' text-anchor='middle'>ROAD</text><rect x='110' y='108' width='80' height='44' fill='#90caf9' stroke='#8d6e63'/><text x='150' y='134' font-size='11' fill='#334' text-anchor='middle'>House</text></svg>"
+  },
+  {
+   "t": "fill",
+   "m": "K",
+   "lv": "C1",
+   "q": "The main ingredient of scrambled eggs is ....",
+   "a": [
+    "egg",
+    "eggs",
+    "an egg"
+   ],
+   "e": "Bahan utama telur orak-arik adalah telur (egg/eggs)."
+  },
+  {
+   "t": "essay",
+   "m": "S",
+   "lv": "C3",
+   "q": "Look at the table. Mira buys fruits at a supermarket. The supermarket gives a 10% discount for the total price.\n{{fig}}\nWhat is the total price before the discount? Write your calculation!",
+   "tbl": [
+    ["Fruit", "Amount", "Price per kilo"],
+    ["Apple", "2 kg", "Rp 12.000"],
+    ["Orange", "3 kg", "Rp 8.000"],
+    ["Mango", "1 kg", "Rp 15.000"]
+   ],
+   "g": "Apel: 2 x 12.000 = 24.000. Jeruk: 3 x 8.000 = 24.000. Mangga: 1 x 15.000 = 15.000. Total sebelum diskon = 24.000 + 24.000 + 15.000 = Rp 63.000."
+  },
+  {
+   "t": "essay",
+   "m": "S",
+   "lv": "C3",
+   "q": "Look at the table. Mira buys fruits at a supermarket. The supermarket gives a 10% discount for the total price.\n{{fig}}\nHow much is the discount? Write your calculation!",
+   "tbl": [
+    ["Fruit", "Amount", "Price per kilo"],
+    ["Apple", "2 kg", "Rp 12.000"],
+    ["Orange", "3 kg", "Rp 8.000"],
+    ["Mango", "1 kg", "Rp 15.000"]
+   ],
+   "g": "Total sebelum diskon Rp 63.000. Diskon 10% = 10/100 x 63.000 = Rp 6.300."
+  },
+  {
+   "t": "essay",
+   "m": "S",
+   "lv": "C3",
+   "q": "Look at the table. Mira buys fruits at a supermarket. The supermarket gives a 10% discount for the total price.\n{{fig}}\nHow much does Mira pay after the discount? Write your calculation!",
+   "tbl": [
+    ["Fruit", "Amount", "Price per kilo"],
+    ["Apple", "2 kg", "Rp 12.000"],
+    ["Orange", "3 kg", "Rp 8.000"],
+    ["Mango", "1 kg", "Rp 15.000"]
+   ],
+   "g": "Total sebelum diskon Rp 63.000, diskon Rp 6.300. Harga yang dibayar = 63.000 - 6.300 = Rp 56.700."
+  },
+  {
+   "t": "essay",
+   "m": "K",
+   "lv": "C1",
+   "q": "Write five kitchen utensils in English!",
+   "g": "Contoh: spoon, fork, knife, plate, glass, bowl, pan, pot, cup, spatula. Terima lima alat dapur yang benar dan ejaannya tepat."
+  },
+  {
+   "t": "essay",
+   "m": "K",
+   "lv": "C3",
+   "q": "Arrange the jumbled letters into correct words!\n1. G - N - O - M - A (a fruit)\n2. F - K - I - N - E (a kitchen utensil)\n3. N - I - H - D - E - B (a position of a house: ... the school)",
+   "g": "1. MANGO. 2. KNIFE. 3. BEHIND."
+  }
+ ]
+}

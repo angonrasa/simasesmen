@@ -1,0 +1,449 @@
+{
+ "id": "kka5",
+ "nama": "Koding dan Kecerdasan Artifisial",
+ "mapel": "Koding dan Kecerdasan Artifisial",
+ "ikon": "💻",
+ "kelas": 5,
+ "waktu": 60,
+ "materi": {
+  "B": "Berpikir komputasional",
+  "T": "Teknologi digital dan perangkat",
+  "P": "Penggunaan teknologi secara bijak dan aman"
+ },
+ "q": [
+  {
+   "t": "pg",
+   "m": "B",
+   "lv": "C2",
+   "q": "Lampu kelas tiba-tiba mati saat Dika dan teman-temannya sedang belajar. Mereka kesulitan membaca buku. Masalah yang terjadi adalah ....",
+   "o": [
+    "Buku pelajaran hilang",
+    "Lampu kelas mati sehingga ruangan gelap",
+    "Papan tulis kotor",
+    "Teman-teman terlambat"
+   ],
+   "a": 1,
+   "e": "Masalahnya adalah lampu mati sehingga ruangan gelap dan sulit membaca."
+  },
+  {
+   "t": "pg",
+   "m": "B",
+   "lv": "C3",
+   "q": "Tanaman di pot Rani layu dan daunnya menguning. Rani lupa menyiramnya selama seminggu dan tanah di pot kering dan retak. Penyebab yang paling mungkin adalah ....",
+   "o": [
+    "Tanaman kekurangan air karena tidak disiram",
+    "Pot terlalu besar",
+    "Tanaman terlalu sering disiram",
+    "Tanaman terkena salju"
+   ],
+   "a": 0,
+   "e": "Tanah kering dan retak menunjukkan tanaman kekurangan air."
+  },
+  {
+   "t": "pg",
+   "m": "B",
+   "lv": "C3",
+   "q": "Budi sering basah kuyup saat pulang sekolah karena hujan turun tiba-tiba dan ia tidak membawa pelindung hujan. Solusi sederhana yang tepat adalah ....",
+   "o": [
+    "Tidak berangkat sekolah saat musim hujan",
+    "Membeli sepatu baru setiap hari",
+    "Membawa jas hujan atau payung di dalam tas",
+    "Berlari sekencang-kencangnya"
+   ],
+   "a": 2,
+   "e": "Membawa jas hujan atau payung mengatasi penyebab Budi basah kuyup."
+  },
+  {
+   "t": "pg",
+   "m": "B",
+   "lv": "C2",
+   "q": "Kelas V akan mengadakan pentas seni. Guru membagi tugas menjadi empat bagian: dekorasi, musik, kostum, dan konsumsi. Cara berpikir yang diterapkan guru adalah ....",
+   "o": [
+    "Abstraksi",
+    "Pengenalan pola",
+    "Algoritma",
+    "Dekomposisi"
+   ],
+   "a": 3,
+   "e": "Memecah masalah besar menjadi bagian-bagian kecil disebut dekomposisi."
+  },
+  {
+   "t": "pg",
+   "m": "B",
+   "lv": "C2",
+   "q": "Perhatikan susunan manik-manik: merah, kuning, merah, kuning, merah, kuning. Pola yang terdapat pada susunan tersebut adalah ....",
+   "o": [
+    "Warna acak tanpa aturan",
+    "Semua manik berwarna merah",
+    "Kuning muncul dua kali berturut-turut",
+    "Merah dan kuning berulang secara bergantian"
+   ],
+   "a": 3,
+   "e": "Warna merah dan kuning muncul berulang secara bergantian."
+  },
+  {
+   "t": "pg",
+   "m": "B",
+   "lv": "C3",
+   "q": "Rina ingin pergi ke rumah nenek dengan melihat peta. Informasi yang penting dan diperlukan untuk menentukan rute adalah ....",
+   "o": [
+    "Warna rumah di sepanjang jalan",
+    "Nama jalan dan arah belokan",
+    "Jenis kendaraan yang lewat",
+    "Banyaknya pohon di pinggir jalan"
+   ],
+   "a": 1,
+   "e": "Abstraksi: fokus pada informasi penting untuk rute, yaitu nama jalan dan arah belokan."
+  },
+  {
+   "t": "pg",
+   "m": "B",
+   "lv": "C3",
+   "q": "Langkah-langkah mencuci tangan belum berurutan: (1) Keringkan tangan (2) Basahi tangan dengan air (3) Gosok sabun ke seluruh tangan (4) Bilas dengan air bersih. Urutan yang tepat adalah ....",
+   "o": [
+    "1, 2, 3, 4",
+    "2, 4, 3, 1",
+    "2, 3, 4, 1",
+    "3, 2, 4, 1"
+   ],
+   "a": 2,
+   "e": "Urutan yang benar: basahi tangan, gosok sabun, bilas, lalu keringkan (2-3-4-1)."
+  },
+  {
+   "t": "pg",
+   "m": "B",
+   "lv": "C3",
+   "q": "Instruksi membuat teh manis yang jelas, runtut, dan mudah diikuti adalah ....",
+   "o": [
+    "Buat teh, beri gula, lalu minum.",
+    "1. Siapkan gelas dan teh celup. 2. Tuang air panas. 3. Masukkan gula. 4. Aduk lalu minum.",
+    "Buat teh seperti biasa lalu minum.",
+    "Gula dulu, minum, lalu tuang air panas."
+   ],
+   "a": 1,
+   "e": "Instruksi yang baik bernomor, berurutan, dan rinci."
+  },
+  {
+   "t": "pg",
+   "m": "T",
+   "lv": "C2",
+   "q": "Contoh teknologi digital adalah ....",
+   "o": [
+    "Tablet",
+    "Sapu lidi",
+    "Mesin tik manual",
+    "Lonceng sekolah"
+   ],
+   "a": 0,
+   "e": "Tablet bekerja dengan data digital, sedangkan pilihan lain tidak."
+  },
+  {
+   "t": "pg",
+   "m": "T",
+   "lv": "C2",
+   "q": "Contoh perangkat lunak (software) adalah ....",
+   "o": [
+    "Mouse",
+    "Monitor",
+    "Aplikasi pengolah kata",
+    "Printer"
+   ],
+   "a": 2,
+   "e": "Aplikasi adalah program, yaitu perangkat lunak. Mouse, monitor, dan printer adalah perangkat keras."
+  },
+  {
+   "t": "mcma",
+   "m": "B",
+   "lv": "C3",
+   "q": "Kelas V akan membuat majalah dinding. Manakah tindakan yang menunjukkan penerapan dekomposisi?",
+   "o": [
+    "Mengerjakan semua tugas sekaligus tanpa pembagian",
+    "Membagi tugas menjadi menulis artikel, menggambar, dan menempel",
+    "Menunggu teman lain bekerja",
+    "Memecah tugas besar menjadi bagian kecil dan menentukan petugas masing-masing",
+    "Berhenti setelah selesai satu bagian"
+   ],
+   "a": [1, 3],
+   "e": "Dekomposisi: memecah tugas besar menjadi bagian-bagian kecil."
+  },
+  {
+   "t": "mcma",
+   "m": "B",
+   "lv": "C3",
+   "q": "Manakah situasi yang menunjukkan penggunaan pola dalam menyelesaikan masalah?",
+   "o": [
+    "Rina sadar setiap Senin ada olahraga, jadi ia menyiapkan seragam olahraga setiap Minggu malam",
+    "Dika menebak jawaban secara acak",
+    "Ani melihat deret 5, 10, 15, 20, lalu menentukan angka berikutnya 25",
+    "Bimo selalu lupa jadwal pelajaran",
+    "Sinta membeli buku asal pilih"
+   ],
+   "a": [0, 2],
+   "e": "Menemukan hal yang berulang (jadwal mingguan dan deret bilangan) adalah penggunaan pola."
+  },
+  {
+   "t": "mcma",
+   "m": "B",
+   "lv": "C3",
+   "q": "Dina membuat denah rute ke perpustakaan. Informasi yang relevan untuk denah tersebut adalah ....",
+   "o": [
+    "Letak belokan",
+    "Warna baju penjaga perpustakaan",
+    "Merek sepatu Dina",
+    "Nama jalan yang dilewati",
+    "Jumlah burung di pohon"
+   ],
+   "a": [0, 3],
+   "e": "Abstraksi: hanya informasi penting untuk rute (letak belokan dan nama jalan)."
+  },
+  {
+   "t": "mcma",
+   "m": "B",
+   "lv": "C3",
+   "q": "Perhatikan langkah-langkah menggunakan komputer. Manakah pasangan langkah yang urutannya benar (langkah pertama dilakukan sebelum langkah kedua)?",
+   "o": [
+    "Membuka aplikasi, lalu menyalakan komputer",
+    "Menyalakan komputer, lalu membuka aplikasi",
+    "Mengetik tulisan, lalu menyimpan file",
+    "Menyimpan file, lalu mengetik tulisan",
+    "Mematikan komputer, lalu mengetik tulisan"
+   ],
+   "a": [1, 2],
+   "e": "Komputer dinyalakan sebelum aplikasi dibuka, dan tulisan diketik sebelum disimpan."
+  },
+  {
+   "t": "mcma",
+   "m": "B",
+   "lv": "C4",
+   "q": "Nando sering terlambat ke sekolah. Ia bangun pukul 06.30, mandi lama, dan berangkat pukul 06.50, padahal sekolah masuk pukul 07.00 dan perjalanan memakan waktu 20 menit. Pilih penyebab dan langkah penyelesaian yang paling tepat dan sistematis!",
+   "o": [
+    "Solusi: tidak berangkat ke sekolah",
+    "Penyebab: Nando bangun terlalu siang dan berangkat terlalu mepet",
+    "Penyebab: jam sekolah rusak",
+    "Solusi: bangun lebih pagi",
+    "Solusi: menyiapkan seragam dan tas pada malam hari"
+   ],
+   "a": [1, 3, 4],
+   "e": "Penyebabnya bangun terlalu siang dan berangkat mepet. Solusinya bangun lebih pagi dan menyiapkan perlengkapan malam sebelumnya."
+  },
+  {
+   "t": "mcma",
+   "m": "T",
+   "lv": "C2",
+   "q": "Pilih pernyataan yang tepat tentang teknologi digital dan teknologi analog!",
+   "o": [
+    "Jam dinding berjarum termasuk teknologi analog",
+    "Foto di ponsel disimpan dalam bentuk data digital",
+    "Teknologi digital selalu memakai tali dan jarum",
+    "Teknologi analog hanya dapat dipakai dengan internet"
+   ],
+   "a": [0, 1],
+   "e": "Jam berjarum itu analog, dan foto di ponsel tersimpan sebagai data digital."
+  },
+  {
+   "t": "mcma",
+   "m": "T",
+   "lv": "C2",
+   "q": "Manakah yang termasuk perangkat keras (hardware)?",
+   "o": [
+    "Aplikasi pemutar musik",
+    "Monitor",
+    "Sistem operasi",
+    "Papan ketik",
+    "Printer"
+   ],
+   "a": [1, 3, 4],
+   "e": "Monitor, papan ketik, dan printer dapat disentuh sehingga termasuk perangkat keras."
+  },
+  {
+   "t": "mcma",
+   "m": "T",
+   "lv": "C2",
+   "q": "Manakah yang termasuk perangkat lunak (software)?",
+   "o": [
+    "Mouse",
+    "Aplikasi pengolah kata",
+    "Printer",
+    "Aplikasi menggambar",
+    "Speaker"
+   ],
+   "a": [1, 3],
+   "e": "Aplikasi pengolah kata dan aplikasi menggambar adalah program, yaitu perangkat lunak."
+  },
+  {
+   "t": "mcma",
+   "m": "T",
+   "lv": "C3",
+   "q": "Rani mengetik tugas pada laptop, lalu mencetaknya dengan printer. Pernyataan yang benar tentang masukan, proses, dan luaran adalah ....",
+   "o": [
+    "Printer adalah alat masukan",
+    "Papan ketik berfungsi sebagai alat masukan",
+    "Hasil cetakan adalah luaran",
+    "Laptop memproses ketikan menjadi dokumen",
+    "Hasil cetakan adalah masukan"
+   ],
+   "a": [1, 2, 3],
+   "e": "Papan ketik = masukan, laptop = proses, hasil cetakan = luaran."
+  },
+  {
+   "t": "mcma",
+   "m": "P",
+   "lv": "C4",
+   "q": "Dimas menerima pesan dari orang tidak dikenal yang meminta kode OTP dan alamat rumahnya dengan iming-iming hadiah. Tindakan yang tepat untuk menghindari dampak negatif dan menjaga keamanan diri adalah ....",
+   "o": [
+    "Memberikan kode OTP agar mendapat hadiah",
+    "Tidak membalas dan memberi tahu orang tua atau guru",
+    "Membagikan pesan itu ke semua teman",
+    "Memblokir nomor pengirim",
+    "Membalas dan menyebutkan alamat rumah"
+   ],
+   "a": [1, 3],
+   "e": "Jangan membagikan data pribadi. Laporkan kepada orang tua atau guru dan blokir pengirim."
+  },
+  {
+   "t": "bs",
+   "m": "B",
+   "lv": "C2",
+   "q": "Tentukan benar atau salah pernyataan berikut!",
+   "s": [
+    "Berpikir komputasional adalah cara menyelesaikan masalah secara teratur, logis, dan sistematis."
+   ],
+   "a": [true],
+   "e": "Pernyataan benar. Itulah pengertian berpikir komputasional."
+  },
+  {
+   "t": "bs",
+   "m": "B",
+   "lv": "C2",
+   "q": "Tentukan benar atau salah pernyataan berikut!",
+   "s": [
+    "Dekomposisi adalah cara menggabungkan semua bagian masalah menjadi satu bagian besar."
+   ],
+   "a": [false],
+   "e": "Pernyataan salah. Dekomposisi adalah memecah masalah menjadi bagian-bagian kecil."
+  },
+  {
+   "t": "bs",
+   "m": "B",
+   "lv": "C2",
+   "q": "Tentukan benar atau salah pernyataan berikut!",
+   "s": [
+    "Pengenalan pola berarti menemukan hal-hal yang berulang atau memiliki kesamaan."
+   ],
+   "a": [true],
+   "e": "Pernyataan benar."
+  },
+  {
+   "t": "bs",
+   "m": "B",
+   "lv": "C2",
+   "q": "Tentukan benar atau salah pernyataan berikut!",
+   "s": [
+    "Abstraksi berarti memperhatikan semua detail sekecil apa pun, termasuk yang tidak penting."
+   ],
+   "a": [false],
+   "e": "Pernyataan salah. Abstraksi berfokus pada informasi yang penting saja."
+  },
+  {
+   "t": "bs",
+   "m": "B",
+   "lv": "C2",
+   "q": "Tentukan benar atau salah pernyataan berikut!",
+   "s": [
+    "Dalam algoritma, urutan langkah tidak penting."
+   ],
+   "a": [false],
+   "e": "Pernyataan salah. Algoritma adalah langkah-langkah yang disusun berurutan."
+  },
+  {
+   "t": "bs",
+   "m": "T",
+   "lv": "C2",
+   "q": "Tentukan benar atau salah pernyataan berikut!",
+   "s": [
+    "Ponsel pintar, laptop, dan TV pintar adalah contoh teknologi digital yang bermanfaat dalam kehidupan sehari-hari."
+   ],
+   "a": [true],
+   "e": "Pernyataan benar."
+  },
+  {
+   "t": "bs",
+   "m": "T",
+   "lv": "C2",
+   "q": "Tentukan benar atau salah pernyataan berikut!",
+   "s": [
+    "Perangkat keras adalah program atau aplikasi pada komputer yang tidak dapat disentuh."
+   ],
+   "a": [false],
+   "e": "Pernyataan salah. Yang tidak dapat disentuh adalah perangkat lunak."
+  },
+  {
+   "t": "bs",
+   "m": "T",
+   "lv": "C2",
+   "q": "Tentukan benar atau salah pernyataan berikut!",
+   "s": [
+    "Huruf yang diketik dengan papan ketik (masukan) diproses komputer lalu tampil di layar (luaran)."
+   ],
+   "a": [true],
+   "e": "Pernyataan benar. Itulah alur masukan, proses, dan luaran."
+  },
+  {
+   "t": "bs",
+   "m": "P",
+   "lv": "C3",
+   "q": "Rina mendapat pesan dari orang tidak dikenal yang meminta nomor telepon dan alamat rumahnya. Rina tidak membalas dan memberi tahu orang tuanya.\nTentukan benar atau salah pernyataan berikut!",
+   "s": [
+    "Tindakan Rina sudah tepat untuk menjaga keamanan informasi pribadi."
+   ],
+   "a": [true],
+   "e": "Pernyataan benar. Informasi pribadi tidak boleh diberikan kepada orang tidak dikenal."
+  },
+  {
+   "t": "bs",
+   "m": "P",
+   "lv": "C3",
+   "q": "Bimo bermain gim berjam-jam setiap hari sampai lupa belajar.\nTentukan benar atau salah pernyataan berikut!",
+   "s": [
+    "Bermain gim berjam-jam tanpa belajar adalah dampak positif teknologi digital."
+   ],
+   "a": [false],
+   "e": "Pernyataan salah. Itu dampak negatif karena mengganggu waktu belajar."
+  },
+  {
+   "t": "essay",
+   "m": "B",
+   "lv": "C4",
+   "q": "Kelas V akan mengadakan bazar makanan. Persiapannya banyak sehingga membingungkan. Jelaskan cara menyelesaikan masalah tersebut dengan salah satu konsep berpikir komputasional (dekomposisi, pengenalan pola, abstraksi, atau algoritma)!",
+   "g": "Contoh dekomposisi: pecah menjadi tugas kecil (menyiapkan makanan, dekorasi, kasir, kebersihan) dan tentukan penanggung jawab tiap bagian. Konsep lain boleh jika dijelaskan sesuai. Algoritma: susun langkah persiapan berurutan. Pola: lihat kebutuhan bazar tahun lalu. Abstraksi: fokus pada hal penting seperti menu, harga, dan jadwal."
+  },
+  {
+   "t": "essay",
+   "m": "B",
+   "lv": "C3",
+   "q": "Tuliskan langkah-langkah mencuci piring secara jelas, runtut, dan logis!",
+   "g": "Contoh: (1) Kumpulkan piring kotor. (2) Buang sisa makanan. (3) Basahi dan beri sabun cuci. (4) Gosok seluruh permukaan piring. (5) Bilas dengan air bersih. (6) Tiriskan di rak. Langkah harus berurutan dan mudah diikuti."
+  },
+  {
+   "t": "essay",
+   "m": "T",
+   "lv": "C3",
+   "q": "Rani mengetik tugas memakai laptop, papan ketik, dan aplikasi pengolah kata, lalu mencetaknya dengan printer. Tentukan perangkat keras dan perangkat lunak yang digunakan serta jelaskan fungsinya!",
+   "g": "Perangkat keras: laptop (memproses data), papan ketik (memasukkan huruf), printer (mencetak hasil). Perangkat lunak: aplikasi pengolah kata (untuk mengetik dan menyusun tulisan). Sistem operasi juga boleh disebut."
+  },
+  {
+   "t": "essay",
+   "m": "T",
+   "lv": "C4",
+   "q": "Dina menggambar di komputer dengan menggerakkan mouse. Gambarnya tampil di layar. Jelaskan masukan, proses, dan luaran yang terjadi!",
+   "g": "Masukan: gerakan dan klik mouse. Proses: komputer mengolah gerakan mouse menjadi garis atau gambar. Luaran: gambar yang tampil di layar monitor."
+  },
+  {
+   "t": "essay",
+   "m": "P",
+   "lv": "C4",
+   "q": "Andi mengunggah foto kartu pelajarnya yang berisi alamat rumah dan nomor telepon ke media sosial yang bisa dilihat siapa saja. Analisislah risikonya dan jelaskan tindakan yang tepat beserta alasannya!",
+   "g": "Risiko: data pribadi bisa disalahgunakan orang tak dikenal (penipuan, kejahatan, gangguan). Tindakan: menghapus unggahan, mengatur akun menjadi privat, tidak membagikan data pribadi, memberi tahu orang tua atau guru. Alasan: informasi pribadi yang sudah tersebar sulit dikendalikan."
+  }
+ ]
+}

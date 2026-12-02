@@ -1,0 +1,518 @@
+{
+ "id": "bjawa5",
+ "nama": "Bahasa Jawa",
+ "mapel": "Bahasa Jawa",
+ "ikon": "🎭",
+ "kelas": 5,
+ "waktu": 60,
+ "materi": {
+  "L": "Crita legenda lan wayang Punakawan",
+  "U": "Unsur intrinsik crita",
+  "T": "Tembang macapat Maskumambang",
+  "G": "Geguritan"
+ },
+ "q": [
+  {
+   "t": "pg",
+   "m": "L",
+   "lv": "C3",
+   "q": "Wacanen teks iki!\nLegenda Jaka Poleng\nJaka Poleng iku abdi dalem ing Pendhapa Brebes. Dheweke dikenal jujur lan tanggung jawab. Sawijining dina, Jaka Poleng nemokake kulit ula poleng. Dheweke ora ngaku minangka duweke dhewe, nanging kanthi jujur nyritakake marang Kanjeng Bupati. Nalika mungsuh arep nyerang, Jaka Poleng nabuh bendhe pusaka. Dheweke nabuh bendhe kanthi pindhah-pindhah panggonan, saengga swarane krungu saka akeh arah. Mungsuh ngira prajurit Brebes akeh banget, mula banjur mlayu. Wiwit iku, Jaka Poleng dipercaya njaga wilayah Brebes.\n\nBukti watak jujur lan tanggung jawabe Jaka Poleng yaiku ....",
+   "o": [
+    "Jaka Poleng nemokake kulit ula poleng.",
+    "Jaka Poleng nabuh bendhe pusaka karo ngguyu.",
+    "Jaka Poleng nyritakake temuane kanthi jujur lan njaga Brebes saka mungsuh.",
+    "Jaka Poleng mlayu nalika mungsuh teka."
+   ],
+   "a": 2,
+   "e": "Jaka Poleng jujur nyritakake temuane marang Kanjeng Bupati lan tanggung jawab njaga Brebes."
+  },
+  {
+   "t": "pg",
+   "m": "L",
+   "lv": "C3",
+   "q": "Wacanen teks iki!\nLegenda Jaka Poleng\nJaka Poleng iku abdi dalem ing Pendhapa Brebes. Dheweke dikenal jujur lan tanggung jawab. Sawijining dina, Jaka Poleng nemokake kulit ula poleng. Dheweke ora ngaku minangka duweke dhewe, nanging kanthi jujur nyritakake marang Kanjeng Bupati. Nalika mungsuh arep nyerang, Jaka Poleng nabuh bendhe pusaka. Dheweke nabuh bendhe kanthi pindhah-pindhah panggonan, saengga swarane krungu saka akeh arah. Mungsuh ngira prajurit Brebes akeh banget, mula banjur mlayu. Wiwit iku, Jaka Poleng dipercaya njaga wilayah Brebes.\n\nTaktik pinter kang digunakake Jaka Poleng nalika nabuh bendhe pusaka yaiku ....",
+   "o": [
+    "Nabuh bendhe kanthi pindhah-pindhah panggonan supaya swarane krungu saka akeh arah.",
+    "Nabuh bendhe banter-banter ing siji panggonan wae.",
+    "Ngajak mungsuh guneman nganti bengi.",
+    "Nyilihake bendhe marang mungsuh."
+   ],
+   "a": 0,
+   "e": "Swara bendhe krungu saka akeh arah, mula mungsuh ngira prajurit Brebes akeh."
+  },
+  {
+   "t": "pg",
+   "m": "L",
+   "lv": "C3",
+   "q": "Kain poleng kang dienggo Jaka Poleng dadi tandha wani mbela bebener lan tanggung jawab.\nPesen moral kang trep saka busana iku yaiku ....",
+   "o": [
+    "Kita kudu mundur nalika ana mungsuh.",
+    "Kita kudu nyimpen bebener dhewe.",
+    "Kita nganggo busana mung kanggo gaya wae.",
+    "Kita kudu wani mbela bebener lan tanggung jawab."
+   ],
+   "a": 3,
+   "e": "Kain poleng nggambarake wani mbela bebener lan tanggung jawab."
+  },
+  {
+   "t": "pg",
+   "m": "L",
+   "lv": "C2",
+   "q": "Wacanen kutipan teks wayang iki!\n'Punakawan iku dumadi saka tembung puna lan kawan, yaiku kanca kang ngerti, kang tansah ngemong lan ngelingake para ksatriya marang kabecikan.'\n\nMakna filosofis tembung 'Punakawan' yaiku ....",
+   "o": [
+    "Prajurit kang kuwat banget",
+    "Kanca kang ngerti lan tansah nuntun marang kabecikan",
+    "Raja kang sugih",
+    "Wong kang mung gawe guyon"
+   ],
+   "a": 1,
+   "e": "Punakawan = kanca kang ngerti, ngemong lan nuntun marang kabecikan."
+  },
+  {
+   "t": "pg",
+   "m": "L",
+   "lv": "C2",
+   "q": "Wacanen kutipan iki!\n'Semar lan anak-anake dudu wong sembarangan. Padha wicaksana, ngemong, lan tansah menehi pitutur becik marang para Pandhawa.'\n\nPara Pandhawa ngajeni banget marang Punakawan amarga ....",
+   "o": [
+    "Punakawan sugih banget",
+    "Punakawan wicaksana, ngemong, lan tansah menehi pitutur becik",
+    "Punakawan kuwat perang",
+    "Punakawan dadi raja"
+   ],
+   "a": 1,
+   "e": "Punakawan dadi pamong kang wicaksana lan tansah menehi pitutur becik."
+  },
+  {
+   "t": "pg",
+   "m": "L",
+   "lv": "C2",
+   "q": "Ciri-cirine: awake gemuk lan cendhak, rambute kuncung, lan asale saka dewa yaiku Sang Hyang Ismaya.\nParaga Punakawan kang dimaksud yaiku ....",
+   "o": [
+    "Gareng",
+    "Petruk",
+    "Semar",
+    "Bagong"
+   ],
+   "a": 2,
+   "e": "Ciri-ciri iku nuduhake Semar."
+  },
+  {
+   "t": "pg",
+   "m": "L",
+   "lv": "C1",
+   "q": "Ing tembung Punakawan, tembung 'puna' tegese ....",
+   "o": [
+    "Kanca",
+    "Abdi",
+    "Gedhe",
+    "Ngerti (paham)"
+   ],
+   "a": 3,
+   "e": "Puna tegese ngerti utawa paham, dene kawan tegese kanca."
+  },
+  {
+   "t": "pg",
+   "m": "L",
+   "lv": "C3",
+   "q": "Ing kelas, Pak Guru nyritakake sikap becik Punakawan kang tansah ngemong lan ngewangi tanpa pamrih.\nContone sikap terpuji kang nuladha watak Punakawan yaiku ....",
+   "o": [
+    "Dani ngewangi kancane sinau tanpa pamrih.",
+    "Dani ngguyu nalika kancane keluputan.",
+    "Dani ora gelem melu kerja bakti.",
+    "Dani ngapusi guru."
+   ],
+   "a": 0,
+   "e": "Ngewangi kanca tanpa pamrih nuladha watak Punakawan."
+  },
+  {
+   "t": "pg",
+   "m": "U",
+   "lv": "C1",
+   "q": "Gagasan pokok utawa underane crita diarani ....",
+   "o": [
+    "Alur",
+    "Tema",
+    "Latar",
+    "Amanat"
+   ],
+   "a": 1,
+   "e": "Gagasan pokok crita diarani tema."
+  },
+  {
+   "t": "pg",
+   "m": "U",
+   "lv": "C2",
+   "q": "Tokoh antagonis ing sawijining crita yaiku tokoh kang ....",
+   "o": [
+    "Nduweni watak becik lan tansah nulungi wong liya",
+    "Mung dadi sing nonton crita",
+    "Nduweni watak ala utawa nglawan tokoh utama",
+    "Mung nyritakake crita"
+   ],
+   "a": 2,
+   "e": "Tokoh antagonis nduweni watak ala utawa nglawan tokoh utama."
+  },
+  {
+   "t": "pg",
+   "m": "U",
+   "lv": "C2",
+   "q": "Watak utama tokoh protagonis ing pewayangan, kayata para Pandhawa, yaiku ....",
+   "o": [
+    "Serakah lan ngapusi",
+    "Ngeyel lan seneng ngganggu",
+    "Wedi lan ora wani",
+    "Becik, jujur, lan wani mbela bebener"
+   ],
+   "a": 3,
+   "e": "Tokoh protagonis nduweni watak becik lan mbela bebener."
+  },
+  {
+   "t": "pg",
+   "m": "T",
+   "lv": "C2",
+   "q": "Wacanen tembang Maskumambang iki!\nWong tuwa iku wajib kita ngajeni,\naja gawe susah,\nbapa biyung kang ngopeni,\nwis ngrekasa kanggo kita.\n\nIsi piwulang luhur ing tembang iku yaiku ....",
+   "o": [
+    "Kudu ngajeni lan ora gawe susah wong tuwa",
+    "Kudu seneng dolan",
+    "Kudu mangan akeh",
+    "Kudu sinau basa manca"
+   ],
+   "a": 0,
+   "e": "Tembang nyritakake kewajiban ngajeni lan ora gawe susah wong tuwa."
+  },
+  {
+   "t": "pg",
+   "m": "T",
+   "lv": "C2",
+   "q": "Wacanen cakepan tembang iki!\nWong tuwa iku wajib kita ngajeni,\naja gawe susah,\nbapa biyung kang ngopeni,\nwis ngrekasa kanggo kita.\n\nTembung 'ngopeni' tegese ....",
+   "o": [
+    "Ngenyek",
+    "Ngrumat (ngrawat)",
+    "Ngedol",
+    "Ngusir"
+   ],
+   "a": 1,
+   "e": "Ngopeni tegese ngrumat utawa ngrawat."
+  },
+  {
+   "t": "pg",
+   "m": "T",
+   "lv": "C2",
+   "q": "Wacanen cakepan tembang iki!\nWong tuwa iku wajib kita ngajeni,\naja gawe susah,\nbapa biyung kang ngopeni,\nwis ngrekasa kanggo kita.\n\nFrasa 'aja gawe susah' tegese ....",
+   "o": [
+    "Aja mangan",
+    "Aja turu",
+    "Aja ndadekake sedhih",
+    "Aja mlaku"
+   ],
+   "a": 2,
+   "e": "Aja gawe susah tegese aja ndadekake wong tuwa sedhih."
+  },
+  {
+   "t": "pg",
+   "m": "T",
+   "lv": "C1",
+   "q": "Wacanen gatra tembang iki!\nWong tuwa iku wajib kita ngajeni.\n\nSinonim tembung 'ngajeni' yaiku ....",
+   "o": [
+    "Nyuwak",
+    "Nesu",
+    "Ngece",
+    "Ngurmati"
+   ],
+   "a": 3,
+   "e": "Ngajeni padha tegese karo ngurmati."
+  },
+  {
+   "t": "pg",
+   "m": "T",
+   "lv": "C2",
+   "q": "Wacanen bait kaping pindho tembang Maskumambang iki!\nMarang wong tuwa kudu sopan lan bekti,\ntembung kang prasaja,\nandhap asor, ngati-ati,\ntata krama kang utama.\n\nTembung 'bekti' tegese ....",
+   "o": [
+    "Hormat lan manut",
+    "Wedi",
+    "Gething",
+    "Nesu"
+   ],
+   "a": 0,
+   "e": "Bekti tegese hormat lan manut marang wong tuwa."
+  },
+  {
+   "t": "pg",
+   "m": "T",
+   "lv": "C3",
+   "q": "Tembang Maskumambang nduweni piwulang: 'aja gawe susah wong tuwa'.\nContone panggawe siswa kang gawe susah wong tuwa lan ora trep karo piwulang iku yaiku ....",
+   "o": [
+    "Rina nulungi ibune.",
+    "Rina mbantah lan nesu marang ibune.",
+    "Rina ngaturake nuwun marang ibune.",
+    "Rina sinau kanthi tenanan."
+   ],
+   "a": 1,
+   "e": "Mbantah lan nesu marang wong tuwa gawe susah atine wong tuwa."
+  },
+  {
+   "t": "pg",
+   "m": "T",
+   "lv": "C2",
+   "q": "Wacanen gatra tembang Maskumambang iki!\nWong tuwa iku wajib kita ngajeni.\n\nGatra iku nduweni guru wilangan lan guru lagu ....",
+   "o": [
+    "Guru wilangan 12, guru lagu a",
+    "Guru wilangan 8, guru lagu i",
+    "Guru wilangan 12, guru lagu i",
+    "Guru wilangan 6, guru lagu a"
+   ],
+   "a": 2,
+   "e": "Gatra kapisan Maskumambang: guru wilangan 12, guru lagu i."
+  },
+  {
+   "t": "pg",
+   "m": "G",
+   "lv": "C2",
+   "q": "Wacanen geguritan iki!\nGunung ngadeg gagah ing kadohan,\nsegara biru ombake ngalun,\npari ijo ngrembaka ing sawah,\nmanuk-manuk muni seneng ing wit-witan.\n\nAlam iki titipane Gusti,\nayo padha reksa lan nglestarekake,\naja nyampah sakarepe,\naja ngethok wit-witan sakarepe.\n\nIrah-irahan kang trep kanggo geguritan iku yaiku ....",
+   "o": [
+    "Pasar Ndesa",
+    "Sekolahku",
+    "Ibuku",
+    "Endahe Alam Negriku"
+   ],
+   "a": 3,
+   "e": "Geguritan nyritakake endahe alam lan ngelingake kudu njaga alam."
+  },
+  {
+   "t": "pg",
+   "m": "G",
+   "lv": "C2",
+   "q": "Wacanen bait kapisan geguritan iki!\nGunung ngadeg gagah ing kadohan,\nsegara biru ombake ngalun,\npari ijo ngrembaka ing sawah,\nmanuk-manuk muni seneng ing wit-witan.\n\nSuasana alam kang digambarake yaiku ....",
+   "o": [
+    "Endah, ayem, lan asri",
+    "Rame lan kumuh",
+    "Medeni lan peteng",
+    "Sedhih lan sepi"
+   ],
+   "a": 0,
+   "e": "Gunung, segara, sawah, lan manuk nggambarake alam kang endah lan asri."
+  },
+  {
+   "t": "pg",
+   "m": "G",
+   "lv": "C2",
+   "q": "Wacanen larik geguritan iki!\nGunung ngadeg gagah ing kadohan.\n\nTembung 'gagah' ing larik iku tegese ....",
+   "o": [
+    "Cilik lan ringkih",
+    "Kuwat lan prakosa",
+    "Lemes lan ora duwe daya",
+    "Peteng lan surem"
+   ],
+   "a": 1,
+   "e": "Gagah tegese kuwat lan prakosa."
+  },
+  {
+   "t": "pg",
+   "m": "G",
+   "lv": "C3",
+   "q": "Wacanen bait kaping pindho geguritan iki!\nAlam iki titipane Gusti,\nayo padha reksa lan nglestarekake,\naja nyampah sakarepe,\naja ngethok wit-witan sakarepe.\n\nAmanat utawa pesen bab pelestarian alam ing bait iku yaiku ....",
+   "o": [
+    "Alam kudu dirusak supaya gampang dienggo",
+    "Alam ora penting kanggo manungsa",
+    "Alam kudu dijaga lan dilestarekake",
+    "Alam mung kanggo dolanan"
+   ],
+   "a": 2,
+   "e": "Bait kapindho ngajak njaga lan nglestarekake alam."
+  },
+  {
+   "t": "pg",
+   "m": "G",
+   "lv": "C2",
+   "q": "Istilah 'nggancarake geguritan' tegese ....",
+   "o": [
+    "Nulis geguritan ing buku",
+    "Nyalin geguritan saka buku",
+    "Ngapalake geguritan wae",
+    "Maca geguritan kanthi lancar, cetha, lan nganggo ekspresi"
+   ],
+   "a": 3,
+   "e": "Nggancarake geguritan yaiku maca geguritan kanthi lancar, cetha, lan nganggo ekspresi."
+  },
+  {
+   "t": "pg",
+   "m": "G",
+   "lv": "C1",
+   "q": "Istilah kanggo naik-turune swara, banter-lirihe swara, lan cepet-alone swara nalika maca geguritan yaiku ....",
+   "o": [
+    "Intonasi",
+    "Artikulasi",
+    "Mimik",
+    "Solah bawa"
+   ],
+   "a": 0,
+   "e": "Naik-turun, banter-lirih, lan cepet-alone swara diarani intonasi."
+  },
+  {
+   "t": "pg",
+   "m": "G",
+   "lv": "C1",
+   "q": "Sebutan kanggo gerak awak, tangan, utawa sirah nalika maca geguritan yaiku ....",
+   "o": [
+    "Intonasi",
+    "Artikulasi",
+    "Solah bawa",
+    "Mimik"
+   ],
+   "a": 2,
+   "e": "Gerak awak, tangan, lan sirah nalika maca geguritan diarani solah bawa."
+  },
+  {
+   "t": "fill",
+   "m": "U",
+   "lv": "C1",
+   "q": "Unsur kang mbangun crita saka njero, kayata tema, tokoh, alur, latar, lan amanat diarani unsur ....",
+   "a": [
+    "intrinsik",
+    "unsur intrinsik"
+   ],
+   "e": "Unsur kang ana ing njero crita diarani unsur intrinsik."
+  },
+  {
+   "t": "fill",
+   "m": "L",
+   "lv": "C1",
+   "q": "Piwulang becik utawa nasihat kang kinandhut ing crita legenda diarani ....",
+   "a": [
+    "amanat",
+    "pesen",
+    "pesen moral",
+    "wewarah"
+   ],
+   "e": "Piwulang becik ing crita diarani amanat."
+  },
+  {
+   "t": "fill",
+   "m": "L",
+   "lv": "C1",
+   "q": "Tokoh ing dongeng fabel yaiku ....",
+   "a": [
+    "kewan",
+    "kewan-kewan",
+    "hewan"
+   ],
+   "e": "Dongeng fabel tokohe kewan, dene legenda nyritakake asal-usul panggonan utawa kedadeyan."
+  },
+  {
+   "t": "fill",
+   "m": "L",
+   "lv": "C1",
+   "q": "Punakawan dumadi saka ... paraga.",
+   "a": [
+    "papat",
+    "4",
+    "empat"
+   ],
+   "e": "Punakawan dumadi saka papat paraga: Semar, Gareng, Petruk, lan Bagong."
+  },
+  {
+   "t": "fill",
+   "m": "L",
+   "lv": "C1",
+   "q": "Punakawan tansah menehi pitutur kang ....",
+   "a": [
+    "becik",
+    "bener",
+    "apik"
+   ],
+   "e": "Punakawan tansah menehi pitutur kang becik marang para ksatriya."
+  },
+  {
+   "t": "fill",
+   "m": "T",
+   "lv": "C1",
+   "q": "Tembang Maskumambang kalebu tembang ....",
+   "a": [
+    "macapat",
+    "tembang macapat",
+    "tembang cilik",
+    "cilik"
+   ],
+   "e": "Maskumambang kalebu tembang macapat."
+  },
+  {
+   "t": "fill",
+   "m": "T",
+   "lv": "C1",
+   "q": "Tembang Maskumambang nduweni watak ....",
+   "a": [
+    "sedhih",
+    "sedih",
+    "prihatin",
+    "nelangsa"
+   ],
+   "e": "Watak tembang Maskumambang yaiku sedhih, prihatin, lan nelangsa."
+  },
+  {
+   "t": "fill",
+   "m": "T",
+   "lv": "C1",
+   "q": "Aturan jumlah suku kata ing saben gatra tembang diarani ....",
+   "a": [
+    "guru wilangan"
+   ],
+   "e": "Aturan jumlah suku kata saben gatra diarani guru wilangan."
+  },
+  {
+   "t": "fill",
+   "m": "G",
+   "lv": "C1",
+   "q": "Wong kang ngarang geguritan diarani ....",
+   "a": [
+    "panggurit",
+    "penggurit"
+   ],
+   "e": "Wong kang ngarang geguritan diarani panggurit."
+  },
+  {
+   "t": "fill",
+   "m": "G",
+   "lv": "C1",
+   "q": "Cethane pangucapan aksara vokal lan konsonan nalika maca geguritan diarani ....",
+   "a": [
+    "artikulasi"
+   ],
+   "e": "Cethane pangucapan aksara diarani artikulasi."
+  },
+  {
+   "t": "essay",
+   "m": "L",
+   "lv": "C2",
+   "q": "Jlentrehna pangertene crita legenda kanthi lengkap!",
+   "g": "Crita legenda yaiku crita rakyat kang nyritakake asal-usul sawijining panggonan, tokoh, utawa kedadeyan. Crita iku dianggep tau kelakon lan ana gegayutane karo panggonan kang nyata. Contone Legenda Jaka Poleng. Kalimat siswa kena beda."
+  },
+  {
+   "t": "essay",
+   "m": "L",
+   "lv": "C1",
+   "q": "Sebutna patang paraga Punakawan ing pewayangan Jawa kanthi lengkap!",
+   "g": "Semar, Gareng, Petruk, lan Bagong."
+  },
+  {
+   "t": "essay",
+   "m": "T",
+   "lv": "C3",
+   "q": "Wacanen bait kaping pindho tembang Maskumambang iki!\nMarang wong tuwa kudu sopan lan bekti,\ntembung kang prasaja,\nandhap asor, ngati-ati,\ntata krama kang utama.\n\nJlentrehna isi piwulang luhur bab tata krama ing tembang iku!",
+   "g": "Marang wong tuwa kudu sopan lan bekti; nganggo tembung kang prasaja lan alus; andhap asor lan ngati-ati ing solah bawa. Tata krama iku kang utama. Jawaban liyane kang trep ditampa."
+  },
+  {
+   "t": "essay",
+   "m": "G",
+   "lv": "C2",
+   "q": "Sebutna telung unsur intrinsik kang mbangun teks geguritan!",
+   "g": "Conto: tema, diksi (pilihan tembung), imaji (pangimaji), rima (purwakanthi), majas, tipografi, lan amanat. Ditampa telung unsur kang bener."
+  },
+  {
+   "t": "essay",
+   "m": "G",
+   "lv": "C3",
+   "q": "Gawea geguritan sederhana paling sethithik 4 larik kanthi tema 'Sekolahku'!",
+   "g": "Rubrik: (1) paling sethithik 4 larik; (2) trep karo tema Sekolahku; (3) nganggo pilihan tembung kang santun lan narik; (4) ana pesen utawa rasa kang bisa dirasakake. Isi bebas, ora kudu padha karo conto."
+  }
+ ]
+}
