@@ -1,0 +1,525 @@
+{
+ "id": "pai5",
+ "nama": "Pendidikan Agama Islam dan Budi Pekerti",
+ "mapel": "Pendidikan Agama Islam dan Budi Pekerti",
+ "ikon": "🕌",
+ "kelas": 5,
+ "waktu": 60,
+ "materi": {
+  "A": "Surah Al-'Ashr dan hukum mim sukun",
+  "H": "Asmaul Husna",
+  "D": "Doa dan tawakal",
+  "P": "Puasa",
+  "M": "Hijrah dan masyarakat Madinah"
+ },
+ "q": [
+  {
+   "t": "pg",
+   "m": "A",
+   "lv": "C1",
+   "q": "Penulisan lafadz surah Al Ashr ayat pertama yang tepat adalah ....",
+   "o": [
+    "wal a'shr",
+    "wal a'sr",
+    "wal a'syr",
+    "wal a'tsr"
+   ],
+   "a": 0,
+   "e": "Ayat pertama surah Al-'Ashr dibaca wal 'ashr (huruf shad)."
+  },
+  {
+   "t": "pg",
+   "m": "A",
+   "lv": "C1",
+   "q": "Pada surah Al Ashr terdapat lafadz (خُسْرٍ) yang artinya ....",
+   "o": [
+    "kejelekan",
+    "keburukan",
+    "kerugian",
+    "kebaikan"
+   ],
+   "a": 2,
+   "e": "Lafadz khusr dalam surah Al-'Ashr artinya kerugian."
+  },
+  {
+   "t": "pg",
+   "m": "A",
+   "lv": "C2",
+   "q": "Perhatikan potongan ayat berikut! الَّذِينَ هُمْ يُرَاءُونَ Hukum bacaan mim sukun pada lafadz di atas adalah ....",
+   "o": [
+    "ikhfa syafawi",
+    "idzhar syafawi",
+    "idghom bighunah",
+    "idghom mitslain"
+   ],
+   "a": 1,
+   "e": "Mim sukun pada هُمْ bertemu huruf ya, dibaca idzhar syafawi."
+  },
+  {
+   "t": "pg",
+   "m": "A",
+   "lv": "C2",
+   "q": "Perhatikan pernyataan berikut ini! (1) diturunkan di Madinah (2) terdapat dalam juz ke 30 (3) terdiri dari 3 ayat (4) dalam Al Qur'an urutan surah ke 104 (5) mengajarkan agar memanfaatkan waktu. Pernyataan yang sesuai dengan surah Al Ashr adalah ....",
+   "o": [
+    "1, 2 dan 3",
+    "1, 3 dan 5",
+    "2, 3 dan 4",
+    "2, 3 dan 5"
+   ],
+   "a": 3,
+   "e": "Al-'Ashr surah Makkiyah, juz 30, 3 ayat, urutan ke-103, mengajarkan memanfaatkan waktu."
+  },
+  {
+   "t": "pg",
+   "m": "A",
+   "lv": "C3",
+   "q": "Di bawah ini perilaku yang sesuai dengan kandungan surah Al Asr adalah ....",
+   "o": [
+    "membakar lahan hutan untuk dijadikan perkebunan",
+    "mencari ikan disungai dengan menggunakan strum",
+    "menasihati teman yang bolos sekolah",
+    "menyisihkan uang jajan untuk ditabung"
+   ],
+   "a": 2,
+   "e": "Al-'Ashr memerintahkan saling menasihati dalam kebenaran."
+  },
+  {
+   "t": "pg",
+   "m": "H",
+   "lv": "C1",
+   "q": "Di bawah ini pengertian asmaul husna yang tepat adalah ....",
+   "o": [
+    "nama-nama indah Allah yang mencerminkan kehendak-Nya dan terdapat dalam kitab-kitab Allah Swt.",
+    "nama-nama indah Allah yang disampaikan kepada Nabi Muhammad dan terdapat dalam kitab-kitab Allah Swt.",
+    "nama-nama indah Allah yang menunjukan kekuatan-Nya dan terdapat dalam kitab-kitab Allah Swt.",
+    "nama-nama indah Allah yang mencerminkan sifat-sifat-Nya dan terdapat dalam Al Qur'an."
+   ],
+   "a": 3,
+   "e": "Asmaul husna adalah nama-nama indah Allah yang mencerminkan sifat-Nya, terdapat dalam Al-Qur'an."
+  },
+  {
+   "t": "pg",
+   "m": "H",
+   "lv": "C2",
+   "q": "Perhatikan tabel berikut! Asmaul husna: (1) Al Halim, (2) Asy Syakur, (3) Al Hakim, (4) Al Wadud. Arti: (A) Maha Mengasihi, (B) Maha Penyantun, (C) Maha Menghargai, (D) Maha Bijaksana. Pasangan asmaul husna dan arti yang sesuai adalah ....",
+   "o": [
+    "1:A, 2:B, 3:C dan 4:D",
+    "1:A, 2:B, 3:D dan 4:C",
+    "1:B, 2:C, 3:D dan 4:A",
+    "1:B, 2:C, 3:A dan 4:D"
+   ],
+   "a": 2,
+   "e": "Al Halim: Maha Penyantun; Asy Syakur: Maha Menghargai; Al Hakim: Maha Bijaksana; Al Wadud: Maha Mengasihi."
+  },
+  {
+   "t": "pg",
+   "m": "H",
+   "lv": "C3",
+   "q": "Sebelum berbuat kita harus memikirkan dampak baik dan buruknya perbuatan itu. Hal ini sesuai dengan penerapan asmaul husna ....",
+   "o": [
+    "Al Halim",
+    "Asy Syakur",
+    "Al Hakim",
+    "Al Wadud"
+   ],
+   "a": 2,
+   "e": "Al Hakim (Maha Bijaksana): bertindak dengan bijak dan penuh pertimbangan."
+  },
+  {
+   "t": "pg",
+   "m": "H",
+   "lv": "C3",
+   "q": "Di bawah ini perilaku yang meneladani asmaul husna Asy Syakur adalah ....",
+   "o": [
+    "memaafkan kesalahan orang lain",
+    "bersyukur atas nikmat Allah Swt.",
+    "menghibur teman yang sedang sedih",
+    "menyelesaikan masalah dengan tenang"
+   ],
+   "a": 1,
+   "e": "Asy Syakur (Maha Mensyukuri): diteladani dengan bersyukur."
+  },
+  {
+   "t": "pg",
+   "m": "H",
+   "lv": "C4",
+   "q": "Perhatikan pernyataan berikut! (1) menyayangi anggota keluarga (2) membantu teman yang kesulitan (3) menyayangi hewan dan tumbuhan (4) mengucapkan terima kasih atas bantuan orang lain. Perilaku yang sesuai dengan meneladani terhadap asmaul husna Al Wadud adalah ....",
+   "o": [
+    "1, 2, dan 3",
+    "1, 2, dan 4",
+    "1, 3, dan 4",
+    "2, 3, dan 4"
+   ],
+   "a": 0,
+   "e": "Al Wadud (Maha Mengasihi): menyayangi sesama makhluk. Nomor 4 meneladani Asy Syakur."
+  },
+  {
+   "t": "pg",
+   "m": "D",
+   "lv": "C2",
+   "q": "Perhatikan potongan ayat berikut! وَقَالَ رَبُّكُمُ ادْعُونِيٓ أَسْتَجِبْ لَكُمْ Ayat di atas merupakan perintah untuk ....",
+   "o": [
+    "berdzikir",
+    "berdo'a",
+    "berihtiar",
+    "berserah diri"
+   ],
+   "a": 1,
+   "e": "Ayat itu artinya: Berdoalah kepada-Ku, niscaya Aku perkenankan bagimu."
+  },
+  {
+   "t": "pg",
+   "m": "D",
+   "lv": "C1",
+   "q": "Kita boleh berdo'a kapan saja, tetapi waktu yang sangat baik untuk berdoa adalah ....",
+   "o": [
+    "setelah shalat fardhu",
+    "setelah memberi sedekah jariyah",
+    "setelah usia sudah tua",
+    "setelah orang tua meninggal"
+   ],
+   "a": 0,
+   "e": "Setelah shalat fardhu termasuk waktu mustajab untuk berdoa."
+  },
+  {
+   "t": "pg",
+   "m": "D",
+   "lv": "C1",
+   "q": "Setelah berusaha dan berdo'a, kita serahkan hasilnya kepada Allah Swt. Upaya seperti ini sering disebut ....",
+   "o": [
+    "tawadhu",
+    "tasamuh",
+    "taqwa",
+    "tawakal"
+   ],
+   "a": 3,
+   "e": "Tawakal: berserah diri kepada Allah setelah berusaha dan berdoa."
+  },
+  {
+   "t": "pg",
+   "m": "D",
+   "lv": "C3",
+   "q": "Didin memiliki teman yang enggan berdo'a sebelum belajar karena menganggap do'a tidak mempengaruhi hasil ujian. Tindakan terbaik yang dapat dilakukan Didin adalah ....",
+   "o": [
+    "membiarkan temannya karena menganggap do'a tidak penting",
+    "memarahi temannya karena termasuk penistaan agama",
+    "menjauhi temannya karena akan berdampak buruk",
+    "menasihatinya dengan santun bahwa do'a dibarengi dengan usaha belajar"
+   ],
+   "a": 3,
+   "e": "Menasihati dengan santun adalah sikap terbaik; doa disertai usaha."
+  },
+  {
+   "t": "pg",
+   "m": "D",
+   "lv": "C4",
+   "q": "Cahyono sering merasa cemas sebelum lomba tenis meja. Guru menasihatinya untuk berdo'a dan bertawakal setelah latihan. Cahyono pun berusaha berlatih dengan rajin, lalu berdoa dan menyerahkan hasilnya kepada Allah Swt. Hikmah yang bisa dipelajari dari sikap Cahyono adalah ....",
+   "o": [
+    "hanya usaha hasilnya akan juara",
+    "do'a dan tawakal membuat hati tenang",
+    "cemas tidak boleh dihilangkan",
+    "dengan tawakal tidak perlu berlatih"
+   ],
+   "a": 1,
+   "e": "Berusaha, berdoa, lalu bertawakal membuat hati tenang."
+  },
+  {
+   "t": "pg",
+   "m": "P",
+   "lv": "C1",
+   "q": "Perintah menjalankan ibadah puasa terdapat dalam Al Qur'an surah ....",
+   "o": [
+    "Al Baqarah ayat 181",
+    "Al Baqarah ayat 182",
+    "Al Baqarah ayat 183",
+    "Al Baqarah ayat 184"
+   ],
+   "a": 2,
+   "e": "Perintah puasa terdapat dalam QS. Al-Baqarah ayat 183."
+  },
+  {
+   "t": "pg",
+   "m": "P",
+   "lv": "C2",
+   "q": "Di bawah ini yang tidak termasuk puasa wajib adalah ....",
+   "o": [
+    "puasa Ramadhan",
+    "puasa qada",
+    "puasa nazar",
+    "puasa arofah"
+   ],
+   "a": 3,
+   "e": "Puasa Arafah termasuk puasa sunah."
+  },
+  {
+   "t": "pg",
+   "m": "P",
+   "lv": "C2",
+   "q": "Perhatikan pernyataan berikut! (1) beragama Islam (2) balig (3) berakal sehat (4) suci dari haid dan nifas (5) menahan diri dari hal-hal yang membatalkan puasa. Pernyataan yang termasuk syarat wajib puasa terdapat pada nomor ....",
+   "o": [
+    "1, 2 dan 3",
+    "2, 3 dan 4",
+    "1, 4 dan 5",
+    "2, 4 dan 5"
+   ],
+   "a": 0,
+   "e": "Syarat wajib puasa: beragama Islam, balig, berakal sehat."
+  },
+  {
+   "t": "pg",
+   "m": "P",
+   "lv": "C1",
+   "q": "Puasa sunah yang dikerjakan pada tanggal 10 Muharram adalah ....",
+   "o": [
+    "puasa tasua",
+    "puasa asyura",
+    "puasa ayyamul bid",
+    "puasa sya'ban"
+   ],
+   "a": 1,
+   "e": "Puasa Asyura dikerjakan tanggal 10 Muharram."
+  },
+  {
+   "t": "pg",
+   "m": "P",
+   "lv": "C1",
+   "q": "Puasa sunah yang keutamaannya meleburkan dosa satu tahun lalu dan satu tahun yang akan datang adalah ....",
+   "o": [
+    "puasa arafah",
+    "puasa asyura",
+    "puasa syawal",
+    "puasa kafarat"
+   ],
+   "a": 0,
+   "e": "Puasa Arafah menghapus dosa setahun lalu dan setahun yang akan datang."
+  },
+  {
+   "t": "pg",
+   "m": "M",
+   "lv": "C1",
+   "q": "Dalam perjalanan menuju Madinah, Nabi Muhammad saw. terlebih dahulu singgah di Quba. Salah satu kegiatan beliau di tempat tersebut adalah ....",
+   "o": [
+    "membuat piagam Madinah",
+    "membangun masjid",
+    "membangun pasar",
+    "mempersaudarakan muhajirin dan ansor"
+   ],
+   "a": 1,
+   "e": "Di Quba Nabi membangun Masjid Quba, masjid pertama dalam Islam."
+  },
+  {
+   "t": "pg",
+   "m": "M",
+   "lv": "C3",
+   "q": "Nabi Muhammad saw. ikut bekerja bersama para sahabat ketika membangun masjid Nabawi. Peristiwa tersebut menunjukan bahwa seorang pemimpin sebaiknya ....",
+   "o": [
+    "menyerahkan seluruh pekerjaan pada anggotanya",
+    "hanya mengawasi pekerjaan orang lain",
+    "memberikan teladan melalui tindakan",
+    "mengerjakan semua pekerjaan sendirian"
+   ],
+   "a": 2,
+   "e": "Pemimpin yang baik memberi teladan lewat tindakan."
+  },
+  {
+   "t": "pg",
+   "m": "M",
+   "lv": "C1",
+   "q": "Nabi Muhammad saw mempersaudarakan kaum Muhajirin dengan kaum Ansor. Pasangan yang sesuai antara persaudaraan kaum Muhajirin dengan kaum Ansor adalah ....",
+   "o": [
+    "Abdurrahman bin Auf dengan Sa'ad bin Rabi'",
+    "Abu Bakar Ash Siddik dengan Itban bin Malik",
+    "Umar bin Khattab dengan Kharijah bin Zuhair",
+    "Usman bin Affan dengan Sa'ad bin Mu'adz"
+   ],
+   "a": 0,
+   "e": "Abdurrahman bin Auf dipersaudarakan dengan Sa'ad bin Rabi'."
+  },
+  {
+   "t": "pg",
+   "m": "M",
+   "lv": "C4",
+   "q": "Masyarakat Madinah terdiri atas berbagai kelompok. Nabi Muhammad saw. membangun kesepakatan bersama melalui Piagam Madinah. Tujuan yang paling sesuai dari tindakan tersebut adalah ....",
+   "o": [
+    "menghilangkan seluruh perbedaan dalam masyarakat",
+    "mengutamakan kepentingan kelompok yang beragama Islam.",
+    "memisahkan setiap kelompok masyarakat",
+    "menciptakan kehidupan yang aman dan rukun"
+   ],
+   "a": 3,
+   "e": "Piagam Madinah bertujuan menciptakan kehidupan aman dan rukun antarkelompok."
+  },
+  {
+   "t": "pg",
+   "m": "M",
+   "lv": "C3",
+   "q": "Di kelas terdapat siswa baru yang belum mempunyai teman. Jika meneladani sikap kaum ansor, tindakan yang tepat adalah ....",
+   "o": [
+    "membiarkannya menyesuaikan diri sendiri",
+    "mengajaknya berteman dan membantunya mengenal lingkungan sekolah",
+    "mencari tahu latar belakangnya barangkali anak nakal",
+    "menjadikannya teman kalau berasal dari keluarga kaya"
+   ],
+   "a": 1,
+   "e": "Kaum Ansar menyambut dan menolong kaum Muhajirin yang baru datang."
+  },
+  {
+   "t": "fill",
+   "m": "A",
+   "lv": "C2",
+   "q": "Surah Al Ashr mengingatkan kita agar menggunakan waktu untuk kegiatan yang ....",
+   "a": [
+    "bermanfaat",
+    "baik",
+    "berguna",
+    "positif"
+   ],
+   "e": "Al-'Ashr mengingatkan agar waktu dipakai untuk hal yang bermanfaat."
+  },
+  {
+   "t": "fill",
+   "m": "A",
+   "lv": "C2",
+   "q": "Huruf mim (م) sukun bertemu dengan huruf (ب) hukum bacaannya adalah ....",
+   "a": [
+    "ikhfa syafawi",
+    "ikhfa safawi",
+    "ikhfa' syafawi"
+   ],
+   "e": "Mim sukun bertemu ba dibaca ikhfa syafawi."
+  },
+  {
+   "t": "fill",
+   "m": "H",
+   "lv": "C1",
+   "q": "Asmaul husna adalah nama-nama Allah Swt. yang indah dan baik yang jumlahnya ada ....",
+   "a": [
+    "99",
+    "sembilan puluh sembilan"
+   ],
+   "e": "Jumlah asmaul husna ada 99."
+  },
+  {
+   "t": "fill",
+   "m": "H",
+   "lv": "C2",
+   "q": "Ketika diejek temannya, Hasyim tetap sabar dan tidak membalas dengan keburukan. Sikap Hasyim mencerminkan keteladanan asmaul husna ....",
+   "a": [
+    "al halim",
+    "al-halim",
+    "halim"
+   ],
+   "e": "Al Halim (Maha Penyantun): sabar dan tidak membalas keburukan."
+  },
+  {
+   "t": "fill",
+   "m": "D",
+   "lv": "C1",
+   "q": "Permohonan atau harapan yang kita sampaikan kepada Allah Swt. disebut ....",
+   "a": [
+    "doa",
+    "do'a",
+    "berdoa"
+   ],
+   "e": "Doa adalah permohonan kepada Allah Swt."
+  },
+  {
+   "t": "fill",
+   "m": "D",
+   "lv": "C1",
+   "q": "Memohon perlindungan kepada Allah Swt. dari godaan setan disebut membaca ....",
+   "a": [
+    "taawudz",
+    "ta'awudz",
+    "ta'awuz",
+    "taawuz",
+    "ta'awwudz",
+    "isti'adzah",
+    "istiadzah"
+   ],
+   "e": "Ta'awudz: a'udzu billahi minasy syaithanir rajim."
+  },
+  {
+   "t": "fill",
+   "m": "P",
+   "lv": "C1",
+   "q": "Allah Swt mewajibkan kita umat islam untuk berpuasa agar kita menjadi pribadi yang ....",
+   "a": [
+    "bertakwa",
+    "bertaqwa",
+    "takwa",
+    "taqwa"
+   ],
+   "e": "Tujuan puasa agar menjadi orang bertakwa (QS. Al-Baqarah: 183)."
+  },
+  {
+   "t": "fill",
+   "m": "P",
+   "lv": "C1",
+   "q": "Waktu yang diharamkan berpuasa adalah tanggal 11, 12 dan 13 Zulhijah, yang kita sebut hari ....",
+   "a": [
+    "tasyrik",
+    "tasyriq",
+    "tasrik"
+   ],
+   "e": "Tanggal 11–13 Zulhijah disebut hari tasyrik."
+  },
+  {
+   "t": "fill",
+   "m": "M",
+   "lv": "C1",
+   "q": "Kota Madinah sebelum Nabi Muhammad saw hijrah namanya ....",
+   "a": [
+    "yatsrib",
+    "yasrib",
+    "yathrib"
+   ],
+   "e": "Nama Madinah sebelum hijrah adalah Yatsrib."
+  },
+  {
+   "t": "fill",
+   "m": "M",
+   "lv": "C1",
+   "q": "Kaum muslimin yang ikut berhijrah bersama Nabi Muhammad saw. disebut kaum ....",
+   "a": [
+    "muhajirin"
+   ],
+   "e": "Kaum Muhajirin adalah muslimin yang hijrah dari Makkah ke Madinah."
+  },
+  {
+   "t": "essay",
+   "m": "A",
+   "lv": "C2",
+   "q": "Artikan ayat di bawah ini! إِنَّ الْإِنْسَانَ لَفِي خُسْرٍ",
+   "g": "Sesungguhnya manusia benar-benar dalam kerugian. (QS. Al-'Ashr: 2)"
+  },
+  {
+   "t": "essay",
+   "m": "H",
+   "lv": "C2",
+   "q": "Sebutkan 3 contoh perilaku meneladani asmaul husna Al Halim!",
+   "g": "Contoh: sabar; tidak mudah marah; memaafkan kesalahan orang lain; tidak membalas ejekan dengan keburukan; santun kepada sesama. Jawaban lain yang sesuai diterima."
+  },
+  {
+   "t": "essay",
+   "m": "D",
+   "lv": "C1",
+   "q": "Tuliskan do'a untuk kedua orang tua!",
+   "g": "Rabbighfirlii wa liwaalidayya warhamhumaa kamaa rabbayaanii shaghiiraa. Artinya: Ya Tuhanku, ampunilah aku dan kedua orang tuaku, dan sayangilah mereka sebagaimana mereka menyayangiku di waktu kecil."
+  },
+  {
+   "t": "essay",
+   "m": "P",
+   "lv": "C2",
+   "q": "Sebutkan hikmah melaksanakan puasa!",
+   "g": "Contoh: menjadi orang bertakwa; melatih sabar dan menahan hawa nafsu; menumbuhkan rasa peduli kepada fakir miskin; melatih disiplin dan jujur; menyehatkan tubuh. Jawaban lain yang sesuai diterima."
+  },
+  {
+   "t": "essay",
+   "m": "M",
+   "lv": "C2",
+   "q": "Sebutkan fungsi masjid Nabawi pada masa nabi Muhammad saw.!",
+   "g": "Contoh: tempat ibadah; tempat belajar/pendidikan; tempat musyawarah; pusat pemerintahan; tempat tinggal sahabat miskin (ahlus suffah); tempat menyelesaikan masalah umat."
+  }
+ ]
+}
