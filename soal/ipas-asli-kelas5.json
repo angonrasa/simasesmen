@@ -1,0 +1,511 @@
+{
+ "id": "ipas5Asli",
+ "nama": "IPAS ASLI",
+ "mapel": "IPAS (asli)",
+ "ikon": "🌏",
+ "kelas": 5,
+ "waktu": 60,
+ "materi": {
+  "G": "Letak geografis dan potensi alam Indonesia",
+  "E": "Kebutuhan dan kegiatan ekonomi",
+  "K": "Ekosistem dan rantai makanan",
+  "L": "Pelestarian lingkungan",
+  "A": "Air dan siklus air"
+ },
+ "q": [
+  {
+   "t": "pg",
+   "m": "G",
+   "lv": "C1",
+   "q": "Indonesia terletak di antara dua benua, yaitu Benua Asia dan Benua Australia, serta di antara dua samudra, yaitu Samudra Hindia dan Samudra Pasifik. Posisi ini menunjukkan letak Indonesia secara ....",
+   "o": [
+    "astronomis",
+    "geografis",
+    "geologis",
+    "topografis"
+   ],
+   "a": 1,
+   "e": "Letak berdasarkan posisi di antara benua dan samudra disebut letak geografis."
+  },
+  {
+   "t": "pg",
+   "m": "G",
+   "lv": "C2",
+   "q": "Perhatikan pernyataan berikut! (1) Memiliki perairan yang luas dan banyak pulau. (2) Sebagian besar penduduknya bekerja di sektor pertanian dan perkebunan. (3) Kaya akan sumber daya laut seperti ikan dan terumbu karang. (4) Memiliki tanah subur akibat banyaknya gunung berapi. Pernyataan yang menjelaskan alasan Indonesia disebut sebagai negara maritim ditunjukkan oleh nomor ....",
+   "o": [
+    "(1) dan (2)",
+    "(1) dan (3)",
+    "(2) dan (4)",
+    "(3) dan (4)"
+   ],
+   "a": 1,
+   "e": "Negara maritim berkaitan dengan laut: perairan luas dan banyak pulau (1) serta kekayaan sumber daya laut (3)."
+  },
+  {
+   "t": "pg",
+   "m": "G",
+   "lv": "C2",
+   "q": "Masyarakat yang tinggal di daerah dataran tinggi pedesaan umumnya memanfaatkannya dengan membuka perkebunan teh atau sayuran. Hal ini menunjukkan bahwa kegiatan ekonomi masyarakat sangat dipengaruhi oleh ....",
+   "o": [
+    "tingkat pendidikan penduduk",
+    "potensi dan kondisi alam setempat",
+    "jumlah bangunan di perkotaan",
+    "kecanggihan sarana transportasi"
+   ],
+   "a": 1,
+   "e": "Dataran tinggi cocok untuk teh dan sayuran, jadi kegiatan ekonomi mengikuti potensi dan kondisi alam setempat."
+  },
+  {
+   "t": "pg",
+   "m": "E",
+   "lv": "C1",
+   "q": "Makanan, pakaian, dan tempat tinggal merupakan hal yang sangat vital bagi manusia untuk bertahan hidup. Kebutuhan tersebut dikelompokkan ke dalam jenis ....",
+   "o": [
+    "kebutuhan sekunder",
+    "kebutuhan tersier",
+    "kebutuhan primer",
+    "kebutuhan tambahan"
+   ],
+   "a": 2,
+   "e": "Sandang, pangan, dan papan adalah kebutuhan primer."
+  },
+  {
+   "t": "pg",
+   "m": "E",
+   "lv": "C1",
+   "q": "Kegiatan menghasilkan barang atau jasa untuk memenuhi kebutuhan masyarakat dinamakan kegiatan produksi. Pihak yang menjalankan kegiatan produksi disebut ....",
+   "o": [
+    "produsen",
+    "distributor",
+    "konsumen",
+    "pengguna"
+   ],
+   "a": 0,
+   "e": "Pelaku kegiatan produksi disebut produsen."
+  },
+  {
+   "t": "pg",
+   "m": "L",
+   "lv": "C3",
+   "q": "Salah satu bentuk kearifan lokal dalam menjaga potensi sumber daya alam adalah dengan memberlakukan aturan tradisi pembatasan tangkapan ikan pada musim tertentu. Tujuan utama dari tradisi tersebut adalah ....",
+   "o": [
+    "mencegah nelayan bekerja setiap hari",
+    "menjaga kelestarian populasi ikan agar tidak punah",
+    "meningkatkan harga jual ikan menjadi sangat mahal",
+    "memberikan kesempatan pedagang besar menguasai pasar"
+   ],
+   "a": 1,
+   "e": "Pembatasan tangkapan memberi waktu ikan berkembang biak sehingga populasinya lestari."
+  },
+  {
+   "t": "pg",
+   "m": "K",
+   "lv": "C2",
+   "q": "Di taman sekolah terdapat rumput, cacing tanah, batu, air, tanah, dan sinar matahari. Yang tergolong komponen abiotik adalah ....",
+   "o": [
+    "rumput dan cacing tanah",
+    "rumput, tanah, dan air",
+    "batu, air, tanah, dan sinar matahari",
+    "cacing tanah dan sinar matahari"
+   ],
+   "a": 2,
+   "e": "Komponen abiotik adalah benda tak hidup: batu, air, tanah, dan sinar matahari."
+  },
+  {
+   "t": "pg",
+   "m": "K",
+   "lv": "C1",
+   "q": "Tumbuhan hijau dapat membuat makanannya sendiri melalui proses fotosintesis dengan bantuan sinar matahari. Dalam ekosistem, tumbuhan hijau berperan sebagai ....",
+   "o": [
+    "konsumen tingkat I",
+    "pengurai / dekomposer",
+    "produsen",
+    "konsumen tingkat II"
+   ],
+   "a": 2,
+   "e": "Makhluk hidup yang membuat makanan sendiri disebut produsen."
+  },
+  {
+   "t": "pg",
+   "m": "K",
+   "lv": "C3",
+   "q": "Perhatikan rantai makanan berikut: Padi → Belalang → Katak → Ular → Elang. Organisme yang bertindak sebagai konsumen tingkat II (sekunder) adalah ....",
+   "o": [
+    "belalang",
+    "katak",
+    "ular",
+    "elang"
+   ],
+   "a": 1,
+   "e": "Padi produsen, belalang konsumen I, katak konsumen II."
+  },
+  {
+   "t": "pg",
+   "m": "K",
+   "lv": "C1",
+   "q": "Jamur dan bakteri tanah berperan penting dalam ekosistem dengan cara menguraikan sisa-sisa makhluk hidup yang telah mati menjadi zat hara tanah. Organisme ini dinamakan ....",
+   "o": [
+    "produsen",
+    "konsumen primer",
+    "dekomposer / pengurai",
+    "predator"
+   ],
+   "a": 2,
+   "e": "Jamur dan bakteri yang menguraikan sisa makhluk hidup adalah dekomposer (pengurai)."
+  },
+  {
+   "t": "pg",
+   "m": "K",
+   "lv": "C4",
+   "q": "Jika populasi katak di persawahan berkurang drastis akibat penggunaan pestisida kimia berlebihan, maka dampak langsung yang akan terjadi pada rantai makanan adalah ....",
+   "o": [
+    "populasi belalang akan meningkat pesat",
+    "hasil panen padi akan semakin melimpah",
+    "populasi ular akan bertambah banyak",
+    "tumbuhan padi berkembang lebih cepat"
+   ],
+   "a": 0,
+   "e": "Katak pemakan belalang; bila katak berkurang, belalang tidak terkendali dan meningkat."
+  },
+  {
+   "t": "pg",
+   "m": "K",
+   "lv": "C1",
+   "q": "Dalam suatu ekosistem hutan terdapat beberapa rantai makanan yang saling berhubungan dan terjalin satu sama lain. Kumpulan dari beberapa rantai makanan disebut ....",
+   "o": [
+    "piramida makanan",
+    "jaring-jaring makanan",
+    "siklus energi",
+    "daur biogeokimia"
+   ],
+   "a": 1,
+   "e": "Gabungan beberapa rantai makanan yang saling terkait adalah jaring-jaring makanan."
+  },
+  {
+   "t": "pg",
+   "m": "K",
+   "lv": "C2",
+   "q": "Pada piramida makanan, organisme yang menempati tingkat trofik paling dasar (bawah) dengan jumlah populasi terbanyak adalah ....",
+   "o": [
+    "konsumen tingkat I",
+    "konsumen tingkat II",
+    "produsen",
+    "pengurai"
+   ],
+   "a": 2,
+   "e": "Dasar piramida makanan diisi produsen dengan jumlah terbanyak."
+  },
+  {
+   "t": "pg",
+   "m": "K",
+   "lv": "C4",
+   "q": "Perburuan liar terhadap harimau di dalam hutan dapat mengganggu keseimbangan ekosistem karena dapat menyebabkan ....",
+   "o": [
+    "populasi hewan pemakan tumbuhan (herbivora) melonjak tidak terkendali",
+    "pepohonan di hutan menjadi semakin rimbun",
+    "makanan untuk hewan herbivora bertambah banyak",
+    "jumlah pengurai di tanah berkurang drastis"
+   ],
+   "a": 0,
+   "e": "Harimau pemangsa; bila hilang, herbivora tidak terkendali jumlahnya."
+  },
+  {
+   "t": "pg",
+   "m": "L",
+   "lv": "C3",
+   "q": "Langkah nyata manusia yang bertujuan untuk menjaga keseimbangan ekosistem dan mencegah kepunahan hewan langka adalah ....",
+   "o": [
+    "mengubah hutan lindung menjadi pemukiman warga",
+    "menggunakan pukat harimau untuk menangkap ikan di laut",
+    "melakukan penanaman kembali (reboisasi) dan membuat cagar alam",
+    "membuang limbah rumah tangga langsung ke aliran sungai"
+   ],
+   "a": 2,
+   "e": "Reboisasi dan cagar alam menjaga habitat dan melindungi hewan langka."
+  },
+  {
+   "t": "pg",
+   "m": "A",
+   "lv": "C1",
+   "q": "Air merupakan sumber kehidupan yang sangat penting bagi makhluk hidup. Bagi tumbuhan, air berfungsi untuk ....",
+   "o": [
+    "bahan baku proses fotosintesis",
+    "tempat mencerna makanan secara mekanik",
+    "menjaga suhu tubuh dari predator",
+    "membentuk zat hijau daun (klorofil)"
+   ],
+   "a": 0,
+   "e": "Air adalah salah satu bahan baku fotosintesis."
+  },
+  {
+   "t": "pg",
+   "m": "A",
+   "lv": "C2",
+   "q": "Air di bumi jumlahnya relatif tetap dan tidak pernah habis meskipun terus-menerus digunakan karena air mengalami ....",
+   "o": [
+    "penguapan tak terbatas",
+    "penyerapan terus-menerus",
+    "siklus (daur) air",
+    "pencairan es kutub"
+   ],
+   "a": 2,
+   "e": "Air terus berputar dalam siklus air sehingga jumlahnya relatif tetap."
+  },
+  {
+   "t": "pg",
+   "m": "A",
+   "lv": "C1",
+   "q": "Ketika kumpulan titik air di awan sudah terlalu berat dan jenuh, air akan jatuh kembali ke permukaan bumi dalam bentuk hujan. Tahapan ini dinamakan ....",
+   "o": [
+    "transpirasi",
+    "presipitasi",
+    "kondensasi",
+    "evaporasi"
+   ],
+   "a": 1,
+   "e": "Jatuhnya air dari awan ke bumi disebut presipitasi."
+  },
+  {
+   "t": "pg",
+   "m": "A",
+   "lv": "C1",
+   "q": "Air hujan yang jatuh ke permukaan tanah sebagian akan meresap ke dalam tanah melalui pori-pori tanah. Proses penyerapan air ini dinamakan ....",
+   "o": [
+    "presipitasi",
+    "infiltrasi",
+    "evaporasi",
+    "kondensasi"
+   ],
+   "a": 1,
+   "e": "Peresapan air ke dalam tanah disebut infiltrasi."
+  },
+  {
+   "t": "pg",
+   "m": "A",
+   "lv": "C2",
+   "q": "Urutan siklus air yang benar dari awal penguapan hingga meresap ke dalam tanah adalah ....",
+   "o": [
+    "kondensasi → evaporasi → presipitasi → infiltrasi",
+    "evaporasi → kondensasi → presipitasi → infiltrasi",
+    "presipitasi → evaporasi → infiltrasi → kondensasi",
+    "infiltrasi → presipitasi → kondensasi → evaporasi"
+   ],
+   "a": 1,
+   "e": "Urutan: evaporasi, kondensasi, presipitasi, infiltrasi."
+  },
+  {
+   "t": "pg",
+   "m": "A",
+   "lv": "C1",
+   "q": "Air yang aman dan layak digunakan untuk memasak dan minum sehari-hari harus memenuhi kriteria fisik air bersih, yaitu ....",
+   "o": [
+    "berwarna keruh, berbau, manis, dan terasa asin",
+    "jernih, tidak berbau, dan tidak berasa (tawar)",
+    "berwarna kekuningan dan berbau lumpur",
+    "mengandung endapan dan terasa agak asam"
+   ],
+   "a": 1,
+   "e": "Ciri fisik air bersih: jernih, tidak berbau, dan tidak berasa."
+  },
+  {
+   "t": "pg",
+   "m": "A",
+   "lv": "C4",
+   "q": "Di kawasan perkotaan yang padat, sebagian besar permukaan tanah tertutupi oleh aspal dan beton. Dampak buruk kondisi tersebut terhadap siklus air adalah ....",
+   "o": [
+    "proses penguapan air laut terhenti total",
+    "daerah resapan air berkurang sehingga cadangan air tanah menipis",
+    "curah hujan meningkat sangat tinggi sepanjang tahun",
+    "air sungai menjadi jernih secara alami"
+   ],
+   "a": 1,
+   "e": "Aspal dan beton menghalangi infiltrasi sehingga air tanah menipis."
+  },
+  {
+   "t": "pg",
+   "m": "A",
+   "lv": "C3",
+   "q": "Salah satu tindakan hemat air bersih yang dapat kita biasakan di lingkungan sekolah dan rumah adalah ....",
+   "o": [
+    "membiarkan keran air terus menyala saat menggosok gigi",
+    "mematikan keran air rapat-rapat setelah selesai digunakan",
+    "menggunakan air bersih secara berlebihan untuk mencuci sepeda setiap hari",
+    "membuang-buang air di kamar mandi saat bermain air"
+   ],
+   "a": 1,
+   "e": "Mematikan keran setelah dipakai menghemat air."
+  },
+  {
+   "t": "pg",
+   "m": "A",
+   "lv": "C1",
+   "q": "Proses penyerapan air hujan ke dalam pori-pori tanah yang berguna untuk menjaga ketersediaan air tanah disebut ....",
+   "o": [
+    "evaporasi",
+    "infiltrasi",
+    "kondensasi",
+    "sublimasi"
+   ],
+   "a": 1,
+   "e": "Penyerapan air hujan ke dalam tanah disebut infiltrasi."
+  },
+  {
+   "t": "pg",
+   "m": "A",
+   "lv": "C3",
+   "q": "Pada pembuatan alat penjernihan air sederhana dari bahan alam, penggunaan bahan pasir dan kerikil bertujuan untuk ....",
+   "o": [
+    "memberikan rasa manis pada air minum",
+    "menyaring kotoran dan lumpur yang terikut dalam air keruh",
+    "mengubah air biasa menjadi uap air dengan cepat",
+    "mendorong air agar menguap ke udara"
+   ],
+   "a": 1,
+   "e": "Pasir dan kerikil berfungsi sebagai penyaring kotoran dan lumpur."
+  },
+  {
+   "t": "fill",
+   "m": "G",
+   "lv": "C1",
+   "q": "Garis khayal mendatar yang melingkari bumi dan membagi bumi menjadi belahan utara dan selatan serta menyebabkan Indonesia beriklim tropis dinamakan garis ....",
+   "a": [
+    "khatulistiwa",
+    "katulistiwa",
+    "ekuator",
+    "equator"
+   ],
+   "e": "Garis khatulistiwa (ekuator) membagi bumi menjadi belahan utara dan selatan."
+  },
+  {
+   "t": "fill",
+   "m": "E",
+   "lv": "C1",
+   "q": "Orang atau lembaga yang bertugas menyalurkan barang dan jasa dari produsen kepada konsumen disebut ....",
+   "a": [
+    "distributor",
+    "penyalur"
+   ],
+   "e": "Distributor menyalurkan barang dari produsen ke konsumen."
+  },
+  {
+   "t": "fill",
+   "m": "K",
+   "lv": "C1",
+   "q": "Komponen dalam ekosistem yang terdiri dari benda-benda tak hidup seperti udara, air, tanah, dan cahaya matahari disebut komponen ....",
+   "a": [
+    "abiotik",
+    "a-biotik"
+   ],
+   "e": "Benda tak hidup dalam ekosistem adalah komponen abiotik."
+  },
+  {
+   "t": "fill",
+   "m": "K",
+   "lv": "C1",
+   "q": "Makhluk hidup yang tidak mampu membuat makanannya sendiri dan memperoleh energi dari mengonsumsi organisme lain dinamakan ....",
+   "a": [
+    "konsumen",
+    "heterotrof"
+   ],
+   "e": "Makhluk hidup yang makan organisme lain disebut konsumen."
+  },
+  {
+   "t": "fill",
+   "m": "K",
+   "lv": "C1",
+   "q": "Peristiwa makan dan dimakan antar makhluk hidup dengan urutan dan arah tertentu dinamakan ....",
+   "a": [
+    "rantai makanan"
+   ],
+   "e": "Peristiwa makan dan dimakan berurutan disebut rantai makanan."
+  },
+  {
+   "t": "fill",
+   "m": "K",
+   "lv": "C2",
+   "q": "Sumber energi paling utama bagi seluruh proses kehidupan dan pembentukan makanan (fotosintesis) di bumi adalah ....",
+   "a": [
+    "matahari",
+    "cahaya matahari",
+    "sinar matahari"
+   ],
+   "e": "Matahari adalah sumber energi utama di bumi."
+  },
+  {
+   "t": "fill",
+   "m": "A",
+   "lv": "C1",
+   "q": "Penguapan air yang terjadi dari jaringan tubuh tumbuhan hidup ke atmosfer dinamakan ....",
+   "a": [
+    "transpirasi"
+   ],
+   "e": "Penguapan lewat tumbuhan disebut transpirasi."
+  },
+  {
+   "t": "fill",
+   "m": "A",
+   "lv": "C1",
+   "q": "Air hujan yang meresap ke dalam tanah dan tersimpan di bawah permukaan tanah dinamakan ....",
+   "a": [
+    "air tanah"
+   ],
+   "e": "Air yang tersimpan di bawah permukaan tanah disebut air tanah."
+  },
+  {
+   "t": "fill",
+   "m": "A",
+   "lv": "C1",
+   "q": "Peristiwa jatuhnya titik-titik air dalam bentuk hujan dari awan menuju ke permukaan bumi dinamakan ....",
+   "a": [
+    "presipitasi"
+   ],
+   "e": "Jatuhnya air dari awan ke bumi disebut presipitasi."
+  },
+  {
+   "t": "fill",
+   "m": "L",
+   "lv": "C1",
+   "q": "Penanaman kembali hutan yang gundul atau rusak agar dapat berfungsi kembali sebagai daerah resapan air dinamakan ....",
+   "a": [
+    "reboisasi",
+    "reforestasi"
+   ],
+   "e": "Penanaman kembali hutan gundul disebut reboisasi."
+  },
+  {
+   "t": "essay",
+   "m": "G",
+   "lv": "C2",
+   "q": "Sebutkan 3 (tiga) keuntungan dari letak geografis Kabupaten Brebes berdasarkan kenampakan alamnya!",
+   "g": "Contoh: dataran rendah yang subur cocok untuk pertanian (padi, bawang merah); wilayah pantai/laut utara memberi hasil perikanan dan tambak; dataran tinggi di selatan sejuk untuk perkebunan, sayuran, dan wisata alam; berada di jalur transportasi pantai utara sehingga memudahkan perdagangan. Jawaban lain yang sesuai diterima."
+  },
+  {
+   "t": "essay",
+   "m": "E",
+   "lv": "C2",
+   "q": "Jelaskan 3 (tiga) tahapan utama dalam proses kegiatan ekonomi secara berurutan beserta fungsinya!",
+   "g": "1) Produksi: kegiatan menghasilkan barang atau jasa. 2) Distribusi: kegiatan menyalurkan barang atau jasa dari produsen ke konsumen. 3) Konsumsi: kegiatan menggunakan barang atau jasa untuk memenuhi kebutuhan."
+  },
+  {
+   "t": "essay",
+   "m": "K",
+   "lv": "C4",
+   "q": "Jelaskan dampak negatif yang akan terjadi pada jaring-jaring makanan dan keseimbangan ekosistem hutan apabila manusia melakukan pembakaran hutan secara liar!",
+   "g": "Contoh: tumbuhan (produsen) hangus sehingga makanan herbivora hilang; hewan mati atau kehilangan habitat sehingga rantai dan jaring-jaring makanan terputus; populasi hewan tidak seimbang dan sebagian terancam punah; pengurai dan kesuburan tanah rusak; keseimbangan ekosistem terganggu. Jawaban lain yang sesuai diterima."
+  },
+  {
+   "t": "essay",
+   "m": "A",
+   "lv": "C2",
+   "q": "Jelaskan 4 (empat) tahapan utama dalam siklus air secara berurutan beserta penjelasan singkatnya!",
+   "g": "1) Evaporasi: air laut, sungai, dan danau menguap karena panas matahari. 2) Kondensasi: uap air mendingin dan berubah menjadi titik-titik air membentuk awan. 3) Presipitasi: titik air di awan jatuh ke bumi sebagai hujan. 4) Infiltrasi: air hujan meresap ke dalam tanah menjadi air tanah."
+  },
+  {
+   "t": "essay",
+   "m": "A",
+   "lv": "C3",
+   "q": "Tuliskan 3 (tiga) tindakan nyata yang dapat kamu lakukan sebagai siswa sekolah dasar untuk menghemat dan menjaga ketersediaan air bersih di lingkungan rumah maupun sekolah!",
+   "g": "Contoh: mematikan keran setelah dipakai; memakai air secukupnya saat mandi dan mencuci; segera melapor bila ada pipa atau keran bocor; menampung air hujan untuk menyiram tanaman; tidak membuang sampah ke sungai; menanam pohon. Jawaban lain yang sesuai diterima."
+  }
+ ]
+}

@@ -1,0 +1,520 @@
+{
+ "id": "jawa5Asli",
+ "nama": "BAHASA JAWA ASLI",
+ "mapel": "Bahasa Jawa (asli)",
+ "ikon": "📜",
+ "kelas": 5,
+ "waktu": 60,
+ "materi": {
+  "J": "Crita legendha lan unsur crita",
+  "P": "Wayang Punakawan",
+  "M": "Tembang Macapat Maskumambang",
+  "G": "Geguritan"
+ },
+ "q": [
+  {
+   "t": "pg",
+   "m": "J",
+   "lv": "C4",
+   "q": "Wacanen teks iki!\nLegenda Jaka Poleng\nJaka Poleng yaiku sawijining abdi dalem ing Kadipaten Brebes jaman pamarentahane Kanjeng Adipati Arya Suralaya. Jejibahane yaiku ngopeni jaran bupati sing aran Kyai Gendheng. Sawijining dina, Jaka Poleng ora sengaja mangan godhong wit sembukan ing ara-ara. Kaelokan teka, awake Jaka Poleng sanalika dadi ora katon dening pandelenge manungsa.\nSanadyan ragane ora katon, Jaka Poleng ora tau nggunakake kasekten kuwi kanggo nyolong, tumindak culika, utawa gawe gendra. Dheweke tetep tulus ngresiki gedhongan jaran, menehi pakan, lan njaga keamanan pendhapa saka telik sandi (mata-mata) mungsuh kanthi nuthuk bendhe pusaka nganti mungsuh padha wedi lan mlayu. Dheweke tansah nganggo sarung kothak ireng-putih (kain poleng) sing dadi pralambang tekad njaga keadilan antarane bab bener lan luput.\n\nApa bukti sing nuduhake yen Jaka Poleng nduweni watak jujur lan tanggung jawab senadyan ragane ora katon yaiku ....",
+   "o": [
+    "Dheweke golek godhong sembukan liyane kanggo dipangan bareng prajurit",
+    "Dheweke tetep ngopeni jaran lan njaga pendhapa tanpa nggunakake kaluwihane kanggo tumindak ala",
+    "Dheweke milih lunga ninggalake Brebes amarga rumangsa isin karo kahanane",
+    "Dheweke njaluk ganjaran pangkat prajurit dhuwur marang Adipati Arya Suralaya"
+   ],
+   "a": 1,
+   "e": "Jaka Poleng tetap bertugas dan tidak menyalahgunakan kesaktiannya."
+  },
+  {
+   "t": "pg",
+   "m": "J",
+   "lv": "C3",
+   "q": "Wacanen teks iki!\nLegenda Jaka Poleng\nJaka Poleng yaiku sawijining abdi dalem ing Kadipaten Brebes jaman pamarentahane Kanjeng Adipati Arya Suralaya. Jejibahane yaiku ngopeni jaran bupati sing aran Kyai Gendheng. Sawijining dina, Jaka Poleng ora sengaja mangan godhong wit sembukan ing ara-ara. Kaelokan teka, awake Jaka Poleng sanalika dadi ora katon dening pandelenge manungsa.\nSanadyan ragane ora katon, Jaka Poleng ora tau nggunakake kasekten kuwi kanggo nyolong, tumindak culika, utawa gawe gendra. Dheweke tetep tulus ngresiki gedhongan jaran, menehi pakan, lan njaga keamanan pendhapa saka telik sandi (mata-mata) mungsuh kanthi nuthuk bendhe pusaka nganti mungsuh padha wedi lan mlayu. Dheweke tansah nganggo sarung kothak ireng-putih (kain poleng) sing dadi pralambang tekad njaga keadilan antarane bab bener lan luput.\n\nTaktik Jaka Poleng nuthuk bendhe pusaka nganti gawe girise mungsuh nuduhake kapinterane yaiku ....",
+   "o": [
+    "ngalahake mungsuh nganggo perang psikologis tanpa kudu numpahake getih",
+    "pamer kasekten supaya diajeni dening kabeh abdi dalem kadipaten",
+    "njaluk tulung marang wadyabala gaib saka ara-ara brebes",
+    "nuduhake rasa wedi amarga ora nduweni gegaman kanggo perang"
+   ],
+   "a": 0,
+   "e": "Musuh takut dan lari karena suara bende, tanpa pertumpahan darah."
+  },
+  {
+   "t": "pg",
+   "m": "J",
+   "lv": "C4",
+   "q": "Wacanen teks iki!\nLegenda Jaka Poleng\nJaka Poleng yaiku sawijining abdi dalem ing Kadipaten Brebes jaman pamarentahane Kanjeng Adipati Arya Suralaya. Jejibahane yaiku ngopeni jaran bupati sing aran Kyai Gendheng. Sawijining dina, Jaka Poleng ora sengaja mangan godhong wit sembukan ing ara-ara. Kaelokan teka, awake Jaka Poleng sanalika dadi ora katon dening pandelenge manungsa.\nSanadyan ragane ora katon, Jaka Poleng ora tau nggunakake kasekten kuwi kanggo nyolong, tumindak culika, utawa gawe gendra. Dheweke tetep tulus ngresiki gedhongan jaran, menehi pakan, lan njaga keamanan pendhapa saka telik sandi (mata-mata) mungsuh kanthi nuthuk bendhe pusaka nganti mungsuh padha wedi lan mlayu. Dheweke tansah nganggo sarung kothak ireng-putih (kain poleng) sing dadi pralambang tekad njaga keadilan antarane bab bener lan luput.\n\nPesen moral saka kain corak poleng (kothak ireng-putih) sing diagem dening Jaka Poleng manawa diterapake marang murid ing sekolah yaiku ....",
+   "o": [
+    "milih-milih kanca dolanan mung karo bocah sing sragame resik",
+    "murid kudu adil, bisa mbedakake lan milih tumindak sing bener tinimbang tumindak salah",
+    "murid kudu nganggo sarung ireng-putih saben dina supaya katon sopan",
+    "murid kudu nduweni kasekten gaib supaya ora diganggu dening kanca liyane"
+   ],
+   "a": 1,
+   "e": "Kain poleng melambangkan tekad membedakan yang benar dan salah."
+  },
+  {
+   "t": "pg",
+   "m": "P",
+   "lv": "C2",
+   "q": "Wacanen pethikan teks iki!\nIng jagad pakeliran wayang purwa, Punakawan iku abdine para ksatria sing duwe watak becik, mligine Pandhawa. Tembung Punakawan asale saka tembung puna sing tegese padhang utawa cetha, lan kawan sing tegese kanca utawa sedulur. Punakawan cacahe ana papat, yaiku Semar minangka bapak, sarta telung anake yaiku Gareng, Petruk, lan Bagong. Senadyan status sosial utawa pangkate mung dadi batur utawa abdi, Punakawan kerep dadi pamong sing menehi pituduh, pitedah luhur, lan panglipur nalika bendarane nandhang susah.\n\nTembung Punakawan nduweni teges filosofis yaiku ....",
+   "o": [
+    "kanca utawa sedulur sing aweh pepadhang lan pitedah becik",
+    "prajurit kraton sing tugase maju perang ing ngarep dhewe",
+    "abdi dalem sing tugase mung ngguyu lan golek pangan",
+    "ksatria sing nduweni gegaman lan pusaka paling sekti"
+   ],
+   "a": 0,
+   "e": "Puna berarti terang, kawan berarti teman atau saudara."
+  },
+  {
+   "t": "pg",
+   "m": "P",
+   "lv": "C2",
+   "q": "Wacanen pethikan teks iki!\nIng jagad pakeliran wayang purwa, Punakawan iku abdine para ksatria sing duwe watak becik, mligine Pandhawa. Tembung Punakawan asale saka tembung puna sing tegese padhang utawa cetha, lan kawan sing tegese kanca utawa sedulur. Punakawan cacahe ana papat, yaiku Semar minangka bapak, sarta telung anake yaiku Gareng, Petruk, lan Bagong. Senadyan status sosial utawa pangkate mung dadi batur utawa abdi, Punakawan kerep dadi pamong sing menehi pituduh, pitedah luhur, lan panglipur nalika bendarane nandhang susah.\n\nSenadyan status pangkate mung dadi batur, Punakawan diajeni banget dening para Pandhawa amarga ....",
+   "o": [
+    "Punakawan nduweni bandha dunya sing akeh banget",
+    "kerep menehi pitutur luhur, pituduh bener, lan dadi pamong sejati",
+    "pinter nyiapake panganan lan ngresiki njero kraton",
+    "kabeh awake Punakawan nduweni rupa sing bagus lan gagah"
+   ],
+   "a": 1,
+   "e": "Punakawan dihormati karena menjadi pamong dan pemberi nasihat."
+  },
+  {
+   "t": "pg",
+   "m": "P",
+   "lv": "C3",
+   "q": "Gatekna ciri-ciri fisik paraga Punakawan ing ngisor iki!\n1. Awake lemu bunder, mripate kiyer-kiyer, lan duwe kuncung putih ing sirahe.\n2. Tangane mburi nggegem pralambang nyimpen kabecikan, tangane ngarep nuding pitedah bener.\n3. Satemene dhuwur derajate, yaiku panjelmaan saka dewa (Batara Ismaya).\nParaga Punakawan sing trep karo ciri-ciri kasebut yaiku ....",
+   "o": [
+    "Gareng",
+    "Petruk",
+    "Semar",
+    "Bagong"
+   ],
+   "a": 2,
+   "e": "Semar adalah penjelmaan Batara Ismaya dan berkuncung putih."
+  },
+  {
+   "t": "pg",
+   "m": "P",
+   "lv": "C1",
+   "q": "Tembung Punakawan asale saka tembung puna lan kawan. Tegese tembung puna yaiku ....",
+   "o": [
+    "kanca utawa sedulur",
+    "padhang, cetha, utawa pituduh",
+    "abdi dalem kraton",
+    "kasetyan marang bendara"
+   ],
+   "a": 1,
+   "e": "Puna berarti terang atau jelas."
+  },
+  {
+   "t": "pg",
+   "m": "P",
+   "lv": "C3",
+   "q": "Nalika ana kanca ing kelas sing lagi susah atine amarga bijine elek, tuladha tumindak becik sing nulad watake Punakawan yaiku ....",
+   "o": [
+    "ngguyu lan ngece kanca kasebut ing ngarepe kanca liyane",
+    "ngandhani kanca liyane supaya ora gelem kekancan maneh",
+    "nglipur atine kanthi tembung becik lan menehi semangat supaya luwih sregep sinau",
+    "meneng wae amarga rumangsa dudu urusane dhewe"
+   ],
+   "a": 2,
+   "e": "Punakawan suka menghibur dan menasihati."
+  },
+  {
+   "t": "pg",
+   "m": "J",
+   "lv": "C1",
+   "q": "Gagasan baku utawa underaning crita kang dadi dhasare sakabehe isi crita diarani ....",
+   "o": [
+    "Amanat",
+    "Tema",
+    "Paraga",
+    "Penokohan"
+   ],
+   "a": 1,
+   "e": "Gagasan pokok cerita disebut tema."
+  },
+  {
+   "t": "pg",
+   "m": "J",
+   "lv": "C2",
+   "q": "Tokoh antagonis nggambarake tokoh sing ....",
+   "o": [
+    "seneng ngece liyan",
+    "seneng nyepeleke",
+    "gaweyane nantang",
+    "dadi lawane tokoh protagonis"
+   ],
+   "a": 3,
+   "e": "Antagonis adalah lawan tokoh protagonis."
+  },
+  {
+   "t": "pg",
+   "m": "P",
+   "lv": "C2",
+   "q": "Tokoh protagonis ing sajroning crita wayang yaiku paraga kang nduweni watek ....",
+   "o": [
+    "ala, serakah, lan seneng gawe rebut",
+    "licik lan seneng ngapusi",
+    "meneng bae lan ora melu campur",
+    "becik, utama, lan pantes dituladani"
+   ],
+   "a": 3,
+   "e": "Protagonis berwatak baik dan patut diteladani."
+  },
+  {
+   "t": "pg",
+   "m": "M",
+   "lv": "C2",
+   "q": "Tembang Maskumambang lumrahe ngemot isi lan piwulang luhur ngenani ....",
+   "o": [
+    "crita paprangan antarane kraton loro",
+    "cara-cara golek bandha donya kanthi cepet",
+    "tata krama, bekti marang wong tuwa, sarta ngati-ati milih panuntun urip",
+    "kagiyatan tetanen ing mangsa rendheng"
+   ],
+   "a": 2,
+   "e": "Maskumambang banyak berisi ajaran bakti dan tata krama."
+  },
+  {
+   "t": "pg",
+   "m": "M",
+   "lv": "C2",
+   "q": "Gatekna cakepan tembang Maskumambang iki!\nNadyan silih bapa biyung kaki nini\nSadulur myang sanak\nKalamun muruk tan becik\nNora pantes yen den nuta\n\nTembung bapa biyung ing gatra sepisan nduweni teges ....",
+   "o": [
+    "simbah kakung lan simbah putri",
+    "bapak lan ibu (wong tuwa)",
+    "kakang lan mbakyu",
+    "pakdhe lan budhe"
+   ],
+   "a": 1,
+   "e": "Bapa biyung berarti ayah dan ibu."
+  },
+  {
+   "t": "pg",
+   "m": "M",
+   "lv": "C2",
+   "q": "Gatekna cakepan tembang Maskumambang iki!\nNadyan silih bapa biyung kaki nini\nSadulur myang sanak\nKalamun muruk tan becik\nNora pantes yen den nuta\n\nTembung kaki nini sajroning tembang kasebut tegese yaiku ....",
+   "o": [
+    "anak lan putu",
+    "bapak lan ibu",
+    "kanca dolanan",
+    "simbah kakung lan simbah putri"
+   ],
+   "a": 3,
+   "e": "Kaki nini berarti kakek dan nenek."
+  },
+  {
+   "t": "pg",
+   "m": "M",
+   "lv": "C2",
+   "q": "Gatekna cakepan tembang Maskumambang iki!\nNadyan silih bapa biyung kaki nini\nSadulur myang sanak\nKalamun muruk tan becik\nNora pantes yen den nuta\n\nGatra kaping telu unine kalamun muruk tan becik. Tembung muruk tegese padha karo ....",
+   "o": [
+    "nesu utawa muring-muring",
+    "njaluk tulung",
+    "mulang, ngajari, utawa mituturi",
+    "dolanan bareng"
+   ],
+   "a": 2,
+   "e": "Muruk berarti mengajar atau menasihati."
+  },
+  {
+   "t": "pg",
+   "m": "M",
+   "lv": "C2",
+   "q": "Wacanen cakepan tembang Maskumambang iki!\nPutra-putri sira wajib angurmati\nMarang biyung bapa\nAja nganti kumawani\nAmbantah lan gawe susah\n\nTembung kumawani ing gatra kaping telu nduweni teges ....",
+   "o": [
+    "kendel ngadhepi mungsuh",
+    "wedi banget",
+    "wani utawa wani-wani nglawan",
+    "seneng tulung-tinulung"
+   ],
+   "a": 2,
+   "e": "Kumawani berarti berani melawan."
+  },
+  {
+   "t": "pg",
+   "m": "M",
+   "lv": "C3",
+   "q": "Wacanen cakepan tembang Maskumambang iki!\nPutra-putri sira wajib angurmati\nMarang biyung bapa\nAja nganti kumawani\nAmbantah lan gawe susah\n\nTumindak kang bisa gawe susah atine wong tuwa kaya kang dielingake ing tembang yaiku ....",
+   "o": [
+    "sregep sinau lan entuk biji apik",
+    "seneng tetulung marang sedulur",
+    "seneng bolos sekolah lan padudon karo kanca",
+    "biyantu resik-resik omah"
+   ],
+   "a": 2,
+   "e": "Membolos dan bertengkar membuat orang tua susah."
+  },
+  {
+   "t": "pg",
+   "m": "M",
+   "lv": "C3",
+   "q": "Wacanen cakepan tembang Maskumambang iki!\nPutra-putri sira wajib angurmati\nMarang biyung bapa\nAja nganti kumawani\nAmbantah lan gawe susah\n\nGatekna gatra kaping loro: Marang biyung bapa. Guru wilangan lan guru lagune yaiku ....",
+   "o": [
+    "6a",
+    "6i",
+    "8a",
+    "8i"
+   ],
+   "a": 0,
+   "e": "Ada 6 suku kata dengan akhir vokal a."
+  },
+  {
+   "t": "pg",
+   "m": "G",
+   "lv": "C1",
+   "q": "Wacanen geguritan iki!\nEndahe Alam Negriku\n(Dening: Astuti)\nSrengenge sumunar padhang\nAngin sumilir ngusap godhong\nSawah ijo royo-royo ngemut rasa tentrem\nKekidungan manuk nambahi regenge esuk\n\nBumi pertiwi kebak berkah\nAja nganti dirusak dening manungsa\nAyo kanca tansah dijaga\nSupaya lestari tekan anak putu\n\nIrah-irahan geguritan ing dhuwur yaiku ....",
+   "o": [
+    "Srengenge Sumunar",
+    "Bumi Pertiwi",
+    "Endahe Alam Negriku",
+    "Sawah Ijo Royo-royo"
+   ],
+   "a": 2,
+   "e": "Judulnya Endahe Alam Negriku."
+  },
+  {
+   "t": "pg",
+   "m": "G",
+   "lv": "C2",
+   "q": "Wacanen geguritan iki!\nEndahe Alam Negriku\n(Dening: Astuti)\nSrengenge sumunar padhang\nAngin sumilir ngusap godhong\nSawah ijo royo-royo ngemut rasa tentrem\nKekidungan manuk nambahi regenge esuk\n\nBumi pertiwi kebak berkah\nAja nganti dirusak dening manungsa\nAyo kanca tansah dijaga\nSupaya lestari tekan anak putu\n\nKahanan alam kang kagambarake ing padha (bait) kapisan yaiku ....",
+   "o": [
+    "asri, endah, lan tentrem",
+    "panas sumelet lan tandus",
+    "udan deres lan angin lesus",
+    "rame amarga akeh kendharaan"
+   ],
+   "a": 0,
+   "e": "Bait pertama menggambarkan alam yang asri dan tenteram."
+  },
+  {
+   "t": "pg",
+   "m": "G",
+   "lv": "C2",
+   "q": "Wacanen geguritan iki!\nEndahe Alam Negriku\n(Dening: Astuti)\nSrengenge sumunar padhang\nAngin sumilir ngusap godhong\nSawah ijo royo-royo ngemut rasa tentrem\nKekidungan manuk nambahi regenge esuk\n\nBumi pertiwi kebak berkah\nAja nganti dirusak dening manungsa\nAyo kanca tansah dijaga\nSupaya lestari tekan anak putu\n\nTembung \"sumilir\" ing gatra \"Angin sumilir ngusap godhong\" tegese yaiku ....",
+   "o": [
+    "alon lan seger",
+    "banter banget",
+    "panas sumuk",
+    "lesus gedhe"
+   ],
+   "a": 0,
+   "e": "Sumilir berarti bertiup pelan dan sejuk."
+  },
+  {
+   "t": "pg",
+   "m": "G",
+   "lv": "C4",
+   "q": "Wacanen geguritan iki!\nEndahe Alam Negriku\n(Dening: Astuti)\nSrengenge sumunar padhang\nAngin sumilir ngusap godhong\nSawah ijo royo-royo ngemut rasa tentrem\nKekidungan manuk nambahi regenge esuk\n\nBumi pertiwi kebak berkah\nAja nganti dirusak dening manungsa\nAyo kanca tansah dijaga\nSupaya lestari tekan anak putu\n\nPesen utawa amanat kang kinandhut ing padha kapindho geguritan kasebut yaiku ....",
+   "o": [
+    "manungsa kudu ngopeni lan njaga lestarine alam",
+    "kabeh wong kudu gelem dadi petani ing sawah",
+    "alas kudu ditegori kanggo kabutuhan manungsa",
+    "wit-witan kudu ditegor supaya padhang"
+   ],
+   "a": 0,
+   "e": "Bait kedua mengajak menjaga kelestarian alam."
+  },
+  {
+   "t": "pg",
+   "m": "G",
+   "lv": "C1",
+   "q": "Nggancarake geguritan iku tegese ....",
+   "o": [
+    "nembangake geguritan nganggo titilaras pelog",
+    "ngowahi wujud geguritan dadi wujud gancaran (prosa/cerita)",
+    "maca geguritan kanthi swara kang seru lan banter",
+    "nulis geguritan anyar kang beda temane"
+   ],
+   "a": 1,
+   "e": "Nggancarake berarti mengubah puisi menjadi prosa."
+  },
+  {
+   "t": "pg",
+   "m": "G",
+   "lv": "C1",
+   "q": "Cedhak-dhuwure, bantere-lirihe, utawa cepet-alone swara nalika maca saben gatra geguritan diarani ....",
+   "o": [
+    "busana",
+    "dedeg piadeg",
+    "intonasi",
+    "tatakrama"
+   ],
+   "a": 2,
+   "e": "Tinggi-rendah, keras-lemah, dan cepat-lambat suara disebut intonasi."
+  },
+  {
+   "t": "pg",
+   "m": "G",
+   "lv": "C1",
+   "q": "Obahing awak, tangan, utawa sirah kang nambahi manteping pamaose geguritan diarani ....",
+   "o": [
+    "lafal",
+    "diksi",
+    "tema",
+    "solah bawa (gestur)"
+   ],
+   "a": 3,
+   "e": "Gerak tubuh saat membaca disebut solah bawa."
+  },
+  {
+   "t": "fill",
+   "m": "J",
+   "lv": "C1",
+   "q": "Paraga, latar, alur, lan tema ing sajroning crita legenda diarani unsur ....",
+   "a": [
+    "intrinsik",
+    "instrinsik"
+   ],
+   "e": "Itu unsur intrinsik."
+  },
+  {
+   "t": "fill",
+   "m": "J",
+   "lv": "C1",
+   "q": "Piwulang becik utawa pitutur luhur kang bisa dijupuk dening pamaca saka crita legenda diarani ....",
+   "a": [
+    "amanat",
+    "pesen moral",
+    "pesan moral"
+   ],
+   "e": "Pesan cerita disebut amanat."
+  },
+  {
+   "t": "fill",
+   "m": "J",
+   "lv": "C2",
+   "q": "Bedane legenda karo fabel manggon ing sumbere crita, yaiku menawa fabel migunakake paraga kewan sing bisa tata jalma, dene crita legenda kudu ngemot unsur dumadine .... minangka dhasar critane.",
+   "a": [
+    "panggonan",
+    "papan",
+    "tlatah",
+    "wilayah",
+    "asal-usul papan"
+   ],
+   "e": "Legenda umumnya menceritakan asal-usul suatu tempat."
+  },
+  {
+   "t": "fill",
+   "m": "P",
+   "lv": "C1",
+   "q": "Punakawan ing gagrag pewayangan Jawa cacahe ana ....",
+   "a": [
+    "4",
+    "papat",
+    "sekawan"
+   ],
+   "e": "Semar, Gareng, Petruk, Bagong."
+  },
+  {
+   "t": "fill",
+   "m": "P",
+   "lv": "C2",
+   "q": "Watake para paraga Punakawan sanadyan kerep guyon nanging tansah andhap asor lan seneng aweh pitutur ....",
+   "a": [
+    "becik",
+    "luhur",
+    "apik"
+   ],
+   "e": "Punakawan memberi nasihat yang baik."
+  },
+  {
+   "t": "fill",
+   "m": "M",
+   "lv": "C1",
+   "q": "Tembang Maskumambang iku kalebu golongane tembang ....",
+   "a": [
+    "macapat"
+   ],
+   "e": "Maskumambang termasuk tembang macapat."
+  },
+  {
+   "t": "fill",
+   "m": "M",
+   "lv": "C2",
+   "q": "Watake tembang Maskumambang yaiku ngemot rasa trenyuh, prihatin, nelangsa, utawa ....",
+   "a": [
+    "ngeres-eresi",
+    "sedhih",
+    "susah",
+    "sedih"
+   ],
+   "e": "Wataknya sedih dan memilukan."
+  },
+  {
+   "t": "fill",
+   "m": "M",
+   "lv": "C1",
+   "q": "Cacahing wanda saben sagatra ing tembang macapat diarani guru ....",
+   "a": [
+    "wilangan"
+   ],
+   "e": "Jumlah suku kata tiap baris disebut guru wilangan."
+  },
+  {
+   "t": "fill",
+   "m": "G",
+   "lv": "C1",
+   "q": "Wong kang pakaryane nulis utawa nganggit geguritan diarani ....",
+   "a": [
+    "penggurit",
+    "panggurit",
+    "pangripta",
+    "penyair"
+   ],
+   "e": "Penulis geguritan disebut penggurit."
+  },
+  {
+   "t": "fill",
+   "m": "G",
+   "lv": "C1",
+   "q": "Pengucaping tembung, aksara swara, lan konsonan kanthi bener lan cetha sajroning maca geguritan diarani ....",
+   "a": [
+    "lafal",
+    "wicara",
+    "pocapan"
+   ],
+   "e": "Ketepatan pengucapan disebut lafal atau wicara."
+  },
+  {
+   "t": "essay",
+   "m": "J",
+   "lv": "C2",
+   "q": "Apa sing diarani crita legendha? Jlentrehna lan sebutna salah siji tuladha crita legendha!",
+   "g": "Legenda yaiku crita rakyat sing dipercaya tau kedadeyan, biasane nyritakake asal-usule papan utawa paraga. Tuladha: Jaka Poleng, Rawa Pening, Banyuwangi, Tangkuban Perahu. Jawaban lain sing trep ditampa."
+  },
+  {
+   "t": "essay",
+   "m": "P",
+   "lv": "C1",
+   "q": "Sapa wae paraga Punakawan ing crita wayang? Sebutna papat!",
+   "g": "Semar, Gareng, Petruk, Bagong."
+  },
+  {
+   "t": "essay",
+   "m": "M",
+   "lv": "C2",
+   "q": "Tembang Maskumambang kalebu salah siji tembang Macapat. Apa isi utawa pitutur kang kinandhut ing tembang Maskumambang?",
+   "g": "Pitutur supaya bekti lan ngurmati wong tuwa, ora wani mbantah, duwe tata krama, lan ngati-ati ing urip. Jawaban lain sing trep ditampa."
+  },
+  {
+   "t": "essay",
+   "m": "G",
+   "lv": "C1",
+   "q": "Sebutna telung unsur sing ana ing geguritan!",
+   "g": "Contone (cukup telu): tema, diksi (pilihan tembung), rasa, nada, amanat, purwakanthi, imaji (pencitraan)."
+  },
+  {
+   "t": "essay",
+   "m": "G",
+   "lv": "C6",
+   "q": "Gawea geguritan prasaja kanthi tema Sekolahku paling sethithik patang larik!",
+   "g": "Penilaian: cocog karo tema Sekolahku, paling sethithik patang larik, tembunge trep lan nganggo basa Jawa, ana pesen utawa rasa."
+  }
+ ]
+}
