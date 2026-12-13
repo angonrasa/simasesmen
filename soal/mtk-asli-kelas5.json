@@ -1,0 +1,515 @@
+{
+ "id": "mtk5Asli",
+ "nama": "MATEMATIKA ASLI",
+ "mapel": "Matematika (asli)",
+ "ikon": "🔢",
+ "kelas": 5,
+ "waktu": 60,
+ "materi": {
+  "B": "Bilangan cacah sampai 100.000",
+  "F": "KPK dan FPB",
+  "P": "Bilangan pecahan",
+  "K": "Keliling bangun datar",
+  "L": "Luas daerah bangun datar"
+ },
+ "q": [
+  {
+   "t": "pg",
+   "m": "B",
+   "lv": "C1",
+   "q": "Kabupaten Brebes membagikan bibit tanaman sebanyak 84.052 batang untuk kegiatan penghijauan lingkungan. Nama bilangan dari 84.052 adalah ....",
+   "o": [
+    "Delapan puluh empat ribu lima puluh dua",
+    "Delapan puluh empat ribu lima ratus dua",
+    "Delapan puluh empat ribu empat ratus lima puluh dua",
+    "Delapan puluh empat ribu lima ratus dua puluh"
+   ],
+   "a": 0,
+   "e": "84.052 = 84 ribu + 52\n→ delapan puluh empat ribu lima puluh dua"
+  },
+  {
+   "t": "pg",
+   "m": "B",
+   "lv": "C2",
+   "q": "Perhatikan data populasi ternak unggas di Kecamatan Bumiayu berikut! Ayam: 45.820 ekor, Bebek: 45.280 ekor, Burung Puyuh: 48.520 ekor, Angsa: 42.850 ekor. Urutan jenis ternak dari yang populasinya paling sedikit adalah ....",
+   "o": [
+    "Bebek, Angsa, Ayam, Burung Puyuh",
+    "Angsa, Bebek, Ayam, Burung Puyuh",
+    "Angsa, Ayam, Bebek, Burung Puyuh",
+    "Burung Puyuh, Ayam, Bebek, Angsa"
+   ],
+   "a": 1,
+   "e": "Lihat ribuannya: Angsa 42 rb paling kecil.\nBebek 45.280 < Ayam 45.820 (ratusan 2 < 8)\n→ Angsa, Bebek, Ayam, Puyuh"
+  },
+  {
+   "t": "pg",
+   "m": "F",
+   "lv": "C2",
+   "q": "Kelipatan persekutuan dari 6 dan 8 yang nilainya kurang dari 30 adalah ....",
+   "o": [
+    "12",
+    "16",
+    "24",
+    "48"
+   ],
+   "a": 2,
+   "e": "Kelipatan 6: 6, 12, 18, 24\nKelipatan 8: 8, 16, 24\nYang sama → 24"
+  },
+  {
+   "t": "pg",
+   "m": "F",
+   "lv": "C3",
+   "q": "Faktorisasi prima dari dua bilangan adalah 24 = 2³ × 3 dan 36 = 2² × 3². Nilai Faktor Persekutuan Terbesar (FPB) dari 24 dan 36 adalah ....",
+   "o": [
+    "6",
+    "12",
+    "18",
+    "72"
+   ],
+   "a": 1,
+   "e": "Ambil yang sama, pangkat kecil:\n2² × 3 = 4 × 3 = 12"
+  },
+  {
+   "t": "pg",
+   "m": "P",
+   "lv": "C2",
+   "q": "Ibu Yohana membeli dua pita hias. Pita merah panjangnya 3/5 meter dan pita kuning panjangnya 4/7 meter. Pernyataan perbandingan yang benar adalah ....",
+   "o": [
+    "3/5 > 4/7",
+    "3/5 < 4/7",
+    "3/5 = 4/7",
+    "4/7 > 3/5"
+   ],
+   "a": 0,
+   "e": "Samakan penyebut 35:\n3/5 = 21/35, 4/7 = 20/35\n21 > 20 → 3/5 > 4/7"
+  },
+  {
+   "t": "pg",
+   "m": "P",
+   "lv": "C3",
+   "q": "Nisa memiliki persediaan gula pasir 1/4 kg. Ia membeli lagi gula pasir sebanyak 1 1/2 kg untuk membuat kue. Banyak persediaan gula pasir Nisa seluruhnya adalah ....",
+   "o": [
+    "1 1/6 kg",
+    "1 2/4 kg",
+    "1 3/4 kg",
+    "2 1/4 kg"
+   ],
+   "a": 2,
+   "e": "1 1/2 = 1 2/4\n1/4 + 1 2/4 = 1 3/4 kg"
+  },
+  {
+   "t": "pg",
+   "m": "K",
+   "lv": "C2",
+   "q": "Perhatikan gambar berikut!{{fig}}Keliling bangun datar tersebut adalah ....",
+   "o": [
+    "30 cm",
+    "42 cm",
+    "45 cm",
+    "48 cm"
+   ],
+   "a": 3,
+   "e": "Sisi bertanda sama → 18 dan 18\n18 + 18 + 12 = 48 cm",
+   "svg": "<svg viewBox=\"0 0 240 170\" xmlns=\"http://www.w3.org/2000/svg\" style=\"max-width:340px;width:100%;height:auto\"><polygon points=\"30,140 210,140 120,20\" stroke=\"#445\" stroke-width=\"2\" fill=\"#eef0ff\"/><line x1=\"62\" y1=\"74\" x2=\"72\" y2=\"84\" stroke=\"#445\" stroke-width=\"2\"/><line x1=\"168\" y1=\"74\" x2=\"178\" y2=\"84\" stroke=\"#445\" stroke-width=\"2\"/><text x=\"185\" y=\"70\" text-anchor=\"start\" font-size=\"13\" fill=\"#334\" font-family=\"sans-serif\">18 cm</text><text x=\"120\" y=\"160\" text-anchor=\"middle\" font-size=\"13\" fill=\"#334\" font-family=\"sans-serif\">12 cm</text></svg>"
+  },
+  {
+   "t": "pg",
+   "m": "K",
+   "lv": "C2",
+   "q": "Sebuah bidang tanah berbentuk jajar genjang memiliki panjang sisi-sisi yang berdekatan masing-masing 25 meter dan 15 meter. Seseorang berlari mengelilingi tanah tersebut sebanyak 1 putaran penuh. Jarak yang ditempuh adalah ....",
+   "o": [
+    "40 meter",
+    "60 meter",
+    "80 meter",
+    "90 meter"
+   ],
+   "a": 2,
+   "e": "Keliling = 2 × (25 + 15)\n= 2 × 40 = 80 m"
+  },
+  {
+   "t": "pg",
+   "m": "L",
+   "lv": "C2",
+   "q": "Ruang kelas V SD Pancasila berbentuk persegi panjang dengan ukuran panjang 9 meter dan lebar 7 meter. Luas daerah lantai ruang kelas tersebut adalah ....",
+   "o": [
+    "63 m²",
+    "32 m²",
+    "16 m²",
+    "81 m²"
+   ],
+   "a": 0,
+   "e": "Luas = p × l\n9 × 7 = 63 m²"
+  },
+  {
+   "t": "pg",
+   "m": "L",
+   "lv": "C3",
+   "q": "Sebuah papan reklame berbentuk trapesium siku-siku memiliki panjang sisi sejajar 14 meter dan 10 meter, serta tinggi trapesium 8 meter. Luas daerah papan reklame tersebut adalah ....{{fig}}",
+   "o": [
+    "112 m²",
+    "192 m²",
+    "224 m²",
+    "96 m²"
+   ],
+   "a": 3,
+   "e": "(14 + 10) : 2 × 8\n= 12 × 8 = 96 m²",
+   "svg": "<svg viewBox=\"0 0 260 150\" xmlns=\"http://www.w3.org/2000/svg\" style=\"max-width:340px;width:100%;height:auto\"><polygon points=\"20,120 230,120 230,30 90,30\" stroke=\"#445\" stroke-width=\"2\" fill=\"#eef0ff\"/><polygon points=\"220,120 220,110 230,110\" fill=\"none\" stroke=\"#445\"/><text x=\"160\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" fill=\"#334\" font-family=\"sans-serif\">10 m</text><text x=\"125\" y=\"140\" text-anchor=\"middle\" font-size=\"13\" fill=\"#334\" font-family=\"sans-serif\">14 m</text><text x=\"240\" y=\"80\" text-anchor=\"start\" font-size=\"13\" fill=\"#334\" font-family=\"sans-serif\">8 m</text></svg>"
+  },
+  {
+   "t": "mcma",
+   "m": "B",
+   "lv": "C2",
+   "q": "Pak Ahmad mengambil uang tunai di bank sebesar Rp. 67.450,00. Pilihlah dua bentuk dekomposisi yang tepat untuk menyatakan nilai uang tersebut!",
+   "o": [
+    "6 puluh ribuan + 7 ribuan + 4 ratusan + 5 puluhan + 0 satuan",
+    "60.000 + 7.000 + 400 + 50",
+    "67 ribuan + 45 ratusan + 0 puluhan"
+   ],
+   "a": [
+    0,
+    1
+   ],
+   "e": "67.450 = 60.000 + 7.000 + 400 + 50 ✓\n67 ribuan + 45 ratusan = 71.500 ✗"
+  },
+  {
+   "t": "mcma",
+   "m": "F",
+   "lv": "C3",
+   "q": "Komang membagikan 24 kue nastar dan 36 kue kastengel kepada temannya sama banyak tanpa sisa. Pilihlah pernyataan yang benar terkait banyak teman yang mungkin menerima paket kue tersebut!",
+   "o": [
+    "Jumlah teman terbanyak yang dapat menerima paket kue adalah 18 orang.",
+    "Banyak teman terbanyak yang dapat menerima paket kue adalah 12 orang.",
+    "Jumlah teman yang mungkin menerima pembagian kue tersebut bisa sebanyak 6 orang."
+   ],
+   "a": [
+    1,
+    2
+   ],
+   "e": "Faktor sama 24 & 36: 1, 2, 3, 4, 6, 12\nTerbanyak 12 ✓, 6 bisa ✓, 18 ✗"
+  },
+  {
+   "t": "mcma",
+   "m": "P",
+   "lv": "C3",
+   "q": "Ibu memiliki tepung terigu 2 3/4 kg. Tepung tersebut digunakan untuk membuat adonan martabak manis sebanyak 1 1/2 kg. Pilihlah bentuk pecahan yang menyatakan sisa tepung terigu Ibu!",
+   "o": [
+    "1 1/4 kg",
+    "1 1/2 kg",
+    "5/4 kg"
+   ],
+   "a": [
+    0,
+    2
+   ],
+   "e": "2 3/4 − 1 2/4 = 1 1/4 kg\n1 1/4 = 5/4 kg"
+  },
+  {
+   "t": "mcma",
+   "m": "K",
+   "lv": "C3",
+   "q": "Perhatikan ukuran sisi tiga bangun datar berikut! 1) Segi lima beraturan dengan panjang sisi 12 cm. 2) Segi enam beraturan dengan panjang sisi 10 cm. 3) Segi delapan beraturan dengan panjang sisi 7 cm. Pilihlah bangun datar yang memiliki keliling sama besar!",
+   "o": [
+    "Segi lima beraturan (s = 12 cm)",
+    "Segi enam beraturan (s = 10 cm)",
+    "Segi delapan beraturan (s = 7 cm)"
+   ],
+   "a": [
+    0,
+    1
+   ],
+   "e": "5 × 12 = 60\n6 × 10 = 60\n8 × 7 = 56\n→ segi lima & segi enam"
+  },
+  {
+   "t": "mcma",
+   "m": "K",
+   "lv": "C2",
+   "q": "Sebuah layang-layang memiliki panjang dua pasang sisinya yang berdekatan masing-masing 15 cm dan 25 cm. Dari informasi di atas pilih pernyataan yang benar terkait keliling layang-layang tersebut!",
+   "o": [
+    "Keliling total layang-layang tersebut adalah 40 cm.",
+    "Rumus keliling layang-layang adalah 2 × (15 + 25) cm.",
+    "Keliling total layang-layang tersebut adalah 80 cm."
+   ],
+   "a": [
+    1,
+    2
+   ],
+   "e": "2 × (15 + 25) = 2 × 40 = 80 cm"
+  },
+  {
+   "t": "mcma",
+   "m": "K",
+   "lv": "C4",
+   "q": "Sebuah pekarangan berbentuk gabungan persegi panjang (p = 16 m, l = 10 m) dan segitiga sama kaki (alas = 10 m, sisi miring = 13 m) yang berimpit pada sisi lebar 10 m.{{fig}}Berdasarkan informasi tersebut, pilihlah pernyataan yang benar mengenai keliling terluar pekarangan tersebut!",
+   "o": [
+    "Sisi impit sepanjang 10 m tidak dihitung dalam keliling terluar.",
+    "Keliling terluar pekarangan adalah 68 meter.",
+    "Keliling terluar pekarangan adalah 78 meter."
+   ],
+   "a": [
+    0,
+    1
+   ],
+   "e": "Sisi impit 10 m tidak dihitung.\n16 + 10 + 16 + 13 + 13 = 68 m",
+   "svg": "<svg viewBox=\"0 0 320 160\" xmlns=\"http://www.w3.org/2000/svg\" style=\"max-width:340px;width:100%;height:auto\"><rect x=\"10\" y=\"20\" width=\"160\" height=\"100\" stroke=\"#445\" stroke-width=\"2\" fill=\"#eef0ff\"/><polygon points=\"170,20 290,70 170,120\" stroke=\"#445\" stroke-width=\"2\" fill=\"#eef0ff\"/><line x1=\"170\" y1=\"20\" x2=\"170\" y2=\"120\" stroke=\"#c33\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><text x=\"90\" y=\"140\" text-anchor=\"middle\" font-size=\"13\" fill=\"#334\" font-family=\"sans-serif\">16 m</text><text x=\"14\" y=\"75\" text-anchor=\"start\" font-size=\"13\" fill=\"#334\" font-family=\"sans-serif\">10 m</text><text x=\"235\" y=\"38\" text-anchor=\"middle\" font-size=\"13\" fill=\"#334\" font-family=\"sans-serif\">13 m</text><text x=\"235\" y=\"112\" text-anchor=\"middle\" font-size=\"13\" fill=\"#334\" font-family=\"sans-serif\">13 m</text><text x=\"158\" y=\"75\" text-anchor=\"end\" font-size=\"13\" fill=\"#334\" font-family=\"sans-serif\">10 m</text></svg>"
+  },
+  {
+   "t": "mcma",
+   "m": "L",
+   "lv": "C3",
+   "q": "Hiasan dinding berbentuk belah ketupat memiliki panjang diagonal d₁ = 16 cm dan d₂ = 12 cm. Berdasarkan informasi tersebut, pernyataan yang benar adalah ....",
+   "o": [
+    "Luas daerah belah ketupat dihitung dengan rumus 1/2 × d₁ × d₂.",
+    "Luas daerah hiasan dinding tersebut adalah 192 cm².",
+    "Luas daerah hiasan dinding tersebut adalah 96 cm²."
+   ],
+   "a": [
+    0,
+    2
+   ],
+   "e": "½ × 16 × 12 = 96 cm²\n(192 itu lupa dikali ½)"
+  },
+  {
+   "t": "mcma",
+   "m": "L",
+   "lv": "C4",
+   "q": "Bidang tanah gabungan terdiri dari trapesium (sisi sejajar 12 m dan 20 m, tinggi 8 m) dan persegi panjang (p = 20 m, l = 5 m). Pilihlah pernyataan yang benar mengenai analisis luas tanah tersebut!{{fig}}",
+   "o": [
+    "Luas daerah bagian trapesium adalah 128 m².",
+    "Luas daerah total tanah gabungan adalah 228 m².",
+    "Luas daerah bagian persegi panjang adalah 120 m²."
+   ],
+   "a": [
+    0,
+    1
+   ],
+   "e": "Trapesium: (12 + 20) : 2 × 8 = 128\nPersegi panjang: 20 × 5 = 100\nTotal: 228 m²",
+   "svg": "<svg viewBox=\"0 0 260 190\" xmlns=\"http://www.w3.org/2000/svg\" style=\"max-width:340px;width:100%;height:auto\"><rect x=\"20\" y=\"110\" width=\"200\" height=\"50\" stroke=\"#445\" stroke-width=\"2\" fill=\"#eef0ff\"/><polygon points=\"20,110 220,110 170,30 70,30\" stroke=\"#445\" stroke-width=\"2\" fill=\"#eef0ff\"/><text x=\"120\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" fill=\"#334\" font-family=\"sans-serif\">12 m</text><text x=\"120\" y=\"180\" text-anchor=\"middle\" font-size=\"13\" fill=\"#334\" font-family=\"sans-serif\">20 m</text><text x=\"236\" y=\"140\" text-anchor=\"start\" font-size=\"13\" fill=\"#334\" font-family=\"sans-serif\">5 m</text><text x=\"120\" y=\"78\" text-anchor=\"middle\" font-size=\"13\" fill=\"#334\" font-family=\"sans-serif\">t = 8 m</text></svg>"
+  },
+  {
+   "t": "mcma",
+   "m": "K",
+   "lv": "C4",
+   "q": "Pak Lukas memiliki kawat sepanjang 36 meter untuk membuat pagar kandang kelinci berbentuk segi empat. Pilihlah pernyataan yang benar mengenai hubungan keliling dan luas bentuk kandang!",
+   "o": [
+    "Jika kandang dibuat berbentuk persegi (s = 9 m), luas daerahnya adalah 81 m².",
+    "Jika kandang dibuat berbentuk persegi panjang (p = 12 m, l = 6 m), luas daerahnya adalah 81 m².",
+    "Bentuk persegi (s = 9 m) menghasilkan luas daerah paling besar dibandingkan persegi panjang (p = 10 m, l = 8 m)."
+   ],
+   "a": [
+    0,
+    2
+   ],
+   "e": "9 × 9 = 81 ✓\n12 × 6 = 72 ✗\n10 × 8 = 80 < 81 ✓"
+  },
+  {
+   "t": "mcma",
+   "m": "B",
+   "lv": "C3",
+   "q": "Asep membeli 2 buku tulis seharga Rp14.500,00 per buku dan 1 kotak pensil seharga Rp18.000,00. Asep membayar dengan 1 lembar uang Rp50.000,00 dan 1 lembar uang Rp. 10.000,00. Berdasarkan informasi tersebut, pernyataan yang benar adalah ....",
+   "o": [
+    "Total pembayaran yang diserahkan Asep adalah Rp. 50.000,00.",
+    "Total biaya belanjaan Asep adalah Rp. 47.000,00.",
+    "Sisa uang kembalian yang diterima Asep adalah Rp. 13.000,00."
+   ],
+   "a": [
+    1,
+    2
+   ],
+   "e": "Belanja: 2 × 14.500 + 18.000 = 47.000\nBayar: 50.000 + 10.000 = 60.000\nKembali: 13.000"
+  },
+  {
+   "t": "bs",
+   "m": "B",
+   "lv": "C2",
+   "q": "Empat pabrik menghasilkan buku tulis dalam satu bulan. Hasil produksinya disajikan dalam tabel berikut.{{fig}}Tentukan benar atau salah dari setiap pernyataan berikut!",
+   "s": [
+    "Pabrik B menghasilkan buku paling banyak karena 78.540 merupakan bilangan terbesar di antara keempat data tersebut.",
+    "Urutan hasil produksi dari yang paling sedikit adalah Pabrik C, Pabrik A, Pabrik D, dan Pabrik B.",
+    "Hasil produksi Pabrik D lebih banyak daripada Pabrik B."
+   ],
+   "a": [
+    true,
+    true,
+    false
+   ],
+   "e": "Urut kecil: C 78.405, A 78.450, D 78.504, B 78.540\n(1) B ✓ (2) ✓ (3) D < B ✗",
+   "tbl": [
+    [
+     "Nama Pabrik",
+     "Jumlah Produk"
+    ],
+    [
+     "Pabrik A",
+     "78.450 buku"
+    ],
+    [
+     "Pabrik B",
+     "78.540 buku"
+    ],
+    [
+     "Pabrik C",
+     "78.405 buku"
+    ],
+    [
+     "Pabrik D",
+     "78.504 buku"
+    ]
+   ]
+  },
+  {
+   "t": "bs",
+   "m": "B",
+   "lv": "C3",
+   "q": "Sebuah perpustakaan sekolah memiliki persediaan 24.750 buku. Sekolah menerima bantuan sebanyak 12.850 buku. Setelah itu, sebanyak 8.675 buku dibagikan ke beberapa kelas. Untuk memenuhi kebutuhan siswa, perpustakaan membeli lagi 5.500 buku. Tentukan benar atau salah!",
+   "s": [
+    "Setelah menerima bantuan, jumlah buku di perpustakaan menjadi 37.600 buku.",
+    "Setelah membeli buku lagi, jumlah seluruh buku di perpustakaan menjadi 33.425 buku.",
+    "Setelah membagikan buku ke beberapa kelas, persediaan buku menjadi 28.925 buku."
+   ],
+   "a": [
+    true,
+    false,
+    true
+   ],
+   "e": "24.750 + 12.850 = 37.600 ✓\n37.600 − 8.675 = 28.925 ✓\n28.925 + 5.500 = 34.425 (bukan 33.425) ✗"
+  },
+  {
+   "t": "bs",
+   "m": "F",
+   "lv": "C3",
+   "q": "Rani mengikuti latihan renang setiap 4 hari sekali, sedangkan Dita mengikuti latihan renang setiap 6 hari sekali. Pada tanggal 2 September, mereka berlatih bersama-sama di tempat yang sama. Guru olahraga ingin mengetahui kapan mereka akan kembali berlatih bersama dan bagaimana pola pertemuan mereka. Tentukan benar atau salah!",
+   "s": [
+    "Kelipatan persekutuan dari 4 dan 6 antara lain 12, 24, dan 36.",
+    "Jika pola latihan berjalan teratur, Rani dan Dita akan berlatih bersama lagi 12 hari setelah tanggal 2 September, yaitu pada tanggal 14 September.",
+    "Rani dan Dita akan berlatih bersama setiap 10 hari sekali karena 10 merupakan kelipatan persekutuan dari 4 dan 6."
+   ],
+   "a": [
+    true,
+    true,
+    false
+   ],
+   "e": "Kelipatan 4: 4, 8, 12, 16, 20, 24\nKelipatan 6: 6, 12, 18, 24\nKPK = 12 → 2 + 12 = 14 Sept\n10 bukan kelipatan ✗"
+  },
+  {
+   "t": "bs",
+   "m": "F",
+   "lv": "C4",
+   "q": "Ibu memiliki 36 buah jeruk dan 48 buah apel. Buah-buahan tersebut akan dimasukkan ke dalam beberapa kantong dengan jumlah jeruk yang sama pada setiap kantong dan jumlah apel yang sama pada setiap kantong. Semua buah harus habis dibagikan tanpa sisa. Ibu ingin membuat kantong sebanyak mungkin. Tentukan benar atau salah!",
+   "s": [
+    "KPK dari 36 dan 48 adalah 144, sehingga jumlah kantong paling banyak yang dapat dibuat adalah 144.",
+    "Jika Ibu membuat 12 kantong, setiap kantong berisi 3 jeruk dan 4 apel.",
+    "FPB dari 36 dan 48 adalah 12, sehingga Ibu dapat membuat paling banyak 12 kantong."
+   ],
+   "a": [
+    false,
+    true,
+    true
+   ],
+   "e": "Dibagi sebanyak mungkin → FPB = 12 kantong\n36 : 12 = 3 jeruk, 48 : 12 = 4 apel\n144 itu KPK ✗"
+  },
+  {
+   "t": "bs",
+   "m": "P",
+   "lv": "C3",
+   "q": "Ibu membuat kue untuk acara keluarga. Pada pagi hari, Ibu menggunakan 3/4 kg tepung terigu. Pada siang hari, Ibu menggunakan lagi 2/3 kg tepung terigu untuk membuat kue yang berbeda. Ibu memiliki persediaan tepung sebanyak 2 kg sebelum mulai memasak. Tentukan benar atau salah!",
+   "s": [
+    "Jumlah tepung yang digunakan Ibu adalah 1 5/12 kg.",
+    "Sisa tepung Ibu setelah memasak adalah 7/12 kg.",
+    "Jika Ibu menggunakan tambahan 1/4 kg tepung, jumlah seluruh tepung yang digunakan menjadi 1 2/3 kg."
+   ],
+   "a": [
+    true,
+    true,
+    true
+   ],
+   "e": "3/4 + 2/3 = 9/12 + 8/12 = 17/12 = 1 5/12 ✓\n24/12 − 17/12 = 7/12 ✓\n17/12 + 3/12 = 20/12 = 1 2/3 ✓"
+  },
+  {
+   "t": "bs",
+   "m": "P",
+   "lv": "C3",
+   "q": "Ibu membuat tiga bungkus ketan pencok dengan ukuran yang sama. Ketan pencok tersebut dibagikan kepada tiga anak. Andi memperoleh 3/4 bagian ketan pencok, Beni memperoleh 5/8 bagian ketan pencok, dan Citra memperoleh 2/3 bagian ketan pencok dari bungkus yang sama. Tentukan benar atau salah!",
+   "s": [
+    "Bagian ketan pencok Andi lebih banyak daripada bagian ketan pencok Beni karena 3/4 > 5/8.",
+    "Jika bagian ketan pencok diurutkan dari yang paling sedikit, urutannya adalah Andi, Citra, kemudian Beni.",
+    "Selisih bagian ketan pencok Andi dan Beni adalah 1/8 bagian ketan pencok."
+   ],
+   "a": [
+    true,
+    false,
+    true
+   ],
+   "e": "Penyebut 24: Andi 18, Beni 15, Citra 16\n(1) ✓ (2) paling sedikit Beni ✗\n(3) 6/8 − 5/8 = 1/8 ✓"
+  },
+  {
+   "t": "bs",
+   "m": "K",
+   "lv": "C2",
+   "q": "Doni membuat hiasan berbentuk segitiga dari kawat. Segitiga tersebut memiliki panjang sisi 8 cm, 10 cm, dan 12 cm. Tentukan benar atau salah!",
+   "s": [
+    "Keliling segitiga tersebut adalah 30 cm.",
+    "Jika Rina membutuhkan kawat sepanjang 2 kali keliling segitiga, kawat yang dibutuhkan adalah 60 cm.",
+    "Selisih panjang sisi terpanjang dan sisi terpendek adalah 6 cm."
+   ],
+   "a": [
+    true,
+    true,
+    false
+   ],
+   "e": "8 + 10 + 12 = 30 ✓\n2 × 30 = 60 ✓\n12 − 8 = 4 (bukan 6) ✗"
+  },
+  {
+   "t": "bs",
+   "m": "K",
+   "lv": "C3",
+   "q": "Sebuah kebun berbentuk segilima memiliki panjang sisi berturut-turut 12 m, 10 m, 15 m, 8 m, dan 10 m. Pak Andi ingin memasang pagar di sekeliling kebun tersebut. Tentukan benar atau salah!",
+   "s": [
+    "Keliling kebun Pak Andi adalah 55 meter.",
+    "Jika panjang setiap sisi kebun bertambah 1 meter, keliling kebun menjadi 56 meter.",
+    "Jika biaya pemasangan pagar Rp10.000,00 per meter, biaya seluruhnya adalah Rp550.000,00."
+   ],
+   "a": [
+    true,
+    false,
+    true
+   ],
+   "e": "12 + 10 + 15 + 8 + 10 = 55 ✓\n5 sisi +1 → 55 + 5 = 60 ✗\n55 × 10.000 = 550.000 ✓"
+  },
+  {
+   "t": "bs",
+   "m": "L",
+   "lv": "C4",
+   "q": "Sebuah taman berbentuk gabungan persegi panjang dan persegi. Persegi panjang memiliki panjang 12 m dan lebar 8 m. Pada salah satu sisi taman tersebut terdapat bagian berbentuk persegi dengan panjang sisi 4 m. Kedua bangun tersebut tidak saling menutupi.{{fig}}Tentukan benar atau salah!",
+   "s": [
+    "Luas persegi panjang adalah 95 m².",
+    "Jika taman ditanami rumput dengan biaya Rp5.500,00 per m², biaya yang diperlukan untuk menanami seluruh taman adalah Rp616.000,00.",
+    "Luas seluruh taman adalah 112 m²."
+   ],
+   "a": [
+    false,
+    true,
+    true
+   ],
+   "e": "12 × 8 = 96 (bukan 95) ✗\n96 + 16 = 112 ✓\n112 × 5.500 = 616.000 ✓",
+   "svg": "<svg viewBox=\"0 0 260 150\" xmlns=\"http://www.w3.org/2000/svg\" style=\"max-width:340px;width:100%;height:auto\"><rect x=\"10\" y=\"20\" width=\"180\" height=\"120\" stroke=\"#445\" stroke-width=\"2\" fill=\"#eef0ff\"/><rect x=\"190\" y=\"80\" width=\"60\" height=\"60\" fill=\"#ffefe0\" stroke=\"#445\" stroke-width=\"2\"/><text x=\"100\" y=\"14\" text-anchor=\"middle\" font-size=\"13\" fill=\"#334\" font-family=\"sans-serif\">12 m</text><text x=\"14\" y=\"85\" text-anchor=\"start\" font-size=\"13\" fill=\"#334\" font-family=\"sans-serif\">8 m</text><text x=\"220\" y=\"76\" text-anchor=\"middle\" font-size=\"13\" fill=\"#334\" font-family=\"sans-serif\">4 m</text></svg>"
+  },
+  {
+   "t": "bs",
+   "m": "L",
+   "lv": "C4",
+   "q": "Sebuah bangunan memiliki bagian depan berbentuk gabungan persegi panjang dan segitiga. Bagian persegi panjang memiliki panjang 10 m dan tinggi 6 m. Di atas persegi panjang terdapat bagian berbentuk segitiga dengan panjang alas 10 m dan tinggi 4 m. Kedua bangun tersebut bertemu tepat pada sisi yang sama panjang.{{fig}}Tentukan benar atau salah!",
+   "s": [
+    "Luas bagian persegi panjang adalah 60 m².",
+    "Luas bagian segitiga adalah 30 m².",
+    "Jika tinggi segitiga ditambah menjadi 6 m, sedangkan ukuran persegi panjang tetap, luas seluruh bagian depan bangunan menjadi 90 m²."
+   ],
+   "a": [
+    true,
+    false,
+    true
+   ],
+   "e": "10 × 6 = 60 ✓\n½ × 10 × 4 = 20 (bukan 30) ✗\n½ × 10 × 6 = 30 → 60 + 30 = 90 ✓",
+   "svg": "<svg viewBox=\"0 0 240 190\" xmlns=\"http://www.w3.org/2000/svg\" style=\"max-width:340px;width:100%;height:auto\"><rect x=\"20\" y=\"80\" width=\"200\" height=\"100\" stroke=\"#445\" stroke-width=\"2\" fill=\"#eef0ff\"/><polygon points=\"20,80 220,80 120,20\" fill=\"#ffefe0\" stroke=\"#445\" stroke-width=\"2\"/><text x=\"120\" y=\"100\" text-anchor=\"middle\" font-size=\"13\" fill=\"#334\" font-family=\"sans-serif\">persegi panjang</text><text x=\"120\" y=\"176\" text-anchor=\"middle\" font-size=\"13\" fill=\"#334\" font-family=\"sans-serif\">10 m</text><text x=\"120\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" fill=\"#334\" font-family=\"sans-serif\">4 m</text></svg>"
+  }
+ ]
+}
