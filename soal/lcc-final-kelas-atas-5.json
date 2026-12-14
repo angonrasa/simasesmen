@@ -1,0 +1,290 @@
+{
+ "id": "lccFinalKelasAtas5",
+ "nama": "LCC FINAL - KELAS ATAS",
+ "mapel": "LCC Final (Campuran)",
+ "ikon": "🏆",
+ "kelas": 5,
+ "waktu": 60,
+ "materi": {
+  "PP": "Pendidikan Pancasila",
+  "MTK": "Matematika",
+  "ALG": "Algoritma",
+  "BIN": "Bahasa Indonesia",
+  "PAI": "Pendidikan Agama (Islam)",
+  "IPAS": "IPAS",
+  "PU": "Pengetahuan Umum"
+ },
+ "q": [
+  {
+   "t": "pg",
+   "m": "PP",
+   "lv": "C2",
+   "q": "Ayu membantu temannya yang terjatuh saat bermain di halaman sekolah. Perbuatan Ayu sesuai dengan pengamalan Pancasila sila ke- ....",
+   "o": [
+    "pertama",
+    "ketiga",
+    "kedua",
+    "kelima"
+   ],
+   "a": 2,
+   "e": "Sila ke-2: Kemanusiaan yang adil dan beradab (saling menolong, peduli sesama)."
+  },
+  {
+   "t": "pg",
+   "m": "PP",
+   "lv": "C2",
+   "q": "Menaati tata tertib sekolah merupakan ... siswa, sedangkan mendapat pelajaran dari guru merupakan ... siswa.",
+   "o": [
+    "hak ; kewajiban",
+    "kewajiban ; hak",
+    "hak ; hak",
+    "kewajiban ; kewajiban"
+   ],
+   "a": 1,
+   "e": "Menaati aturan = kewajiban; mendapat pelajaran = hak."
+  },
+  {
+   "t": "fill",
+   "m": "PP",
+   "lv": "C1",
+   "q": "Arti semboyan Bhinneka Tunggal Ika adalah ....",
+   "a": [
+    "berbeda-beda tetapi tetap satu jua",
+    "berbeda-beda tetapi tetap satu",
+    "berbeda beda tetapi tetap satu",
+    "berbeda beda tetapi tetap satu jua"
+   ],
+   "e": "Bhinneka Tunggal Ika: berbeda-beda tetapi tetap satu jua."
+  },
+  {
+   "t": "pg",
+   "m": "MTK",
+   "lv": "C3",
+   "q": "125 − 4 × (12 + 3) = ....",
+   "o": [
+    "1.815",
+    "65",
+    "185",
+    "60"
+   ],
+   "a": 1,
+   "e": "Kurung dulu: 12 + 3 = 15; 4 × 15 = 60; 125 − 60 = 65."
+  },
+  {
+   "t": "pg",
+   "m": "MTK",
+   "lv": "C3",
+   "q": "Ibu membeli 2 1/2 kg gula. Sebanyak 3/4 kg dipakai untuk membuat kue. Sisa gula Ibu adalah ....",
+   "o": [
+    "1 1/4 kg",
+    "2 1/4 kg",
+    "1 3/4 kg",
+    "1 1/2 kg"
+   ],
+   "a": 2,
+   "e": "2 1/2 − 3/4 = 10/4 − 3/4 = 7/4 = 1 3/4 kg."
+  },
+  {
+   "t": "pg",
+   "m": "MTK",
+   "lv": "C4",
+   "q": "Sebuah persegi panjang memiliki keliling 40 cm dan lebar 8 cm. Luas persegi panjang tersebut adalah ....",
+   "o": [
+    "120 cm²",
+    "160 cm²",
+    "96 cm²",
+    "320 cm²"
+   ],
+   "a": 2,
+   "e": "p + l = 20, jadi p = 12 cm. Luas = 12 × 8 = 96 cm²."
+  },
+  {
+   "t": "pg",
+   "m": "MTK",
+   "lv": "C3",
+   "q": "Sebuah bus berangkat pukul 07.45 dan menempuh perjalanan selama 3 jam 50 menit. Bus tiba pada pukul ....",
+   "o": [
+    "11.25",
+    "11.35",
+    "11.45",
+    "12.35"
+   ],
+   "a": 1,
+   "e": "07.45 + 3 jam = 10.45; + 50 menit = 11.35."
+  },
+  {
+   "t": "pg",
+   "m": "ALG",
+   "lv": "C2",
+   "q": "Perhatikan langkah menanam biji berikut! (a) menyiram dengan air (b) memasukkan biji ke lubang lalu menutupnya dengan tanah (c) menyiapkan pot berisi tanah (d) membuat lubang kecil di tanah. Urutan langkah yang benar adalah ....",
+   "o": [
+    "c – d – b – a",
+    "c – b – d – a",
+    "d – c – b – a",
+    "a – c – d – b"
+   ],
+   "a": 0,
+   "e": "Siapkan pot (c), buat lubang (d), masukkan biji dan tutup (b), siram (a)."
+  },
+  {
+   "t": "fill",
+   "m": "ALG",
+   "lv": "C2",
+   "q": "Lengkapi pola berikut: 2, 6, 18, 54, ....",
+   "a": [
+    "162"
+   ],
+   "e": "Setiap bilangan dikali 3: 54 × 3 = 162."
+  },
+  {
+   "t": "pg",
+   "m": "ALG",
+   "lv": "C3",
+   "q": "Aturan: jika hujan, bawa payung. Jika tidak hujan dan cuaca panas, pakai topi. Hari ini tidak hujan tetapi cuaca sangat panas. Tindakan yang tepat adalah ....",
+   "o": [
+    "membawa payung",
+    "membawa payung dan memakai topi",
+    "memakai topi",
+    "tidak perlu membawa apa-apa"
+   ],
+   "a": 2,
+   "e": "Kondisi: tidak hujan dan panas → pakai topi."
+  },
+  {
+   "t": "pg",
+   "m": "BIN",
+   "lv": "C2",
+   "q": "Pak Dani seorang nelayan. Setiap pukul 03.00 ia berangkat melaut. Siang hari, hasil tangkapannya dijual di pasar ikan. Sore harinya, ia memperbaiki jaring yang rusak. Kegiatan Pak Dani setelah menjual ikan adalah ....",
+   "o": [
+    "berangkat melaut",
+    "memperbaiki jaring yang rusak",
+    "menjual ikan di pasar",
+    "membeli perahu baru"
+   ],
+   "a": 1,
+   "e": "Setelah menjual ikan (siang), sore harinya ia memperbaiki jaring."
+  },
+  {
+   "t": "pg",
+   "m": "BIN",
+   "lv": "C3",
+   "q": "Membaca buku banyak manfaatnya. Dengan membaca, kita menambah pengetahuan. Membaca juga melatih kita berpikir kritis dan memperkaya kosakata. Oleh karena itu, kita sebaiknya rajin membaca buku. Ide pokok paragraf tersebut adalah ....",
+   "o": [
+    "Membaca melatih berpikir kritis",
+    "Manfaat membaca buku",
+    "Cara memilih buku yang baik",
+    "Perpustakaan sekolah"
+   ],
+   "a": 1,
+   "e": "Seluruh kalimat membahas manfaat membaca buku."
+  },
+  {
+   "t": "pg",
+   "m": "BIN",
+   "lv": "C2",
+   "q": "Lawan kata (antonim) dari kata dermawan adalah ....",
+   "o": [
+    "ramah",
+    "pemurah",
+    "murah hati",
+    "kikir"
+   ],
+   "a": 3,
+   "e": "Dermawan = suka memberi; antonimnya kikir."
+  },
+  {
+   "t": "pg",
+   "m": "PAI",
+   "lv": "C1",
+   "q": "(Versi Islam) Rukun Islam yang ketiga adalah ....",
+   "o": [
+    "syahadat",
+    "zakat",
+    "shalat",
+    "puasa"
+   ],
+   "a": 1,
+   "e": "Urutan: syahadat, shalat, zakat, puasa, haji."
+  },
+  {
+   "t": "pg",
+   "m": "PAI",
+   "lv": "C3",
+   "q": "Rani menemukan dompet berisi uang di jalan. Sikap terpuji yang sebaiknya dilakukan Rani adalah ....",
+   "o": [
+    "menyerahkan dompet kepada pemiliknya atau pihak yang berwenang",
+    "mengambil uangnya lalu membuang dompetnya",
+    "membiarkannya saja",
+    "memberitahu teman agar uangnya dibagi dua"
+   ],
+   "a": 0,
+   "e": "Mengembalikan barang yang bukan miliknya adalah wujud kejujuran dan amanah."
+  },
+  {
+   "t": "fill",
+   "m": "IPAS",
+   "lv": "C1",
+   "q": "Organ tubuh yang berfungsi menyaring darah dan membentuk urine adalah ....",
+   "a": [
+    "ginjal"
+   ],
+   "e": "Ginjal menyaring darah dan menghasilkan urine."
+  },
+  {
+   "t": "pg",
+   "m": "IPAS",
+   "lv": "C2",
+   "q": "Hubungan saling menguntungkan antara dua makhluk hidup disebut simbiosis mutualisme. Contoh yang tepat adalah ....",
+   "o": [
+    "harimau dan rusa",
+    "kutu dan kucing",
+    "benalu dan pohon",
+    "lebah dan bunga"
+   ],
+   "a": 3,
+   "e": "Lebah mendapat nektar, bunga terbantu penyerbukan."
+  },
+  {
+   "t": "pg",
+   "m": "IPAS",
+   "lv": "C2",
+   "q": "Pada pagi hari, daun terlihat basah oleh titik-titik embun. Embun terbentuk karena uap air di udara mendingin lalu berubah wujud menjadi air. Peristiwa ini disebut ....",
+   "o": [
+    "mengembun",
+    "menguap",
+    "membeku",
+    "mencair"
+   ],
+   "a": 0,
+   "e": "Gas menjadi cair disebut mengembun."
+  },
+  {
+   "t": "pg",
+   "m": "PU",
+   "lv": "C1",
+   "q": "Danau Toba terletak di provinsi ....",
+   "o": [
+    "Aceh",
+    "Sumatera Barat",
+    "Sumatera Selatan",
+    "Sumatera Utara"
+   ],
+   "a": 3,
+   "e": "Danau Toba ada di Sumatera Utara."
+  },
+  {
+   "t": "pg",
+   "m": "PU",
+   "lv": "C1",
+   "q": "Planet yang paling dekat dengan Matahari adalah ....",
+   "o": [
+    "Venus",
+    "Mars",
+    "Merkurius",
+    "Bumi"
+   ],
+   "a": 2,
+   "e": "Urutan: Merkurius, Venus, Bumi, Mars, ..."
+  }
+ ]
+}

@@ -1,0 +1,228 @@
+{
+ "id": "lccPenyisihanMtk5",
+ "nama": "LCC PENYISIHAN - MATEMATIKA",
+ "mapel": "Matematika (LCC Penyisihan)",
+ "ikon": "🧮",
+ "kelas": 5,
+ "waktu": 60,
+ "materi": {
+  "BIL": "Bilangan besar",
+  "OPH": "Operasi hitung",
+  "CAM": "Operasi hitung campuran",
+  "PEC": "Pecahan",
+  "DES": "Desimal",
+  "PER": "Persentase",
+  "FK": "Faktor dan kelipatan",
+  "BD": "Bangun datar",
+  "BR": "Bangun ruang",
+  "UKR": "Pengukuran",
+  "CER": "Soal cerita",
+  "NAL": "Penalaran matematika"
+ },
+ "q": [
+  {
+   "t": "pg",
+   "m": "BIL",
+   "lv": "C1",
+   "q": "Bilangan tiga ratus dua belas ribu enam ratus lima ditulis ....",
+   "o": [
+    "321.605",
+    "312.650",
+    "312.605",
+    "312.065"
+   ],
+   "a": 2,
+   "e": "Tiga ratus dua belas ribu = 312.000, enam ratus lima = 605, jadi 312.605."
+  },
+  {
+   "t": "fill",
+   "m": "OPH",
+   "lv": "C2",
+   "q": "45.678 + 23.456 − 12.345 = ....",
+   "a": [
+    "56789",
+    "56.789"
+   ],
+   "e": "45.678 + 23.456 = 69.134; 69.134 − 12.345 = 56.789."
+  },
+  {
+   "t": "pg",
+   "m": "OPH",
+   "lv": "C2",
+   "q": "24 × 15 ÷ 6 = ....",
+   "o": [
+    "50",
+    "64",
+    "90",
+    "60"
+   ],
+   "a": 3,
+   "e": "24 × 15 = 360; 360 ÷ 6 = 60."
+  },
+  {
+   "t": "pg",
+   "m": "CAM",
+   "lv": "C3",
+   "q": "48 + 6 × 5 − 20 ÷ 4 = ....",
+   "o": [
+    "73",
+    "265",
+    "53",
+    "83"
+   ],
+   "a": 0,
+   "e": "Kerjakan × dan ÷ dulu: 48 + 30 − 5 = 73."
+  },
+  {
+   "t": "pg",
+   "m": "PEC",
+   "lv": "C2",
+   "q": "Urutan pecahan 3/4, 1/2, 5/6, dan 2/3 dari yang terkecil ke terbesar adalah ....",
+   "o": [
+    "2/3, 1/2, 3/4, 5/6",
+    "1/2, 2/3, 3/4, 5/6",
+    "5/6, 3/4, 2/3, 1/2",
+    "3/4, 1/2, 5/6, 2/3"
+   ],
+   "a": 1,
+   "e": "Samakan penyebut 12: 9/12, 6/12, 10/12, 8/12. Urut: 6, 8, 9, 10 → 1/2, 2/3, 3/4, 5/6."
+  },
+  {
+   "t": "pg",
+   "m": "PEC",
+   "lv": "C2",
+   "q": "3/4 − 1/6 = ....",
+   "o": [
+    "2/10",
+    "1/2",
+    "5/6",
+    "7/12"
+   ],
+   "a": 3,
+   "e": "9/12 − 2/12 = 7/12."
+  },
+  {
+   "t": "fill",
+   "m": "DES",
+   "lv": "C2",
+   "q": "3,5 + 2,75 × 2 = ....",
+   "a": [
+    "9",
+    "9,0",
+    "9.0"
+   ],
+   "e": "2,75 × 2 = 5,5; 3,5 + 5,5 = 9."
+  },
+  {
+   "t": "pg",
+   "m": "PER",
+   "lv": "C2",
+   "q": "Dari 200 buah jeruk, 35% di antaranya sudah matang. Banyak jeruk yang matang adalah ....",
+   "o": [
+    "60 buah",
+    "70 buah",
+    "75 buah",
+    "65 buah"
+   ],
+   "a": 1,
+   "e": "35% × 200 = 70."
+  },
+  {
+   "t": "pg",
+   "m": "FK",
+   "lv": "C2",
+   "q": "FPB dan KPK dari 12 dan 18 adalah ....",
+   "o": [
+    "FPB = 3 dan KPK = 36",
+    "FPB = 6 dan KPK = 72",
+    "FPB = 6 dan KPK = 36",
+    "FPB = 2 dan KPK = 216"
+   ],
+   "a": 2,
+   "e": "12 = 2²×3, 18 = 2×3². FPB = 2×3 = 6; KPK = 2²×3² = 36."
+  },
+  {
+   "t": "pg",
+   "m": "BD",
+   "lv": "C2",
+   "q": "Sebuah persegi panjang berukuran panjang 15 cm dan lebar 9 cm. Keliling persegi panjang tersebut adalah ....",
+   "o": [
+    "24 cm",
+    "48 cm",
+    "135 cm",
+    "54 cm"
+   ],
+   "a": 1,
+   "e": "K = 2 × (15 + 9) = 48 cm."
+  },
+  {
+   "t": "pg",
+   "m": "BD",
+   "lv": "C2",
+   "q": "Sebuah segitiga memiliki alas 16 cm dan tinggi 7 cm. Luas segitiga tersebut adalah ....",
+   "o": [
+    "112 cm²",
+    "23 cm²",
+    "56 cm²",
+    "46 cm²"
+   ],
+   "a": 2,
+   "e": "L = ½ × 16 × 7 = 56 cm²."
+  },
+  {
+   "t": "pg",
+   "m": "BR",
+   "lv": "C1",
+   "q": "Bangun ruang yang memiliki 6 sisi berbentuk persegi yang sama besar, 12 rusuk, dan 8 titik sudut adalah ....",
+   "o": [
+    "balok",
+    "prisma segitiga",
+    "limas segiempat",
+    "kubus"
+   ],
+   "a": 3,
+   "e": "Ciri tersebut adalah ciri kubus."
+  },
+  {
+   "t": "fill",
+   "m": "UKR",
+   "lv": "C3",
+   "q": "3,5 km + 250 m = .... m",
+   "a": [
+    "3750",
+    "3.750",
+    "3750 m",
+    "3.750 m"
+   ],
+   "e": "3,5 km = 3.500 m; 3.500 + 250 = 3.750 m."
+  },
+  {
+   "t": "pg",
+   "m": "CER",
+   "lv": "C3",
+   "q": "Bu Rina membeli 3 lusin pensil dengan harga Rp1.500 per buah. Ia membayar dengan uang Rp60.000. Uang kembalian yang diterima Bu Rina adalah ....",
+   "o": [
+    "Rp4.000",
+    "Rp6.000",
+    "Rp10.000",
+    "Rp54.000"
+   ],
+   "a": 1,
+   "e": "3 lusin = 36 buah; 36 × 1.500 = 54.000; 60.000 − 54.000 = 6.000."
+  },
+  {
+   "t": "pg",
+   "m": "NAL",
+   "lv": "C4",
+   "q": "Jumlah dua bilangan adalah 50 dan selisihnya 12. Bilangan yang terbesar adalah ....",
+   "o": [
+    "19",
+    "25",
+    "31",
+    "38"
+   ],
+   "a": 2,
+   "e": "Bilangan besar = (50 + 12) ÷ 2 = 31, yang kecil 19. Cek: 31 + 19 = 50, 31 − 19 = 12."
+  }
+ ]
+}
