@@ -1,0 +1,409 @@
+{
+ "id": "papabing",
+ "nama": "Papa Bahasa Inggris",
+ "mapel": "Bahasa Inggris",
+ "ikon": "🇬🇧",
+ "kelas": 5,
+ "waktu": 40,
+ "materi": {
+  "S": "Shopping & fruits (belanja dan buah)",
+  "K": "Kitchen & cooking (dapur dan resep)",
+  "N": "Neighborhood & places (lingkungan sekitar)"
+ },
+ "q": [
+  {
+   "t": "pg",
+   "m": "S",
+   "lv": "C1",
+   "q": "Where can we buy medicine?",
+   "o": [
+    "Pharmacy",
+    "Bakery",
+    "Library",
+    "Stadium"
+   ],
+   "a": 0
+  },
+  {
+   "t": "pg",
+   "m": "S",
+   "lv": "C1",
+   "q": "What is the meaning of 'cheap' in Bahasa Indonesia?",
+   "o": [
+    "Mahal",
+    "Segar",
+    "Murah",
+    "Besar"
+   ],
+   "a": 2
+  },
+  {
+   "t": "pg",
+   "m": "S",
+   "lv": "C2",
+   "q": "Look at the picture. What fruit is it?",
+   "o": [
+    "Orange",
+    "Grape",
+    "Apple",
+    "Banana"
+   ],
+   "a": 3,
+   "svg": "<svg viewBox='0 0 300 140' role='img' style='width:100%;max-width:420px;background:#f6f9fc;border-radius:10px;margin-bottom:12px'><path d='M90 40Q120 130 220 80Q230 70 215 64Q150 105 105 36Z' fill='#fdd835' stroke='#f9a825' stroke-width='3'/><rect x='92' y='26' width='14' height='12' fill='#6d4c41'/></svg>"
+  },
+  {
+   "t": "pg",
+   "m": "S",
+   "lv": "C2",
+   "q": "My mother buys a ___ of bread at the bakery.",
+   "o": [
+    "loaf",
+    "bunch",
+    "glass",
+    "bottle"
+   ],
+   "a": 0
+  },
+  {
+   "t": "pg",
+   "m": "S",
+   "lv": "C2",
+   "q": "Customer: Can I pay by card?\nSeller: ....",
+   "o": [
+    "It is delicious.",
+    "I am a seller.",
+    "Two kilos, please.",
+    "Yes, you can."
+   ],
+   "a": 3
+  },
+  {
+   "t": "pg",
+   "m": "S",
+   "lv": "C1",
+   "q": "Read the dialog.\nSeller: Good afternoon. Can I help you?\nTono: Yes, please. I am looking for a red T-shirt.\nSeller: What size do you need?\nTono: Size M, please. How much is it?\nSeller: It is sixty thousand rupiah.\nTono: It is too expensive. Can you give a discount?\nSeller: Okay. Fifty thousand rupiah for you.\nTono: Great. I will take it.\n\nWhat does Tono want to buy?",
+   "o": [
+    "A red T-shirt",
+    "A blue shirt",
+    "Red shoes",
+    "A school bag"
+   ],
+   "a": 0
+  },
+  {
+   "t": "pg",
+   "m": "S",
+   "lv": "C2",
+   "q": "Read the dialog.\nSeller: Good afternoon. Can I help you?\nTono: Yes, please. I am looking for a red T-shirt.\nSeller: What size do you need?\nTono: Size M, please. How much is it?\nSeller: It is sixty thousand rupiah.\nTono: It is too expensive. Can you give a discount?\nSeller: Okay. Fifty thousand rupiah for you.\nTono: Great. I will take it.\n\nWhat size does Tono need?",
+   "o": [
+    "S",
+    "L",
+    "M",
+    "XL"
+   ],
+   "a": 2
+  },
+  {
+   "t": "pg",
+   "m": "S",
+   "lv": "C3",
+   "q": "Read the dialog.\nSeller: Good afternoon. Can I help you?\nTono: Yes, please. I am looking for a red T-shirt.\nSeller: What size do you need?\nTono: Size M, please. How much is it?\nSeller: It is sixty thousand rupiah.\nTono: It is too expensive. Can you give a discount?\nSeller: Okay. Fifty thousand rupiah for you.\nTono: Great. I will take it.\n\nHow much does Tono pay for the T-shirt?",
+   "o": [
+    "Sixty thousand rupiah",
+    "Fifty thousand rupiah",
+    "Forty thousand rupiah",
+    "Fifty-six thousand rupiah"
+   ],
+   "a": 1
+  },
+  {
+   "t": "pg",
+   "m": "S",
+   "lv": "C3",
+   "q": "Rani buys three bottles of juice. Each bottle costs Rp 5.000. How much does she pay in total?",
+   "o": [
+    "Rp 8.000",
+    "Rp 10.000",
+    "Rp 15.000",
+    "Rp 20.000"
+   ],
+   "a": 2
+  },
+  {
+   "t": "pg",
+   "m": "S",
+   "lv": "C2",
+   "q": "Which sentence is polite for a customer?",
+   "o": [
+    "Give me that apple now!",
+    "May I have two kilos of apples, please?",
+    "I want apples, hurry up!",
+    "Apples, two kilos."
+   ],
+   "a": 1
+  },
+  {
+   "t": "pg",
+   "m": "K",
+   "lv": "C1",
+   "q": "We drink water from a ....",
+   "o": [
+    "fork",
+    "knife",
+    "pan",
+    "glass"
+   ],
+   "a": 3
+  },
+  {
+   "t": "pg",
+   "m": "K",
+   "lv": "C1",
+   "q": "What is the meaning of 'ingredients' in Bahasa Indonesia?",
+   "o": [
+    "Alat-alat",
+    "Langkah-langkah",
+    "Bahan-bahan",
+    "Rasa"
+   ],
+   "a": 2
+  },
+  {
+   "t": "pg",
+   "m": "K",
+   "lv": "C2",
+   "q": "Which one is NOT a vegetable?",
+   "o": [
+    "Banana",
+    "Spinach",
+    "Cabbage",
+    "Carrot"
+   ],
+   "a": 0
+  },
+  {
+   "t": "pg",
+   "m": "K",
+   "lv": "C2",
+   "q": "Look at the picture. The spoon is ... the bowl.",
+   "o": [
+    "on",
+    "in",
+    "under",
+    "behind"
+   ],
+   "a": 1,
+   "svg": "<svg viewBox='0 0 300 140' role='img' style='width:100%;max-width:420px;background:#f6f9fc;border-radius:10px;margin-bottom:12px'><path d='M90 70H210A60 50 0 0 1 90 70Z' fill='#81d4fa' stroke='#0277bd' stroke-width='3'/><path d='M140 92L190 28' stroke='#8d6e63' stroke-width='6' stroke-linecap='round'/><ellipse cx='138' cy='93' rx='14' ry='8' fill='#8d6e63'/><text x='150' y='128' font-size='12' fill='#334' text-anchor='middle'>bowl</text></svg>"
+  },
+  {
+   "t": "pg",
+   "m": "K",
+   "lv": "C1",
+   "q": "Read the recipe.\nFruit Salad\nIngredients: apple, banana, grapes, milk, sugar.\nSteps:\n1. Wash the fruits.\n2. Cut the apple and banana into small pieces.\n3. Put the pieces and grapes in a bowl.\n4. Add milk and sugar.\n5. Mix well and put it in the refrigerator.\n6. Serve it cold.\n\nWhat do we do first?",
+   "o": [
+    "Cut the banana",
+    "Add sugar",
+    "Wash the fruits",
+    "Serve the salad"
+   ],
+   "a": 2
+  },
+  {
+   "t": "pg",
+   "m": "K",
+   "lv": "C2",
+   "q": "Read the recipe.\nFruit Salad\nIngredients: apple, banana, grapes, milk, sugar.\nSteps:\n1. Wash the fruits.\n2. Cut the apple and banana into small pieces.\n3. Put the pieces and grapes in a bowl.\n4. Add milk and sugar.\n5. Mix well and put it in the refrigerator.\n6. Serve it cold.\n\nWhat tool do we need to put the fruit pieces?",
+   "o": [
+    "A bowl",
+    "A frying pan",
+    "A teapot",
+    "A toaster"
+   ],
+   "a": 0
+  },
+  {
+   "t": "pg",
+   "m": "K",
+   "lv": "C3",
+   "q": "Read the recipe.\nFruit Salad\nIngredients: apple, banana, grapes, milk, sugar.\nSteps:\n1. Wash the fruits.\n2. Cut the apple and banana into small pieces.\n3. Put the pieces and grapes in a bowl.\n4. Add milk and sugar.\n5. Mix well and put it in the refrigerator.\n6. Serve it cold.\n\nWhen do we add milk and sugar?",
+   "o": [
+    "Before washing the fruits",
+    "After putting the fruit pieces in the bowl",
+    "After serving the salad",
+    "Before cutting the apple"
+   ],
+   "a": 1
+  },
+  {
+   "t": "pg",
+   "m": "K",
+   "lv": "C2",
+   "q": "Read the recipe.\nFruit Salad\nIngredients: apple, banana, grapes, milk, sugar.\nSteps:\n1. Wash the fruits.\n2. Cut the apple and banana into small pieces.\n3. Put the pieces and grapes in a bowl.\n4. Add milk and sugar.\n5. Mix well and put it in the refrigerator.\n6. Serve it cold.\n\nHow do we serve the fruit salad?",
+   "o": [
+    "Hot",
+    "Fried",
+    "Burned",
+    "Cold"
+   ],
+   "a": 3
+  },
+  {
+   "t": "pg",
+   "m": "K",
+   "lv": "C2",
+   "q": "Mother usually ... the vegetables before cooking them.",
+   "o": [
+    "wash",
+    "washing",
+    "washed",
+    "washes"
+   ],
+   "a": 3
+  },
+  {
+   "t": "pg",
+   "m": "K",
+   "lv": "C3",
+   "q": "Which one is the correct order to make a cup of tea?",
+   "o": [
+    "Add sugar – pour hot water – put a tea bag – drink it",
+    "Put a tea bag in a cup – pour hot water – wait for a few minutes – add sugar",
+    "Pour hot water – drink it – put a tea bag – add sugar",
+    "Wait for a few minutes – add sugar – pour hot water – put a tea bag"
+   ],
+   "a": 1
+  },
+  {
+   "t": "pg",
+   "m": "N",
+   "lv": "C1",
+   "q": "Where do we borrow books?",
+   "o": [
+    "Bank",
+    "Market",
+    "Library",
+    "Hospital"
+   ],
+   "a": 2
+  },
+  {
+   "t": "pg",
+   "m": "N",
+   "lv": "C1",
+   "q": "What is the meaning of 'behind' in Bahasa Indonesia?",
+   "o": [
+    "Di belakang",
+    "Di depan",
+    "Di atas",
+    "Di samping"
+   ],
+   "a": 0
+  },
+  {
+   "t": "pg",
+   "m": "N",
+   "lv": "C2",
+   "q": "Look at the map. The bank is ... the post office and the park.",
+   "o": [
+    "between",
+    "behind",
+    "under",
+    "opposite"
+   ],
+   "a": 0,
+   "svg": "<svg viewBox='0 0 300 160' role='img' style='width:100%;max-width:420px;background:#f6f9fc;border-radius:10px;margin-bottom:12px'><rect x='10' y='30' width='80' height='44' fill='#ffcc80' stroke='#8d6e63'/><text x='50' y='56' font-size='10' fill='#334' text-anchor='middle'>Post Office</text><rect x='110' y='30' width='80' height='44' fill='#a5d6a7' stroke='#8d6e63'/><text x='150' y='56' font-size='11' fill='#334' text-anchor='middle'>Bank</text><rect x='210' y='30' width='80' height='44' fill='#c5e1a5' stroke='#8d6e63'/><text x='250' y='56' font-size='11' fill='#334' text-anchor='middle'>Park</text><rect x='0' y='80' width='300' height='20' fill='#b0bec5'/><text x='150' y='94' font-size='9' fill='#fff' text-anchor='middle'>ROAD</text><rect x='110' y='108' width='80' height='44' fill='#90caf9' stroke='#8d6e63'/><text x='150' y='134' font-size='11' fill='#334' text-anchor='middle'>Mosque</text></svg>"
+  },
+  {
+   "t": "pg",
+   "m": "N",
+   "lv": "C3",
+   "q": "Look at the map. The mosque is ... the bank. There is a road between them.",
+   "o": [
+    "next to",
+    "opposite",
+    "behind",
+    "on"
+   ],
+   "a": 1,
+   "svg": "<svg viewBox='0 0 300 160' role='img' style='width:100%;max-width:420px;background:#f6f9fc;border-radius:10px;margin-bottom:12px'><rect x='10' y='30' width='80' height='44' fill='#ffcc80' stroke='#8d6e63'/><text x='50' y='56' font-size='10' fill='#334' text-anchor='middle'>Post Office</text><rect x='110' y='30' width='80' height='44' fill='#a5d6a7' stroke='#8d6e63'/><text x='150' y='56' font-size='11' fill='#334' text-anchor='middle'>Bank</text><rect x='210' y='30' width='80' height='44' fill='#c5e1a5' stroke='#8d6e63'/><text x='250' y='56' font-size='11' fill='#334' text-anchor='middle'>Park</text><rect x='0' y='80' width='300' height='20' fill='#b0bec5'/><text x='150' y='94' font-size='9' fill='#fff' text-anchor='middle'>ROAD</text><rect x='110' y='108' width='80' height='44' fill='#90caf9' stroke='#8d6e63'/><text x='150' y='134' font-size='11' fill='#334' text-anchor='middle'>Mosque</text></svg>"
+  },
+  {
+   "t": "pg",
+   "m": "N",
+   "lv": "C2",
+   "q": "Read the text.\nDewi's Grandmother's Village\nDewi's grandmother lives in a small village. There is a big rice field in front of her house. A river flows behind the field. Many people go to the mosque near the river every Friday. There is a small shop beside the mosque. Dewi likes visiting her grandmother because the air is fresh.\n\nWhere is the rice field?",
+   "o": [
+    "Behind the mosque",
+    "Beside the shop",
+    "In front of the grandmother's house",
+    "Near the hospital"
+   ],
+   "a": 2
+  },
+  {
+   "t": "pg",
+   "m": "N",
+   "lv": "C2",
+   "q": "Read the text.\nDewi's Grandmother's Village\nDewi's grandmother lives in a small village. There is a big rice field in front of her house. A river flows behind the field. Many people go to the mosque near the river every Friday. There is a small shop beside the mosque. Dewi likes visiting her grandmother because the air is fresh.\n\nWhere is the small shop?",
+   "o": [
+    "Behind the river",
+    "In front of the field",
+    "Under the mosque",
+    "Beside the mosque"
+   ],
+   "a": 3
+  },
+  {
+   "t": "pg",
+   "m": "N",
+   "lv": "C3",
+   "q": "Read the text.\nDewi's Grandmother's Village\nDewi's grandmother lives in a small village. There is a big rice field in front of her house. A river flows behind the field. Many people go to the mosque near the river every Friday. There is a small shop beside the mosque. Dewi likes visiting her grandmother because the air is fresh.\n\nWhy does Dewi like visiting her grandmother?",
+   "o": [
+    "Because the air is fresh.",
+    "Because there is a big mall.",
+    "Because she can swim at school.",
+    "Because the village is noisy."
+   ],
+   "a": 0
+  },
+  {
+   "t": "pg",
+   "m": "N",
+   "lv": "C3",
+   "q": "Read the text.\nDewi's Grandmother's Village\nDewi's grandmother lives in a small village. There is a big rice field in front of her house. A river flows behind the field. Many people go to the mosque near the river every Friday. There is a small shop beside the mosque. Dewi likes visiting her grandmother because the air is fresh.\n\nWhich statement is NOT true based on the text?",
+   "o": [
+    "The river is behind the rice field.",
+    "The mosque is far from the river.",
+    "The shop is beside the mosque.",
+    "The village is small."
+   ],
+   "a": 1
+  },
+  {
+   "t": "pg",
+   "m": "N",
+   "lv": "C2",
+   "q": "Tourist: Excuse me, where is the post office?\nPasserby: ....",
+   "o": [
+    "I am fine, thank you.",
+    "It is a big building.",
+    "Go straight, then turn left. It is next to the bank.",
+    "You are welcome."
+   ],
+   "a": 2
+  },
+  {
+   "t": "pg",
+   "m": "N",
+   "lv": "C1",
+   "q": "What is the meaning of 'turn left' in Bahasa Indonesia?",
+   "o": [
+    "Belok kanan",
+    "Lurus terus",
+    "Berhenti",
+    "Belok kiri"
+   ],
+   "a": 3
+  }
+ ]
+}
