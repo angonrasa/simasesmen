@@ -1,0 +1,297 @@
+{
+ "id": "ipas5Paket2",
+ "nama": "IPAS PAPA",
+ "mapel": "IPAS",
+ "ikon": "🌏",
+ "kelas": 5,
+ "waktu": 60,
+ "materi": {
+  "G": "Letak geografis dan potensi alam Indonesia",
+  "E": "Kebutuhan dan kegiatan ekonomi",
+  "K": "Ekosistem dan rantai makanan",
+  "L": "Pelestarian lingkungan",
+  "A": "Air dan siklus air"
+ },
+ "q": [
+  {
+   "t": "pg",
+   "m": "G",
+   "lv": "C2",
+   "q": "Sebagai negara beriklim tropis, Indonesia hanya memiliki dua musim. Pergantian kedua musim tersebut terutama dipengaruhi oleh ....",
+   "o": [
+    "angin muson",
+    "angin darat",
+    "angin gunung",
+    "angin lembah"
+   ],
+   "a": 0,
+   "e": "Angin muson berganti arah secara berkala sehingga terjadi musim hujan dan musim kemarau."
+  },
+  {
+   "t": "pg",
+   "m": "G",
+   "lv": "C3",
+   "q": "Pak Rudi tinggal di daerah pantai yang panas, landai, dan berair asin. Usaha yang paling sesuai dengan kondisi alam tersebut adalah ....",
+   "o": [
+    "membuka kebun teh",
+    "menanam stroberi",
+    "membuat tambak garam",
+    "menambang belerang"
+   ],
+   "a": 2,
+   "e": "Pantai yang panas dan berair laut cocok untuk menguapkan air laut menjadi garam."
+  },
+  {
+   "t": "pg",
+   "m": "G",
+   "lv": "C4",
+   "q": "Indonesia berada di pertemuan lempeng-lempeng bumi dan memiliki banyak gunung api. Pernyataan yang tepat tentang kondisi ini adalah ....",
+   "o": [
+    "tanahnya tandus, tetapi bebas dari bencana",
+    "tanahnya subur, tetapi rawan gempa dan letusan",
+    "wilayahnya dingin dan bersalju sepanjang tahun",
+    "lautnya dangkal dan tidak memiliki ikan"
+   ],
+   "a": 1,
+   "e": "Abu vulkanik menyuburkan tanah, sedangkan pertemuan lempeng menimbulkan risiko gempa."
+  },
+  {
+   "t": "pg",
+   "m": "E",
+   "lv": "C3",
+   "q": "Menjelang tahun ajaran baru, uang Sinta terbatas. Barang yang sebaiknya ia dahulukan adalah ....",
+   "o": [
+    "gantungan kunci lucu",
+    "mainan yang sedang ramai",
+    "stiker tokoh kartun",
+    "buku tulis untuk belajar"
+   ],
+   "a": 3,
+   "e": "Kebutuhan yang penting untuk belajar didahulukan daripada keinginan."
+  },
+  {
+   "t": "pg",
+   "m": "E",
+   "lv": "C2",
+   "q": "Contoh kegiatan konsumsi yang dilakukan di rumah adalah ....",
+   "o": [
+    "Ibu memakai listrik untuk menyetrika",
+    "Ayah menjahit pesanan seragam",
+    "Kakak mengantar kue ke warung",
+    "Paman memanen sayur untuk dijual"
+   ],
+   "a": 0,
+   "e": "Konsumsi adalah kegiatan memakai atau menghabiskan barang dan jasa."
+  },
+  {
+   "t": "pg",
+   "m": "E",
+   "lv": "C3",
+   "q": "Petani singkong ingin hasil panennya bernilai jual lebih tinggi. Cara yang paling tepat adalah ....",
+   "o": [
+    "menyimpannya lama di gudang",
+    "menjualnya sebelum cukup umur",
+    "mengolahnya menjadi keripik berkemasan",
+    "membiarkannya tetap di ladang"
+   ],
+   "a": 2,
+   "e": "Pengolahan dan pengemasan menambah nilai guna serta nilai jual bahan mentah."
+  },
+  {
+   "t": "pg",
+   "m": "K",
+   "lv": "C2",
+   "q": "Hubungan antara lebah dan bunga saling menguntungkan karena ....",
+   "o": [
+    "lebah mendapat tempat bertelur dan bunga menjadi layu",
+    "lebah mendapat nektar dan bunga terbantu penyerbukannya",
+    "bunga mendapat makanan dan lebah kehilangan sayapnya",
+    "lebah memakan daun dan bunga berhenti berbuah"
+   ],
+   "a": 1,
+   "e": "Ini simbiosis mutualisme: kedua pihak sama-sama untung."
+  },
+  {
+   "t": "pg",
+   "m": "K",
+   "lv": "C3",
+   "q": "Tali putri hidup melilit tanaman pagar dan mengisap sari makanannya. Hubungan kedua tumbuhan itu disebut ....",
+   "o": [
+    "mutualisme",
+    "komensalisme",
+    "kompetisi",
+    "parasitisme"
+   ],
+   "a": 3,
+   "e": "Tali putri diuntungkan, sedangkan tanaman inangnya dirugikan."
+  },
+  {
+   "t": "pg",
+   "m": "K",
+   "lv": "C3",
+   "q": "Perhatikan rantai makanan: Fitoplankton → Zooplankton → Ikan kecil → Ikan tuna. Sumber makanan langsung bagi ikan kecil adalah ....",
+   "o": [
+    "zooplankton",
+    "fitoplankton",
+    "ikan tuna",
+    "bakteri"
+   ],
+   "a": 0,
+   "e": "Arah panah menunjukkan zooplankton dimakan oleh ikan kecil."
+  },
+  {
+   "t": "pg",
+   "m": "K",
+   "lv": "C4",
+   "q": "Di sebuah sawah, hampir semua ular ditangkap warga. Kemungkinan yang terjadi beberapa bulan kemudian adalah ....",
+   "o": [
+    "tikus berkurang dan panen meningkat",
+    "elang bertambah karena banyak ular",
+    "tikus bertambah banyak dan padi rusak",
+    "padi tumbuh subur tanpa gangguan"
+   ],
+   "a": 2,
+   "e": "Tanpa ular sebagai pemangsa, tikus berkembang biak tak terkendali."
+  },
+  {
+   "t": "pg",
+   "m": "K",
+   "lv": "C2",
+   "q": "Dalam piramida makanan, jumlah konsumen puncak paling sedikit karena ....",
+   "o": [
+    "tubuhnya tidak membutuhkan energi",
+    "energi yang tersedia makin kecil di tiap tingkat",
+    "mereka dapat membuat makanan sendiri",
+    "semua hewan puncak hanya makan sekali"
+   ],
+   "a": 1,
+   "e": "Sebagian besar energi terpakai di setiap tingkat, sehingga hanya sedikit yang diteruskan."
+  },
+  {
+   "t": "pg",
+   "m": "K",
+   "lv": "C4",
+   "q": "Sebuah akuarium berisi ikan diletakkan tanpa tanaman air dan tanpa aerator. Masalah yang paling mungkin terjadi adalah ....",
+   "o": [
+    "ikan kelebihan sinar matahari",
+    "air berubah menjadi asin",
+    "ikan berubah menjadi produsen",
+    "ikan kekurangan oksigen"
+   ],
+   "a": 3,
+   "e": "Tanaman air dan aerator membantu menambah oksigen terlarut."
+  },
+  {
+   "t": "pg",
+   "m": "L",
+   "lv": "C3",
+   "q": "Petani di lereng bukit ingin mencegah tanahnya terkikis air hujan. Cara yang tepat adalah ....",
+   "o": [
+    "mencabut semua rumput",
+    "membuat sawah berteras",
+    "menebang pohon di puncak bukit",
+    "membuat parit lurus menuruni lereng"
+   ],
+   "a": 1,
+   "e": "Terasering memperlambat aliran air sehingga erosi berkurang."
+  },
+  {
+   "t": "pg",
+   "m": "L",
+   "lv": "C2",
+   "q": "Pantai yang sering terkikis ombak sebaiknya ditanami ....",
+   "o": [
+    "teh",
+    "padi",
+    "bakau",
+    "pinus"
+   ],
+   "a": 2,
+   "e": "Akar bakau menahan gelombang dan mencegah abrasi."
+  },
+  {
+   "t": "pg",
+   "m": "L",
+   "lv": "C4",
+   "q": "Sekolah ingin mengurangi sampah plastik dari kantin. Kebijakan yang paling efektif adalah ....",
+   "o": [
+    "mewajibkan membawa wadah dan botol minum sendiri",
+    "membakar plastik di halaman belakang",
+    "mengubur plastik di kebun sekolah",
+    "memperbanyak kantong plastik gratis"
+   ],
+   "a": 0,
+   "e": "Mengurangi pemakaian sejak awal lebih efektif daripada menangani sampahnya."
+  },
+  {
+   "t": "pg",
+   "m": "A",
+   "lv": "C2",
+   "q": "Pagi hari, daun tampak basah oleh embun meskipun tidak turun hujan. Peristiwa ini terjadi karena ....",
+   "o": [
+    "air tanah menyembur ke permukaan daun",
+    "daun menyerap air dari awan yang jauh",
+    "sinar matahari mengubah daun menjadi air",
+    "uap air di udara mendingin menjadi titik air"
+   ],
+   "a": 3,
+   "e": "Uap air yang mengenai permukaan dingin mengembun menjadi titik air."
+  },
+  {
+   "t": "pg",
+   "m": "A",
+   "lv": "C3",
+   "q": "Pakaian basah paling cepat kering jika dijemur pada saat cuaca ....",
+   "o": [
+    "panas dan berangin",
+    "mendung dan lembap",
+    "gerimis dan dingin",
+    "berkabut tanpa angin"
+   ],
+   "a": 0,
+   "e": "Panas dan angin mempercepat penguapan."
+  },
+  {
+   "t": "pg",
+   "m": "A",
+   "lv": "C4",
+   "q": "Sebuah desa sering banjir saat hujan dan kekeringan saat kemarau setelah hutan di hulunya ditebang. Penyebabnya adalah ....",
+   "o": [
+    "air laut tidak lagi dapat menguap",
+    "matahari bersinar lebih dekat ke desa",
+    "tidak ada akar yang membantu menahan dan menyimpan air",
+    "awan tidak dapat terbentuk di seluruh bumi"
+   ],
+   "a": 2,
+   "e": "Hutan menahan aliran air dan menyimpannya sebagai cadangan untuk musim kemarau."
+  },
+  {
+   "t": "pg",
+   "m": "A",
+   "lv": "C3",
+   "q": "Agar sumur tidak tercemar, jarak dan letaknya perlu diperhatikan, yaitu ....",
+   "o": [
+    "dekat dengan kandang ternak",
+    "jauh dari tangki septik",
+    "di samping tempat sampah",
+    "di bawah saluran limbah"
+   ],
+   "a": 1,
+   "e": "Sumur yang jauh dari tangki septik lebih aman dari rembesan bakteri."
+  },
+  {
+   "t": "pg",
+   "m": "A",
+   "lv": "C4",
+   "q": "Air sumur yang sudah disaring tampak jernih. Sebelum diminum, air itu tetap harus direbus karena ....",
+   "o": [
+    "air jernih tidak mengandung air",
+    "perebusan membuat air menjadi manis",
+    "penyaringan menambah lumpur halus",
+    "penyaringan belum tentu membunuh kuman"
+   ],
+   "a": 3,
+   "e": "Kuman berukuran sangat kecil dapat lolos saringan; perebusan membunuhnya."
+  }
+ ]
+}
