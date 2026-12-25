@@ -1,0 +1,296 @@
+{
+ "id": "bingasas5",
+ "nama": "Bahasa Inggris PAPA 2",
+ "mapel": "Bahasa Inggris",
+ "ikon": "🇬🇧",
+ "kelas": 5,
+ "waktu": 30,
+ "materi": {
+  "T": "Taste & units (rasa dan satuan)",
+  "P": "Prices (angka dan harga)",
+  "H": "Health (keluhan sakit)",
+  "C": "Clothes (pakaian)"
+ },
+ "q": [
+  {
+   "t": "pg",
+   "m": "T",
+   "lv": "C1",
+   "q": "How does honey taste?",
+   "o": [
+    "Sour",
+    "Sweet",
+    "Salty",
+    "Bitter"
+   ],
+   "a": 1,
+   "e": "Madu rasanya manis (sweet)."
+  },
+  {
+   "t": "pg",
+   "m": "T",
+   "lv": "C2",
+   "q": "Lemon juice without sugar tastes ....",
+   "o": [
+    "sweet",
+    "salty",
+    "spicy",
+    "sour"
+   ],
+   "a": 3,
+   "e": "Air lemon tanpa gula rasanya asam (sour)."
+  },
+  {
+   "t": "pg",
+   "m": "T",
+   "lv": "C2",
+   "q": "Siti puts a lot of chili in her meatball soup. Now it tastes ....",
+   "o": [
+    "spicy",
+    "sweet",
+    "bitter",
+    "bland"
+   ],
+   "a": 0,
+   "e": "Banyak cabai membuat makanan pedas (spicy)."
+  },
+  {
+   "t": "pg",
+   "m": "T",
+   "lv": "C2",
+   "q": "Father drinks a ... of coffee every morning.",
+   "o": [
+    "loaf",
+    "bunch",
+    "cup",
+    "slice"
+   ],
+   "a": 2,
+   "e": "Kopi dihitung dengan cup: a cup of coffee."
+  },
+  {
+   "t": "pg",
+   "m": "T",
+   "lv": "C3",
+   "q": "Dodi is hungry. He wants a ... of meatball soup.",
+   "o": [
+    "bottle",
+    "sheet",
+    "bowl",
+    "bar"
+   ],
+   "a": 2,
+   "e": "Bakso disajikan dalam mangkuk: a bowl of meatball soup."
+  },
+  {
+   "t": "pg",
+   "m": "P",
+   "lv": "C1",
+   "q": "How do we say 'Rp500' in English?",
+   "o": [
+    "Five hundred rupiah",
+    "Fifty rupiah",
+    "Five thousand rupiah",
+    "Fifteen hundred rupiah"
+   ],
+   "a": 0,
+   "e": "500 dibaca five hundred."
+  },
+  {
+   "t": "pg",
+   "m": "P",
+   "lv": "C2",
+   "q": "'Twelve thousand rupiah' is ....",
+   "o": [
+    "Rp2.000",
+    "Rp20.000",
+    "Rp120.000",
+    "Rp12.000"
+   ],
+   "a": 3,
+   "e": "Twelve thousand = 12.000."
+  },
+  {
+   "t": "pg",
+   "m": "P",
+   "lv": "C2",
+   "q": "Ani: ... is a bowl of bakso?\nSeller: It is ten thousand rupiah.",
+   "o": [
+    "How many",
+    "How much",
+    "How old",
+    "How long"
+   ],
+   "a": 1,
+   "e": "Menanyakan harga memakai 'How much'."
+  },
+  {
+   "t": "pg",
+   "m": "P",
+   "lv": "C3",
+   "q": "A glass of iced tea is Rp3.000. A bowl of soto is Rp9.000. How much are they?",
+   "o": [
+    "Six thousand rupiah",
+    "Ten thousand rupiah",
+    "Thirteen thousand rupiah",
+    "Twelve thousand rupiah"
+   ],
+   "a": 3,
+   "e": "3.000 + 9.000 = 12.000 (twelve thousand)."
+  },
+  {
+   "t": "pg",
+   "m": "P",
+   "lv": "C3",
+   "q": "Beni has Rp20.000. He buys a sandwich for Rp14.000. How much is his change?",
+   "o": [
+    "Four thousand rupiah",
+    "Six thousand rupiah",
+    "Sixteen thousand rupiah",
+    "Thirty-four thousand rupiah"
+   ],
+   "a": 1,
+   "e": "20.000 - 14.000 = 6.000 (six thousand)."
+  },
+  {
+   "t": "pg",
+   "m": "H",
+   "lv": "C1",
+   "q": "What is 'sakit gigi' in English?",
+   "o": [
+    "Headache",
+    "Stomachache",
+    "Toothache",
+    "Backache"
+   ],
+   "a": 2,
+   "e": "Sakit gigi = toothache."
+  },
+  {
+   "t": "pg",
+   "m": "H",
+   "lv": "C2",
+   "q": "Lina ate too much spicy food. Now she has a ....",
+   "o": [
+    "stomachache",
+    "toothache",
+    "backache",
+    "runny nose"
+   ],
+   "a": 0,
+   "e": "Terlalu banyak makanan pedas membuat sakit perut (stomachache)."
+  },
+  {
+   "t": "pg",
+   "m": "H",
+   "lv": "C2",
+   "q": "Rudi: What's the matter with you?\nSari: ....",
+   "o": [
+    "I have a headache.",
+    "I am ten years old.",
+    "I like bakso.",
+    "It is five thousand rupiah."
+   ],
+   "a": 0,
+   "e": "'What's the matter?' menanyakan keluhan."
+  },
+  {
+   "t": "pg",
+   "m": "H",
+   "lv": "C3",
+   "q": "Tono has a fever. What should he do?",
+   "o": [
+    "Play football in the rain.",
+    "Eat a lot of ice cream.",
+    "Take a rest and see a doctor.",
+    "Stay up late."
+   ],
+   "a": 2,
+   "e": "Saat demam sebaiknya istirahat dan periksa ke dokter."
+  },
+  {
+   "t": "pg",
+   "m": "H",
+   "lv": "C3",
+   "q": "Your friend has a toothache. What is the best advice?",
+   "o": [
+    "You should eat more candy.",
+    "You should see a dentist.",
+    "You should see a tailor.",
+    "You should drink very cold water."
+   ],
+   "a": 1,
+   "e": "Sakit gigi diperiksa oleh dentist (dokter gigi)."
+  },
+  {
+   "t": "pg",
+   "m": "C",
+   "lv": "C1",
+   "q": "We wear ... on our feet before we put on our shoes.",
+   "o": [
+    "gloves",
+    "a hat",
+    "a tie",
+    "socks"
+   ],
+   "a": 3,
+   "e": "Kaus kaki (socks) dipakai sebelum sepatu."
+  },
+  {
+   "t": "pg",
+   "m": "C",
+   "lv": "C2",
+   "q": "It is raining. Mira should wear a ....",
+   "o": [
+    "swimsuit",
+    "raincoat",
+    "belt",
+    "necklace"
+   ],
+   "a": 1,
+   "e": "Saat hujan memakai jas hujan (raincoat)."
+  },
+  {
+   "t": "pg",
+   "m": "C",
+   "lv": "C2",
+   "q": "Students wear a ... on their head at the flag ceremony.",
+   "o": [
+    "cap",
+    "skirt",
+    "belt",
+    "scarf around the waist"
+   ],
+   "a": 0,
+   "e": "Topi (cap) dipakai di kepala saat upacara."
+  },
+  {
+   "t": "pg",
+   "m": "C",
+   "lv": "C2",
+   "q": "Dina is wearing a blue skirt. What is the meaning of 'skirt'?",
+   "o": [
+    "Celana",
+    "Kemeja",
+    "Jaket",
+    "Rok"
+   ],
+   "a": 3,
+   "e": "Skirt artinya rok."
+  },
+  {
+   "t": "pg",
+   "m": "C",
+   "lv": "C3",
+   "q": "Read the text.\nToday is Sunday. Edo goes to the beach. He wears a T-shirt, shorts, sandals, and a hat because it is sunny.\n\nWhy does Edo wear a hat?",
+   "o": [
+    "Because it is raining.",
+    "Because he goes to school.",
+    "Because it is sunny.",
+    "Because it is very cold."
+   ],
+   "a": 2,
+   "e": "Teks menyebut Edo memakai topi karena cuaca cerah."
+  }
+ ]
+}
